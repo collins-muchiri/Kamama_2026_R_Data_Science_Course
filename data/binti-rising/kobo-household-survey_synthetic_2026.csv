@@ -1,0 +1,424 @@
+submission_id,submission_date,county,respondent_age,respondent_gender,household_size,girls_enrolled,early_warning_received,lead_time_hours,early_action_cash_received,cash_amount_kes,displacement_days,asset_loss_kes,school_materials_lost,school_disrupted
+BR-0146,2026-10-29,Tana River,54.0,female,4,1.0,yes,56.0,no,,7,10600.0,yes,no
+BR-0281,2026-10-05,Turkana,51.0,male,6,2.0,yes,51.0,no,,9,77600.0,no,no
+BR-0176,2026-11-04,Turkana,52.0,male,3,4.0,no,,no,,3,41200.0,no,no
+BR-0411,2026-10-13,Kilifi,53.0,male,9,2.0,yes,86.0,no,,7,58300.0,no,no
+BR-0420,2026-11-03,Samburu,29.0,female,7,3.0,yes,40.0,yes,"5,139",3,26500.0,no,no
+BR-0074,2026-11-10,Tana River,34.0,female,9,3.0,yes,77.0,no,,6,56200.0,yes,no
+BR-0133,2026-10-22,Garissa,45.0,female,10,1.0,yes,41.0,yes,"7,115",1,43300.0,no,no
+BR-0138,2026-10-26,Garissa,29.0,male,8,2.0,yes,69.0,no,,3,50800.0,no,no
+BR-0031,2026-10-21,Kilifi,33.0,female,4,3.0,yes,82.0,yes,6307,2,70800.0,no,yes
+BR-0073,2026-10-18,Samburu,43.0,male,6,4.0,no,,no,,4,15700.0,no,yes
+BR-0071,2026-11-02,Turkana,55.0,female,6,2.0,yes,49.0,no,,4,11300.0,no,no
+BR-0095,2026-10-21,Tana River,49.0,female,4,2.0,yes,83.0,no,,2,30200.0,no,no
+BR-0317,2026-10-09,Tana River,41.0,female,7,2.0,yes,72.0,yes,5909,2,,no,no
+BR-0091,2026-10-24,Turkana,32.0,female,3,1.0,no,,no,,4,27900.0,no,no
+BR-0376,2026-10-09,Turkana,33.0,female,7,0.0,yes,26.0,no,,5,63700.0,no,yes
+BR-0416,2026-10-08,Tana River,,female,10,-0.0,no,,yes,"3,828",1,37700.0,no,no
+BR-0010,2026-10-27,Tana River,23.0,female,3,3.0,yes,84.0,yes,"7,184",1,37600.0,yes,no
+BR-0248,2026-11-10,Tana River,24.0,female,6,3.0,yes,47.0,no,,5,26400.0,yes,no
+BR-0197,2026-11-07,Garissa,,female,10,-0.0,no,,no,,2,20400.0,yes,yes
+BR-0232,2026-10-12,Tana River,53.0,female,6,1.0,yes,42.0,no,,4,19600.0,yes,no
+BR-0193,2026-11-01,Turkana,42.0,female,3,3.0,yes,51.0,no,,7,65600.0,yes,no
+BR-0240,2026-11-04,Turkana,,female,9,1.0,yes,44.0,yes,4837,3,24400.0,yes,no
+BR-0351,2026-10-20,Garissa,41.0,female,9,3.0,yes,39.0,no,,6,34500.0,yes,no
+BR-0229,2026-10-17,Garissa,21.0,male,3,3.0,yes,29.0,yes,"3,614",3,30800.0,no,no
+BR-0056,2026-10-27,Kilifi,50.0,male,5,1.0,no,,no,,3,42700.0,no,yes
+BR-0357,2026-10-31,Kilifi,42.0,male,9,3.0,yes,40.0,yes,"7,871",2,42000.0,no,no
+BR-0057,2026-10-23,Tana River,39.0,female,8,3.0,yes,77.0,yes,7736,3,,yes,no
+BR-0299,2026-11-01,Kilifi,22.0,female,10,2.0,yes,30.0,no,,10,76500.0,no,yes
+BR-0273,2026-10-12,Turkana,22.0,female,10,2.0,yes,71.0,yes,"6,827",0,25900.0,no,no
+BR-0080,2026-10-28,Kilifi,42.0,male,6,2.0,yes,45.0,yes,"6,470",4,40300.0,yes,yes
+BR-0332,2026-10-28,Turkana,34.0,female,5,1.0,yes,80.0,no,,4,87800.0,no,no
+BR-0117,2026-10-19,Kilifi,57.0,male,10,0.0,yes,24.0,no,,4,19300.0,no,no
+BR-0209,2026-10-29,Turkana,22.0,female,9,2.0,no,,no,,1,,no,no
+BR-0195,2026-10-07,Turkana,35.0,female,7,2.0,yes,84.0,no,,2,43900.0,no,yes
+BR-0341,2026-10-27,Turkana,31.0,male,5,2.0,no,,no,,7,52400.0,yes,no
+BR-0185,2026-11-04,Kilifi,51.0,female,4,1.0,yes,85.0,yes,8680,1,31900.0,yes,no
+BR-0219,2026-10-20,Samburu,48.0,female,4,2.0,yes,40.0,yes,"6,000",0,,no,yes
+BR-0040,2026-10-28,Kilifi,39.0,female,3,0.0,yes,37.0,yes,"5,248",3,44000.0,yes,no
+BR-0169,2026-11-01,Tana River,39.0,female,5,4.0,yes,70.0,yes,"7,545",3,107600.0,yes,no
+BR-0384,2026-10-29,Garissa,47.0,female,7,2.0,no,,no,,3,10000.0,no,yes
+BR-0076,2026-10-21,Tana River,32.0,female,10,,yes,45.0,yes,"5,005",3,21900.0,no,no
+BR-0077,2026-10-25,Tana River,33.0,female,8,-0.0,no,,no,,11,91700.0,no,yes
+BR-0419,2026-10-24,Turkana,48.0,male,10,2.0,yes,31.0,yes,7857,6,25700.0,yes,no
+BR-0034,2026-10-09,Tana River,47.0,male,3,,yes,92.0,yes,4736,1,61200.0,yes,yes
+BR-0114,2026-10-20,Garissa,,female,6,2.0,yes,42.0,no,,2,35500.0,yes,no
+BR-0402,2026-11-02,Samburu,23.0,female,7,2.0,yes,59.0,yes,"7,775",1,38700.0,yes,no
+BR-0149,2026-10-14,Tana River,43.0,female,3,-0.0,no,,no,,5,28000.0,yes,no
+BR-0284,2026-10-14,Tana River,51.0,male,7,2.0,yes,95.0,no,,5,30900.0,yes,yes
+BR-0371,2026-10-28,Kilifi,26.0,female,7,2.0,yes,65.0,no,,4,16300.0,no,yes
+BR-0016,2026-11-05,Tana River,,male,8,3.0,yes,77.0,yes,"3,630",4,28000.0,no,no
+BR-0079,2026-10-14,Garissa,41.0,female,9,4.0,yes,88.0,yes,"3,643",1,58800.0,no,yes
+BR-0262,2026-10-22,Kilifi,29.0,male,8,0.0,yes,92.0,no,,7,170400.0,no,no
+BR-0001,2026-10-15,Kilifi,55.0,female,5,2.0,yes,41.0,yes,"6,582",2,34800.0,yes,no
+BR-0020,2026-11-03,Garissa,56.0,female,9,2.0,yes,70.0,yes,"6,235",3,28900.0,no,no
+BR-0272,2026-10-13,Turkana,43.0,female,3,2.0,no,,no,,1,47400.0,yes,yes
+BR-0337,2026-10-16,Turkana,35.0,female,8,1.0,yes,30.0,yes,3516,2,7900.0,no,yes
+BR-0282,2026-10-08,Turkana,57.0,female,4,,yes,44.0,yes,"7,126",3,27600.0,yes,no
+BR-0279,2026-10-31,Samburu,45.0,female,8,3.0,yes,46.0,yes,"3,555",5,43200.0,no,yes
+BR-0078,2026-11-03,Kilifi,43.0,female,5,2.0,yes,86.0,yes,3749,2,44200.0,no,no
+BR-0083,2026-10-21,Kilifi,20.0,female,3,3.0,no,,no,,7,69300.0,yes,yes
+BR-0409,2026-10-17,Turkana,31.0,male,7,4.0,yes,55.0,yes,"6,002",1,5600.0,no,yes
+BR-0105,2026-10-09,Kilifi,47.0,female,7,4.0,yes,60.0,no,,3,87600.0,no,yes
+BR-0026,2026-10-30,Turkana,52.0,female,3,2.0,yes,91.0,yes,5527,4,70800.0,no,no
+BR-0383,2026-11-09,Kilifi,25.0,female,6,3.0,yes,51.0,yes,8135,3,50700.0,no,no
+BR-0173,2026-10-14,Tana River,37.0,male,4,4.0,no,,yes,7228,0,39900.0,no,no
+BR-0370,2026-11-09,Samburu,45.0,male,4,2.0,yes,54.0,yes,"3,714",0,67600.0,no,no
+BR-0313,2026-10-20,Tana River,,female,8,3.0,yes,40.0,yes,"5,766",1,31400.0,yes,no
+BR-0043,2026-10-21,Kilifi,44.0,female,8,2.0,yes,44.0,yes,4669,7,67300.0,yes,yes
+BR-0174,2026-10-16,Samburu,26.0,female,7,1.0,yes,77.0,yes,5046,3,5800.0,yes,no
+BR-0275,2026-10-12,Kilifi,56.0,female,9,2.0,yes,26.0,yes,7940,2,43900.0,no,no
+BR-0125,2026-11-09,Turkana,24.0,female,6,1.0,yes,45.0,no,,6,18200.0,yes,yes
+BR-0297,2026-10-31,Samburu,55.0,female,10,1.0,yes,41.0,no,,3,21800.0,no,no
+BR-0298,2026-10-18,Kilifi,33.0,female,9,2.0,yes,88.0,yes,"4,637",3,41100.0,no,yes
+BR-0374,2026-11-06,Tana River,56.0,female,10,2.0,yes,26.0,yes,"6,250",2,13600.0,yes,no
+BR-0023,2026-10-09,Samburu,45.0,female,6,2.0,yes,89.0,yes,7150,1,53200.0,yes,no
+BR-0047,2026-10-06,Tana River,56.0,female,5,5.0,yes,84.0,yes,8779,4,34100.0,yes,no
+BR-0286,2026-11-05,Tana River,48.0,male,7,2.0,yes,90.0,yes,"6,006",2,14400.0,no,no
+BR-0094,2026-10-29,Tana River,34.0,male,10,2.0,no,,no,,5,37700.0,no,no
+BR-0410,2026-11-10,Samburu,20.0,female,8,1.0,yes,90.0,yes,3661,3,19900.0,yes,no
+BR-0412,2026-10-20,Garissa,32.0,female,7,2.0,yes,95.0,no,,5,27200.0,no,no
+BR-0058,2026-10-07,Garissa,23.0,female,7,1.0,yes,71.0,yes,"6,302",7,17000.0,yes,no
+BR-0415,2026-10-29,Turkana,26.0,female,8,1.0,no,,no,,4,22600.0,no,yes
+BR-0025,2026-11-05,Kilifi,54.0,male,6,4.0,no,,no,,3,37500.0,no,no
+BR-0018,2026-10-07,Turkana,25.0,female,9,4.0,no,,no,,4,19100.0,no,no
+BR-0067,2026-10-20,Garissa,57.0,female,8,3.0,yes,39.0,yes,"3,542",0,,no,no
+BR-0132,2026-10-20,Samburu,44.0,female,7,2.0,no,,no,,5,49900.0,no,no
+BR-0032,2026-10-12,Samburu,,male,9,1.0,yes,32.0,no,,4,11700.0,no,no
+BR-0085,2026-10-14,Turkana,41.0,male,4,0.0,yes,36.0,yes,6014,1,,no,no
+BR-0291,2026-10-20,Kilifi,51.0,female,5,3.0,yes,54.0,yes,8626,5,,no,no
+BR-0375,2026-10-07,Turkana,47.0,female,6,2.0,no,,no,,10,27500.0,yes,no
+BR-0336,2026-10-17,Garissa,32.0,female,4,2.0,yes,26.0,no,,4,24600.0,no,no
+BR-0154,2026-10-20,Garissa,22.0,female,9,1.0,yes,70.0,yes,8168,0,26200.0,no,no
+BR-0247,2026-11-03,Garissa,33.0,female,10,3.0,yes,38.0,no,,2,12700.0,yes,no
+BR-0205,2026-10-31,Turkana,43.0,female,9,,yes,70.0,yes,"6,396",2,14600.0,yes,no
+BR-0211,2026-10-23,Kilifi,27.0,female,10,1.0,yes,85.0,yes,"5,790",5,15300.0,yes,no
+BR-0006,2026-10-05,Samburu,39.0,female,3,2.0,yes,53.0,yes,"8,851",0,6000.0,yes,no
+BR-0046,2026-11-01,Kilifi,49.0,female,8,2.0,yes,94.0,no,,6,27400.0,yes,no
+BR-0343,2026-10-30,Kilifi,45.0,female,9,1.0,yes,37.0,yes,5995,4,21400.0,no,no
+BR-0406,2026-11-10,Samburu,44.0,female,6,2.0,no,,no,,3,46400.0,no,no
+BR-0365,2026-10-29,Garissa,30.0,female,7,0.0,yes,74.0,yes,"3,756",5,15000.0,no,no
+BR-0267,2026-10-14,Tana River,25.0,female,5,2.0,yes,39.0,no,,7,97500.0,no,yes
+BR-0017,2026-10-14,Garissa,37.0,female,8,5.0,yes,76.0,yes,7321,3,18300.0,yes,no
+BR-0392,2026-11-01,Turkana,44.0,female,3,3.0,no,,no,,7,26700.0,no,no
+BR-0249,2026-10-29,Tana River,26.0,male,9,1.0,no,,no,,2,15400.0,yes,no
+BR-0348,2026-10-27,Tana River,56.0,male,7,2.0,yes,81.0,yes,6509,1,17600.0,yes,yes
+BR-0004,2026-10-06,Kilifi,50.0,female,9,0.0,yes,93.0,yes,8514,3,30800.0,no,no
+BR-0019,2026-10-29,Kilifi,33.0,female,3,2.0,yes,67.0,yes,"7,593",2,53400.0,no,no
+BR-0315,2026-10-16,Tana River,48.0,female,4,3.0,yes,82.0,yes,"5,333",2,63800.0,no,no
+BR-0061,2026-10-05,Kilifi,36.0,female,3,2.0,no,,no,,5,30100.0,no,no
+BR-0204,2026-10-18,Turkana,52.0,female,3,2.0,yes,38.0,yes,4608,3,,no,no
+BR-0155,2026-10-24,Turkana,,female,7,2.0,yes,71.0,yes,"8,572",3,17100.0,yes,yes
+BR-0064,2026-11-06,Kilifi,20.0,male,10,1.0,no,,no,,4,22100.0,no,yes
+BR-0111,2026-10-08,Tana River,42.0,female,10,2.0,no,,no,,8,26000.0,no,yes
+BR-0269,2026-11-08,Turkana,20.0,male,3,0.0,yes,45.0,yes,"8,237",2,21200.0,yes,no
+BR-0397,2026-10-05,Kilifi,37.0,male,9,3.0,yes,95.0,yes,"8,749",1,22500.0,no,no
+BR-0127,2026-10-27,Tana River,20.0,female,7,1.0,yes,62.0,yes,6492,1,19900.0,yes,yes
+BR-0325,2026-10-24,Kilifi,50.0,male,8,3.0,yes,46.0,yes,5211,1,11600.0,no,no
+BR-0350,2026-10-05,Turkana,33.0,female,4,4.0,yes,59.0,yes,8119,2,12300.0,no,no
+BR-0401,2026-10-23,Tana River,51.0,male,7,3.0,yes,44.0,yes,"3,770",4,34100.0,no,no
+BR-0027,2026-11-04,Garissa,57.0,female,10,5.0,yes,25.0,yes,3747,1,11900.0,no,no
+BR-0008,2026-10-06,Kilifi,35.0,female,5,0.0,no,,no,,4,23500.0,no,yes
+BR-0200,2026-11-04,Tana River,23.0,male,7,3.0,no,,no,,3,41400.0,no,no
+BR-0395,2026-10-28,Turkana,46.0,female,4,1.0,yes,30.0,no,,1,32300.0,no,no
+BR-0109,2026-11-09,Turkana,37.0,female,10,1.0,yes,38.0,yes,"8,192",0,45900.0,no,no
+BR-0102,2026-10-19,Kilifi,32.0,male,3,3.0,yes,91.0,yes,4962,3,28100.0,yes,yes
+BR-0362,2026-10-22,Turkana,53.0,male,3,2.0,no,,yes,4832,0,,no,no
+BR-0030,2026-10-06,Kilifi,28.0,female,7,3.0,yes,40.0,no,,5,38800.0,no,yes
+BR-0141,2026-10-26,Garissa,31.0,female,9,2.0,yes,65.0,yes,8222,2,24100.0,no,no
+BR-0396,2026-10-17,Tana River,35.0,female,4,3.0,no,,no,,3,40600.0,yes,no
+BR-0119,2026-11-09,Tana River,38.0,male,7,3.0,yes,56.0,yes,"6,541",1,15800.0,no,no
+BR-0115,2026-11-03,Turkana,38.0,female,10,4.0,yes,44.0,no,,5,34300.0,yes,yes
+BR-0300,2026-10-24,Garissa,50.0,female,9,2.0,yes,28.0,yes,"7,847",0,46800.0,no,no
+BR-0100,2026-10-23,Samburu,46.0,male,5,3.0,yes,69.0,yes,"4,148",5,104100.0,yes,yes
+BR-0142,2026-10-30,Garissa,49.0,female,4,2.0,no,,no,,5,13500.0,no,no
+BR-0156,2026-10-28,Kilifi,25.0,female,9,0.0,no,,no,,8,32200.0,no,no
+BR-0377,2026-10-23,Samburu,47.0,female,4,3.0,yes,36.0,yes,"7,621",4,34500.0,no,yes
+BR-0312,2026-10-23,Tana River,36.0,female,5,4.0,yes,79.0,yes,3995,3,17100.0,no,no
+BR-0212,2026-10-18,Garissa,29.0,female,8,3.0,yes,45.0,no,,2,21700.0,yes,no
+BR-0153,2026-10-12,Turkana,42.0,male,5,3.0,yes,83.0,yes,"6,741",3,44500.0,no,yes
+BR-0292,2026-10-29,Turkana,54.0,male,9,1.0,no,,no,,4,22400.0,no,no
+BR-0110,2026-10-15,Samburu,48.0,male,8,4.0,yes,61.0,no,,5,31300.0,no,yes
+BR-0181,2026-10-07,Samburu,48.0,female,9,3.0,yes,37.0,yes,"4,177",4,15100.0,no,no
+BR-0194,2026-10-16,Kilifi,55.0,female,4,3.0,yes,73.0,yes,"8,740",2,22200.0,no,no
+BR-0158,2026-10-18,Garissa,31.0,female,6,3.0,yes,53.0,no,,8,43400.0,no,no
+BR-0182,2026-10-07,Samburu,31.0,female,7,2.0,no,,no,,4,21300.0,no,no
+BR-0084,2026-10-10,Turkana,42.0,male,7,0.0,yes,86.0,yes,"7,730",2,,no,no
+BR-0178,2026-10-23,Samburu,42.0,female,8,2.0,yes,35.0,yes,3521,2,40100.0,no,yes
+BR-0166,2026-11-08,Tana River,43.0,female,9,3.0,no,,no,,4,67500.0,no,yes
+BR-0075,2026-10-26,Turkana,43.0,female,7,2.0,yes,57.0,yes,"4,662",1,25700.0,no,no
+BR-0210,2026-10-09,Garissa,37.0,male,3,2.0,yes,27.0,no,,4,66600.0,no,yes
+BR-0120,2026-10-20,Garissa,39.0,female,7,3.0,yes,66.0,no,,7,19900.0,yes,no
+BR-0223,2026-10-10,Kilifi,47.0,female,5,3.0,yes,51.0,yes,"7,247",1,26000.0,no,no
+BR-0250,2026-10-10,Tana River,56.0,female,8,2.0,yes,51.0,yes,"7,923",4,24500.0,no,no
+BR-0239,2026-10-20,Turkana,37.0,female,6,3.0,no,,no,,3,17800.0,no,yes
+BR-0335,2026-10-05,Turkana,44.0,male,8,1.0,yes,35.0,no,,4,211700.0,no,no
+BR-0321,2026-10-26,Samburu,53.0,female,5,1.0,yes,51.0,yes,4906,3,,no,no
+BR-0354,2026-10-31,Garissa,45.0,female,8,1.0,yes,49.0,yes,"6,159",1,34200.0,yes,no
+BR-0382,2026-10-25,Samburu,41.0,female,3,0.0,yes,33.0,no,,2,13700.0,no,yes
+BR-0328,2026-10-19,Garissa,25.0,male,3,5.0,yes,41.0,yes,"8,320",0,56100.0,no,no
+BR-0342,2026-11-08,Samburu,45.0,male,8,2.0,yes,47.0,yes,5075,2,15700.0,yes,no
+BR-0037,2026-10-24,Turkana,44.0,male,5,1.0,yes,34.0,no,,3,39900.0,yes,yes
+BR-0140,2026-10-25,Turkana,,female,5,0.0,yes,61.0,no,,3,30600.0,yes,no
+BR-0311,2026-10-18,Garissa,40.0,female,3,2.0,yes,26.0,yes,"5,483",8,28300.0,no,no
+BR-0177,2026-10-19,Tana River,34.0,female,6,3.0,yes,86.0,yes,5113,1,11900.0,no,no
+BR-0226,2026-10-19,Samburu,29.0,female,9,0.0,yes,69.0,yes,"4,814",6,35900.0,no,no
+BR-0303,2026-11-08,Garissa,22.0,female,4,2.0,yes,67.0,no,,2,11300.0,no,no
+BR-0060,2026-10-27,Turkana,27.0,female,6,2.0,no,,no,,7,20400.0,no,yes
+BR-0112,2026-10-16,Turkana,53.0,female,5,3.0,yes,25.0,yes,5339,1,,no,yes
+BR-0334,2026-10-11,Samburu,55.0,male,3,1.0,yes,42.0,no,,1,15700.0,no,yes
+BR-0199,2026-10-21,Turkana,47.0,male,5,3.0,yes,30.0,yes,5969,3,109500.0,yes,no
+BR-0007,2026-10-10,Kilifi,36.0,male,3,2.0,yes,50.0,yes,5602,6,44900.0,no,no
+BR-0379,2026-11-03,Tana River,34.0,male,4,2.0,no,,no,,4,65700.0,no,yes
+BR-0308,2026-11-02,Garissa,28.0,female,7,2.0,no,,no,,4,8000.0,no,yes
+BR-0159,2026-11-09,Kilifi,28.0,female,9,1.0,no,,no,,5,15400.0,no,no
+BR-0151,2026-10-17,Kilifi,33.0,female,3,4.0,yes,94.0,no,,2,46900.0,yes,yes
+BR-0011,2026-11-10,Tana River,49.0,male,5,1.0,yes,26.0,no,,3,70200.0,yes,no
+BR-0221,2026-11-02,Tana River,40.0,male,4,2.0,no,,no,,0,103100.0,no,yes
+BR-0104,2026-10-22,Samburu,56.0,female,4,1.0,no,,no,,2,21100.0,yes,no
+BR-0082,2026-10-26,Tana River,35.0,female,4,3.0,yes,41.0,yes,"8,070",2,,no,no
+BR-0394,2026-11-01,Kilifi,,female,7,3.0,yes,28.0,yes,"3,959",3,17000.0,no,yes
+BR-0266,2026-10-11,Turkana,24.0,female,3,3.0,yes,32.0,yes,"3,668",1,75800.0,yes,no
+BR-0168,2026-10-23,Kilifi,40.0,female,10,2.0,yes,71.0,yes,"5,433",5,,no,no
+BR-0398,2026-10-09,Tana River,36.0,female,9,4.0,yes,26.0,yes,4180,3,53500.0,no,no
+BR-0238,2026-10-11,Kilifi,38.0,female,9,2.0,no,,no,,4,8300.0,no,no
+BR-0245,2026-10-12,Garissa,33.0,female,7,2.0,no,,no,,4,21200.0,no,no
+BR-0400,2026-10-06,Tana River,24.0,female,5,2.0,yes,81.0,no,,7,51600.0,yes,yes
+BR-0418,2026-10-25,Kilifi,52.0,female,6,1.0,yes,50.0,yes,"5,478",1,58300.0,no,no
+BR-0090,2026-10-26,Garissa,27.0,female,7,0.0,yes,50.0,no,,10,12400.0,no,yes
+BR-0224,2026-10-31,Samburu,,female,3,2.0,yes,24.0,yes,"6,473",4,39000.0,no,no
+BR-0164,2026-11-06,Turkana,52.0,female,8,1.0,yes,45.0,yes,5413,4,18500.0,no,yes
+BR-0196,2026-11-01,Turkana,24.0,female,3,3.0,yes,36.0,yes,7262,0,39900.0,no,yes
+BR-0148,2026-10-16,Garissa,57.0,female,9,3.0,yes,29.0,yes,8213,2,22900.0,no,no
+BR-0003,2026-11-07,Samburu,21.0,female,6,1.0,yes,77.0,no,,2,23000.0,no,yes
+BR-0093,2026-10-14,Tana River,33.0,male,6,2.0,yes,90.0,yes,"6,606",5,22200.0,no,no
+BR-0070,2026-10-08,Tana River,47.0,male,5,1.0,yes,34.0,yes,"7,787",2,,no,yes
+BR-0228,2026-10-28,Garissa,26.0,female,3,0.0,yes,31.0,yes,"7,421",2,25000.0,no,no
+BR-0124,2026-10-13,Tana River,29.0,male,10,2.0,yes,62.0,yes,4005,1,15100.0,yes,no
+BR-0097,2026-10-10,Tana River,32.0,male,5,4.0,yes,38.0,no,,4,47300.0,yes,no
+BR-0144,2026-10-28,Garissa,53.0,male,5,2.0,yes,86.0,yes,"5,083",1,22200.0,no,no
+BR-0323,2026-11-05,Tana River,35.0,female,7,1.0,no,,no,,4,17600.0,no,no
+BR-0305,2026-10-17,Samburu,44.0,male,7,2.0,yes,56.0,no,,2,25800.0,no,no
+BR-0098,2026-10-10,Turkana,26.0,male,4,2.0,yes,81.0,yes,"5,662",1,33400.0,no,no
+BR-0319,2026-10-19,Tana River,30.0,female,3,2.0,yes,37.0,no,,6,11100.0,yes,yes
+BR-0069,2026-10-18,Turkana,50.0,female,8,3.0,yes,81.0,yes,"5,539",1,298300.0,no,no
+BR-0024,2026-11-02,Samburu,27.0,male,9,2.0,yes,38.0,yes,5557,1,20300.0,no,yes
+BR-0038,2026-11-01,Garissa,34.0,male,8,1.0,yes,42.0,yes,6713,0,37800.0,no,no
+BR-0145,2026-10-26,Garissa,49.0,male,4,1.0,yes,49.0,yes,6631,3,15300.0,yes,yes
+BR-0123,2026-11-05,Turkana,37.0,female,5,2.0,yes,46.0,no,,5,60500.0,no,no
+BR-0230,2026-10-05,Turkana,55.0,female,7,,yes,58.0,yes,6253,1,31300.0,yes,yes
+BR-0203,2026-10-20,Garissa,26.0,female,3,2.0,yes,33.0,yes,"7,149",6,10700.0,no,no
+BR-0183,2026-11-06,Garissa,52.0,female,10,2.0,yes,74.0,yes,"4,939",4,15100.0,no,no
+BR-0068,2026-10-11,Tana River,34.0,male,3,1.0,yes,81.0,yes,5891,1,20100.0,yes,no
+BR-0368,2026-10-31,Kilifi,40.0,female,7,2.0,yes,58.0,yes,"6,871",3,32100.0,no,yes
+BR-0404,2026-10-23,Turkana,45.0,male,7,3.0,yes,76.0,yes,"8,838",2,19100.0,no,no
+BR-0246,2026-11-05,Samburu,25.0,female,4,0.0,no,,no,,5,29400.0,no,yes
+BR-0251,2026-10-23,Garissa,23.0,female,5,1.0,no,,no,,4,5000.0,no,no
+BR-0339,2026-10-14,Turkana,47.0,male,9,1.0,no,,no,,6,,yes,no
+BR-0254,2026-10-19,Tana River,56.0,female,5,4.0,yes,41.0,no,,7,53200.0,no,no
+BR-0126,2026-10-26,Garissa,21.0,male,4,2.0,yes,24.0,no,,4,71600.0,no,no
+BR-0147,2026-10-27,Tana River,23.0,female,5,2.0,yes,39.0,no,,9,10000.0,yes,yes
+BR-0326,2026-10-08,Garissa,24.0,female,5,3.0,yes,86.0,no,,5,,no,yes
+BR-0087,2026-10-25,Kilifi,39.0,female,9,1.0,yes,63.0,no,,5,34500.0,no,no
+BR-0358,2026-11-10,Kilifi,21.0,female,7,0.0,yes,32.0,yes,"7,857",3,23600.0,no,no
+BR-0220,2026-10-16,Tana River,32.0,female,6,1.0,yes,60.0,no,,2,62100.0,yes,no
+BR-0235,2026-10-22,Samburu,32.0,male,6,4.0,yes,24.0,yes,8233,1,28800.0,no,no
+BR-0359,2026-11-03,Garissa,57.0,male,3,3.0,yes,54.0,yes,"5,230",1,26500.0,no,no
+BR-0369,2026-10-15,Tana River,48.0,male,6,2.0,yes,34.0,yes,"8,292",1,17600.0,no,no
+BR-0399,2026-10-16,Tana River,29.0,female,9,1.0,yes,57.0,yes,3700,4,33000.0,yes,no
+BR-0322,2026-10-23,Garissa,22.0,male,4,2.0,yes,67.0,yes,"7,453",3,27600.0,no,no
+BR-0184,2026-11-05,Tana River,34.0,female,6,2.0,yes,70.0,no,,2,,yes,yes
+BR-0276,2026-10-23,Tana River,35.0,male,3,4.0,yes,64.0,no,,4,8100.0,no,no
+BR-0302,2026-10-17,Turkana,43.0,male,5,2.0,yes,49.0,yes,4306,4,45400.0,no,no
+BR-0381,2026-10-29,Garissa,53.0,male,8,0.0,yes,57.0,yes,"8,494",3,5800.0,yes,no
+BR-0330,2026-11-07,Tana River,,female,3,2.0,no,,no,,7,30100.0,yes,no
+BR-0130,2026-10-06,Garissa,56.0,female,10,2.0,yes,50.0,yes,6018,1,53300.0,yes,yes
+BR-0039,2026-10-25,Tana River,35.0,female,7,1.0,no,,yes,"5,204",0,44700.0,yes,no
+BR-0012,2026-11-03,Samburu,53.0,female,3,3.0,yes,83.0,yes,"5,984",2,61500.0,no,yes
+BR-0288,2026-10-28,Tana River,37.0,female,9,2.0,no,,no,,4,23100.0,no,yes
+BR-0186,2026-10-07,Kilifi,35.0,female,3,3.0,yes,29.0,yes,7303,1,24000.0,no,no
+BR-0256,2026-10-07,Kilifi,26.0,male,10,3.0,yes,57.0,yes,4725,2,78500.0,no,no
+BR-0113,2026-10-27,Tana River,33.0,male,6,2.0,yes,69.0,no,,9,21800.0,no,no
+BR-0180,2026-10-09,Kilifi,47.0,female,10,2.0,yes,35.0,no,,6,20900.0,no,yes
+BR-0356,2026-10-28,Garissa,52.0,female,4,4.0,yes,35.0,yes,4937,2,10800.0,no,no
+BR-0405,2026-11-06,Samburu,24.0,female,7,3.0,yes,45.0,yes,"6,430",2,70100.0,yes,no
+BR-0287,2026-11-05,Turkana,34.0,female,8,2.0,no,,no,,4,33000.0,no,yes
+BR-0278,2026-10-26,Garissa,40.0,female,3,2.0,yes,54.0,no,,7,23300.0,no,no
+BR-0118,2026-10-28,Kilifi,27.0,female,9,1.0,yes,35.0,yes,"5,682",0,48900.0,no,no
+BR-0391,2026-11-04,Garissa,27.0,female,4,-0.0,yes,50.0,yes,8995,1,38000.0,no,no
+BR-0295,2026-10-27,Kilifi,41.0,male,6,3.0,no,,no,,4,28900.0,no,no
+BR-0408,2026-10-22,Kilifi,45.0,female,8,2.0,yes,60.0,yes,"5,003",2,33700.0,no,no
+BR-0306,2026-10-22,Garissa,50.0,female,6,3.0,yes,37.0,no,,4,17900.0,yes,yes
+BR-0234,2026-10-24,Garissa,49.0,female,5,4.0,yes,52.0,yes,5768,2,27400.0,yes,no
+BR-0385,2026-10-20,Tana River,42.0,female,4,2.0,yes,30.0,no,,4,23700.0,no,yes
+BR-0263,2026-11-08,Tana River,53.0,female,4,1.0,yes,86.0,no,,5,23000.0,no,no
+BR-0165,2026-10-09,Garissa,48.0,female,5,3.0,yes,49.0,no,,5,,no,yes
+BR-0347,2026-10-10,Samburu,43.0,female,4,1.0,yes,31.0,yes,"4,910",2,25300.0,no,no
+BR-0137,2026-10-08,Samburu,28.0,female,7,1.0,yes,93.0,no,,3,73300.0,no,no
+BR-0198,2026-10-05,Samburu,54.0,female,6,4.0,yes,76.0,yes,5852,1,45800.0,yes,yes
+BR-0259,2026-10-06,Turkana,56.0,female,6,2.0,yes,45.0,no,,7,14400.0,yes,yes
+BR-0233,2026-11-01,Samburu,20.0,female,3,2.0,yes,77.0,yes,"7,917",0,20200.0,no,no
+BR-0116,2026-10-27,Samburu,27.0,male,10,2.0,yes,68.0,no,,3,45300.0,no,no
+BR-0121,2026-10-10,Garissa,22.0,female,10,0.0,yes,31.0,no,,5,20500.0,no,no
+BR-0225,2026-11-01,Tana River,32.0,female,6,2.0,yes,90.0,yes,8914,2,16300.0,yes,no
+BR-0403,2026-11-09,Kilifi,32.0,male,4,1.0,yes,84.0,no,,6,19100.0,no,no
+BR-0285,2026-11-05,Garissa,51.0,male,4,1.0,no,,no,,6,34200.0,no,no
+BR-0128,2026-10-16,Turkana,38.0,female,5,3.0,yes,85.0,yes,6292,5,26100.0,no,no
+BR-0352,2026-10-15,Turkana,26.0,female,4,2.0,yes,34.0,no,,3,26800.0,yes,no
+BR-0108,2026-10-09,Tana River,23.0,female,6,0.0,no,,no,,3,27600.0,no,yes
+BR-0372,2026-11-02,Tana River,31.0,female,10,3.0,yes,33.0,yes,4200,2,22100.0,no,yes
+BR-0134,2026-10-22,Tana River,38.0,female,8,1.0,yes,55.0,yes,"8,510",3,,no,yes
+BR-0355,2026-10-24,Garissa,57.0,female,3,3.0,yes,62.0,yes,3723,2,34400.0,yes,no
+BR-0045,2026-11-04,Kilifi,40.0,female,7,2.0,yes,93.0,yes,4817,5,10400.0,no,no
+BR-0390,2026-10-15,Samburu,35.0,male,9,2.0,yes,25.0,no,,5,28700.0,yes,yes
+BR-0066,2026-10-31,Garissa,57.0,female,4,1.0,yes,75.0,no,,3,172000.0,no,yes
+BR-0086,2026-11-09,Turkana,55.0,female,10,2.0,no,,no,,4,53900.0,no,no
+BR-0243,2026-11-09,Tana River,51.0,female,4,2.0,yes,39.0,yes,"3,754",2,30100.0,no,yes
+BR-0187,2026-10-07,Tana River,24.0,female,10,5.0,yes,68.0,no,,4,96000.0,no,no
+BR-0160,2026-10-23,Kilifi,41.0,female,6,2.0,yes,62.0,yes,4162,3,56500.0,no,no
+BR-0013,2026-11-09,Garissa,44.0,female,10,1.0,yes,41.0,yes,6388,3,27000.0,no,yes
+BR-0036,2026-10-23,Turkana,53.0,male,7,2.0,yes,32.0,yes,"4,860",1,27000.0,no,yes
+BR-0029,2026-10-21,Turkana,29.0,female,3,4.0,yes,69.0,yes,"3,957",3,26400.0,no,yes
+BR-0171,2026-10-14,Tana River,23.0,female,6,2.0,no,,no,,3,64200.0,yes,no
+BR-0143,2026-10-25,Samburu,31.0,male,5,3.0,yes,51.0,yes,"3,528",4,33700.0,no,no
+BR-0366,2026-11-07,Tana River,57.0,male,10,2.0,yes,48.0,no,,6,6400.0,no,no
+BR-0290,2026-10-29,Turkana,25.0,female,3,1.0,yes,71.0,yes,"6,679",2,47600.0,no,no
+BR-0222,2026-10-30,Garissa,40.0,female,3,4.0,yes,61.0,no,,4,16400.0,yes,yes
+BR-0096,2026-11-08,Garissa,24.0,female,6,3.0,yes,73.0,no,,2,51100.0,no,no
+BR-0052,2026-10-31,Turkana,54.0,female,5,3.0,yes,77.0,yes,6539,3,33400.0,no,yes
+BR-0241,2026-11-08,Kilifi,34.0,female,7,2.0,yes,61.0,no,,7,16300.0,no,no
+BR-0318,2026-11-05,Kilifi,57.0,female,9,3.0,no,,no,,7,34300.0,yes,no
+BR-0324,2026-10-24,Garissa,37.0,male,6,2.0,no,,no,,3,38800.0,yes,no
+BR-0179,2026-10-06,Samburu,39.0,male,5,2.0,no,,no,,4,56100.0,yes,yes
+BR-0042,2026-11-05,Kilifi,48.0,female,6,3.0,yes,24.0,yes,8067,1,59500.0,yes,no
+BR-0413,2026-10-07,Turkana,50.0,female,5,3.0,yes,72.0,yes,"7,554",3,32300.0,no,no
+BR-0207,2026-10-13,Turkana,44.0,male,8,0.0,yes,73.0,yes,"3,925",2,135000.0,no,no
+BR-0283,2026-10-14,Tana River,25.0,female,3,,no,,yes,"5,505",2,6700.0,yes,no
+BR-0255,2026-10-17,Tana River,25.0,male,4,1.0,yes,53.0,no,,3,74900.0,no,yes
+BR-0353,2026-10-11,Garissa,23.0,male,8,-0.0,yes,57.0,yes,"8,510",2,43700.0,no,no
+BR-0005,2026-10-05,Turkana,33.0,female,4,2.0,yes,59.0,no,,3,68000.0,yes,yes
+BR-0257,2026-11-04,Kilifi,34.0,female,6,2.0,yes,24.0,yes,"7,615",2,47600.0,yes,yes
+BR-0380,2026-10-21,Kilifi,35.0,female,5,3.0,no,,no,,4,29900.0,yes,no
+BR-0101,2026-10-30,Samburu,21.0,female,3,3.0,yes,75.0,yes,"5,550",3,26900.0,no,no
+BR-0227,2026-11-08,Turkana,31.0,female,4,3.0,yes,57.0,yes,5495,1,25400.0,no,no
+BR-0363,2026-11-10,Turkana,48.0,male,10,3.0,yes,59.0,no,,6,81700.0,no,yes
+BR-0214,2026-11-09,Kilifi,46.0,male,4,3.0,yes,89.0,no,,5,30600.0,yes,yes
+BR-0172,2026-11-03,Garissa,29.0,female,4,3.0,yes,40.0,no,,4,15400.0,no,yes
+BR-0099,2026-10-22,Turkana,31.0,female,3,-0.0,yes,49.0,yes,8460,4,,yes,no
+BR-0293,2026-11-03,Samburu,45.0,female,7,1.0,yes,59.0,yes,"5,878",3,21500.0,no,no
+BR-0216,2026-11-10,Kilifi,,male,5,2.0,yes,53.0,no,,7,43500.0,no,no
+BR-0062,2026-10-06,Garissa,48.0,female,5,2.0,yes,70.0,no,,11,33000.0,yes,yes
+BR-0048,2026-10-12,Tana River,41.0,male,4,1.0,yes,48.0,yes,"4,380",1,13300.0,no,no
+BR-0033,2026-10-09,Tana River,53.0,male,6,1.0,yes,41.0,no,,5,44300.0,no,no
+BR-0268,2026-11-07,Turkana,54.0,female,4,5.0,yes,48.0,yes,4231,3,14500.0,yes,no
+BR-0201,2026-10-31,Kilifi,34.0,female,9,1.0,yes,36.0,no,,6,44200.0,no,yes
+BR-0378,2026-11-01,Tana River,48.0,female,7,2.0,yes,49.0,no,,3,71200.0,yes,no
+BR-0028,2026-11-05,Turkana,54.0,female,4,,yes,77.0,no,,9,28800.0,no,no
+BR-0333,2026-10-19,Kilifi,25.0,female,6,2.0,yes,79.0,no,,0,10500.0,no,no
+BR-0231,2026-10-29,Turkana,22.0,female,5,5.0,yes,70.0,yes,8200,2,33300.0,no,no
+BR-0261,2026-10-22,Turkana,26.0,female,9,2.0,no,,no,,10,31100.0,no,yes
+BR-0289,2026-10-25,Garissa,51.0,male,6,3.0,yes,59.0,no,,5,11600.0,no,yes
+BR-0163,2026-10-25,Tana River,51.0,female,7,2.0,yes,38.0,yes,"5,094",1,13600.0,no,yes
+BR-0361,2026-11-06,Samburu,31.0,male,5,0.0,yes,40.0,yes,"5,105",2,18000.0,no,no
+BR-0139,2026-10-17,Kilifi,25.0,female,3,3.0,yes,25.0,no,,5,18300.0,no,no
+BR-0063,2026-10-13,Garissa,37.0,female,7,2.0,yes,42.0,yes,6658,2,26000.0,yes,yes
+BR-0136,2026-10-13,Turkana,24.0,male,7,2.0,yes,59.0,no,,6,16800.0,no,yes
+BR-0129,2026-11-08,Turkana,23.0,female,10,3.0,yes,66.0,yes,"7,807",0,14600.0,no,yes
+BR-0009,2026-11-04,Turkana,,female,10,1.0,yes,27.0,yes,"7,130",1,15700.0,no,no
+BR-0327,2026-10-05,Kilifi,36.0,female,9,4.0,yes,56.0,no,,7,44400.0,yes,no
+BR-0065,2026-10-21,Garissa,27.0,male,9,2.0,yes,65.0,no,,7,23200.0,no,yes
+BR-0301,2026-11-06,Kilifi,44.0,male,5,2.0,no,,no,,2,48100.0,yes,no
+BR-0015,2026-10-15,Tana River,26.0,female,9,2.0,no,,yes,"7,858",2,54600.0,no,no
+BR-0157,2026-10-24,Tana River,55.0,female,8,-0.0,yes,28.0,no,,6,12300.0,yes,no
+BR-0041,2026-10-08,Tana River,23.0,female,9,2.0,yes,65.0,no,,4,15000.0,yes,yes
+BR-0389,2026-10-10,Turkana,32.0,male,10,3.0,yes,74.0,no,,1,18900.0,no,yes
+BR-0393,2026-11-09,Garissa,35.0,female,3,4.0,yes,66.0,yes,"8,153",0,62000.0,no,no
+BR-0217,2026-10-21,Turkana,41.0,female,6,2.0,yes,83.0,no,,2,22500.0,no,yes
+BR-0280,2026-10-23,Samburu,27.0,female,7,2.0,yes,43.0,yes,"6,548",3,45900.0,no,yes
+BR-0367,2026-10-24,Kilifi,37.0,female,7,2.0,no,,no,,9,63300.0,no,no
+BR-0338,2026-10-12,Kilifi,47.0,female,8,3.0,yes,83.0,no,,8,19800.0,no,no
+BR-0237,2026-10-31,Garissa,30.0,female,7,3.0,yes,37.0,yes,4364,2,37300.0,yes,no
+BR-0208,2026-10-27,Kilifi,35.0,male,6,3.0,no,,no,,2,24900.0,no,no
+BR-0213,2026-10-23,Turkana,53.0,female,6,-0.0,no,,no,,5,71300.0,yes,no
+BR-0296,2026-10-07,Samburu,21.0,female,4,2.0,yes,66.0,no,,6,31400.0,no,no
+BR-0387,2026-10-08,Kilifi,47.0,female,5,3.0,yes,51.0,yes,8220,0,83200.0,yes,no
+BR-0252,2026-10-21,Samburu,38.0,female,4,1.0,yes,73.0,yes,5448,3,13500.0,no,no
+BR-0414,2026-11-03,Samburu,27.0,female,9,1.0,yes,49.0,yes,7397,3,3600.0,no,no
+BR-0388,2026-11-10,Samburu,54.0,female,8,3.0,yes,24.0,yes,"3,683",1,19900.0,no,no
+BR-0304,2026-11-05,Garissa,,female,10,1.0,yes,94.0,no,,1,16100.0,no,yes
+BR-0270,2026-10-06,Turkana,32.0,male,10,2.0,no,,yes,"6,738",1,14400.0,no,yes
+BR-0202,2026-11-05,Samburu,30.0,female,5,1.0,yes,67.0,yes,8305,1,47600.0,yes,no
+BR-0162,2026-11-01,Samburu,23.0,male,10,1.0,no,,no,,6,62600.0,no,no
+BR-0044,2026-10-10,Tana River,47.0,female,10,-0.0,yes,46.0,no,,4,33900.0,no,yes
+BR-0218,2026-11-02,Turkana,53.0,male,6,3.0,yes,86.0,no,,6,87400.0,yes,no
+BR-0191,2026-10-23,Samburu,21.0,male,5,3.0,yes,78.0,yes,7842,3,31300.0,no,no
+BR-0310,2026-11-05,Turkana,55.0,female,10,2.0,yes,76.0,yes,"7,273",1,,no,no
+BR-0260,2026-10-21,Garissa,27.0,male,6,3.0,yes,47.0,yes,7796,2,66400.0,yes,no
+BR-0106,2026-10-09,Kilifi,29.0,female,3,1.0,no,,no,,6,78500.0,no,yes
+BR-0054,2026-11-10,Kilifi,52.0,male,9,3.0,yes,63.0,yes,"7,033",2,38000.0,no,yes
+BR-0002,2026-10-29,Tana River,20.0,female,10,1.0,yes,50.0,yes,8801,1,,no,yes
+BR-0050,2026-10-15,Turkana,23.0,female,9,4.0,no,,no,,2,11100.0,no,no
+BR-0081,2026-11-06,Kilifi,34.0,male,7,2.0,yes,55.0,no,,4,21800.0,no,yes
+BR-0206,2026-10-10,Tana River,26.0,male,3,3.0,yes,72.0,yes,7387,1,19700.0,no,no
+BR-0035,2026-10-30,Garissa,44.0,male,10,3.0,yes,77.0,yes,"5,661",3,26100.0,no,no
+BR-0264,2026-10-10,Turkana,21.0,female,4,2.0,yes,94.0,yes,"8,698",3,118300.0,no,yes
+BR-0092,2026-10-30,Kilifi,34.0,male,6,0.0,yes,88.0,yes,"3,812",1,,yes,no
+BR-0340,2026-10-05,Samburu,37.0,female,8,5.0,yes,60.0,yes,6290,1,,no,yes
+BR-0053,2026-10-24,Kilifi,46.0,male,9,2.0,no,,no,,2,9400.0,no,yes
+BR-0346,2026-10-16,Kilifi,37.0,female,10,3.0,yes,26.0,no,,4,11800.0,no,yes
+BR-0265,2026-10-16,Samburu,34.0,female,7,1.0,yes,53.0,no,,3,26600.0,no,no
+BR-0242,2026-11-10,Kilifi,40.0,female,5,0.0,yes,95.0,yes,8318,2,93000.0,no,yes
+BR-0014,2026-10-13,Kilifi,35.0,female,8,4.0,no,,no,,9,54900.0,yes,yes
+BR-0316,2026-10-26,Tana River,20.0,female,5,1.0,no,,no,,1,26600.0,no,yes
+BR-0089,2026-10-20,Turkana,22.0,female,8,2.0,yes,57.0,no,,4,32700.0,no,yes
+BR-0274,2026-10-15,Garissa,37.0,male,4,-0.0,yes,59.0,yes,4879,3,30800.0,no,no
+BR-0167,2026-11-05,Kilifi,35.0,female,8,3.0,yes,57.0,yes,"8,117",5,95500.0,yes,no
+BR-0329,2026-11-10,Garissa,,female,9,1.0,yes,76.0,no,,2,17400.0,no,no
+BR-0417,2026-10-13,Turkana,55.0,female,4,2.0,yes,92.0,yes,"7,108",2,41200.0,yes,yes
+BR-0135,2026-10-10,Garissa,53.0,female,4,1.0,yes,66.0,yes,"4,719",2,20600.0,yes,no
+BR-0307,2026-10-24,Tana River,51.0,female,10,1.0,no,,no,,1,14100.0,no,no
+BR-0407,2026-11-05,Tana River,47.0,female,9,2.0,yes,72.0,no,,5,14500.0,yes,no
+BR-0320,2026-10-17,Samburu,30.0,female,7,3.0,no,,no,,4,27900.0,yes,no
+BR-0244,2026-10-25,Garissa,36.0,female,5,3.0,yes,28.0,yes,"5,587",1,33600.0,no,no
+BR-0055,2026-11-01,Kilifi,52.0,female,10,3.0,no,,no,,5,28600.0,no,yes
+BR-0364,2026-11-02,Turkana,48.0,male,3,2.0,yes,39.0,no,,5,50400.0,no,no
+BR-0051,2026-10-08,Turkana,49.0,female,7,3.0,no,,no,,5,45500.0,no,yes
+BR-0175,2026-10-24,Turkana,24.0,female,5,2.0,yes,71.0,yes,6128,3,13600.0,no,yes
+BR-0190,2026-10-17,Tana River,49.0,female,3,1.0,yes,69.0,yes,4009,1,14300.0,no,no
+BR-0251,2026-10-23,Garissa,23.0,female,5,1.0,no,,no,,4,5000.0,no,no
+BR-0188,2026-10-15,Turkana,48.0,female,10,0.0,yes,32.0,no,,1,18000.0,yes,yes
+BR-0170,2026-10-24,Samburu,26.0,female,9,1.0,yes,54.0,no,,3,24300.0,no,no
+BR-0059,2026-10-07,Turkana,20.0,male,6,3.0,no,,no,,3,17300.0,yes,no
+BR-0049,2026-10-05,Kilifi,36.0,male,6,2.0,yes,61.0,no,,2,23100.0,yes,no
+BR-0345,2026-10-20,Kilifi,22.0,male,3,3.0,yes,72.0,yes,"3,741",4,8700.0,yes,no
+BR-0236,2026-10-11,Kilifi,39.0,male,6,1.0,yes,62.0,yes,"6,992",5,21900.0,no,yes
+BR-0253,2026-11-05,Tana River,51.0,male,8,2.0,no,,no,,10,82800.0,yes,yes
+BR-0022,2026-11-08,Tana River,26.0,female,8,3.0,yes,26.0,no,,2,9100.0,no,no
+BR-0314,2026-11-07,Tana River,,female,9,,yes,72.0,yes,7313,2,21900.0,yes,no
+BR-0161,2026-11-03,Turkana,36.0,male,10,1.0,yes,78.0,yes,"6,414",3,23500.0,yes,yes
+BR-0277,2026-11-10,Tana River,40.0,female,4,2.0,yes,84.0,no,,5,73200.0,no,no
+BR-0192,2026-10-11,Tana River,27.0,female,3,2.0,yes,65.0,no,,7,68100.0,no,no
+BR-0386,2026-11-09,Samburu,39.0,male,5,2.0,yes,75.0,no,,6,37700.0,no,no
+BR-0294,2026-11-02,Turkana,32.0,female,7,4.0,yes,73.0,no,,5,70600.0,yes,yes
+BR-0344,2026-10-21,Garissa,42.0,female,5,4.0,yes,24.0,yes,"4,682",4,56800.0,no,no
+BR-0258,2026-11-01,Turkana,41.0,female,3,2.0,yes,70.0,no,,4,21700.0,no,no
+BR-0309,2026-10-30,Tana River,28.0,female,10,1.0,yes,57.0,no,,5,11600.0,no,yes
+BR-0150,2026-11-03,Turkana,57.0,male,5,3.0,no,,no,,3,16100.0,no,no
+BR-0131,2026-10-16,Turkana,29.0,male,5,2.0,yes,58.0,yes,6744,0,53800.0,yes,no
+BR-0152,2026-10-25,Samburu,56.0,female,7,2.0,yes,71.0,no,,5,28400.0,no,yes
+BR-0360,2026-10-27,Garissa,37.0,female,10,3.0,no,,no,,3,61900.0,no,no
+BR-0100,2026-10-23,Samburu,46.0,male,5,3.0,yes,69.0,yes,"4,148",5,104100.0,yes,yes
+BR-0373,2026-10-22,Tana River,33.0,female,3,2.0,yes,64.0,no,,0,42900.0,yes,yes
+BR-0088,2026-10-16,Garissa,37.0,female,8,4.0,no,,yes,"4,578",2,35500.0,no,no
+BR-0331,2026-10-28,Kilifi,38.0,female,8,1.0,yes,53.0,no,,2,33800.0,yes,no
+BR-0215,2026-10-07,Kilifi,25.0,female,10,1.0,yes,42.0,no,,4,10000.0,no,yes
+BR-0122,2026-10-20,Garissa,37.0,male,5,1.0,yes,50.0,yes,5922,1,14000.0,yes,no
+BR-0125,2026-11-09,Turkana,24.0,female,6,1.0,yes,45.0,no,,6,18200.0,yes,yes
+BR-0021,2026-11-09,Kilifi,30.0,male,8,2.0,yes,54.0,no,,2,14300.0,no,yes
+BR-0189,2026-10-25,Kilifi,21.0,female,8,3.0,yes,92.0,no,,4,78700.0,yes,yes
+BR-0072,2026-10-11,Tana River,53.0,female,8,2.0,yes,72.0,no,,4,53600.0,no,no
+BR-0107,2026-11-10,Tana River,27.0,female,5,3.0,yes,55.0,yes,"7,807",2,40600.0,yes,no
+BR-0271,2026-10-28,Turkana,54.0,female,3,1.0,yes,34.0,yes,"7,283",5,12600.0,no,no
+BR-0349,2026-10-25,Garissa,39.0,female,4,1.0,yes,65.0,yes,7257,1,24200.0,no,no
+BR-0103,2026-11-07,Tana River,20.0,female,5,3.0,yes,92.0,yes,"8,577",2,23400.0,no,no

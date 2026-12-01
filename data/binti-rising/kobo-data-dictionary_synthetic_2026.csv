@@ -1,0 +1,16 @@
+column,type,label,cleaning_note
+submission_id,text,Unique submission identifier,"3 duplicated IDs in raw export, must be removed"
+submission_date,date,Interview date,Parse as Date
+county,categorical,County of household,"5 levels, no cleaning needed"
+respondent_age,integer,Respondent age in years,17 missing values by design
+respondent_gender,categorical,Respondent gender,2 levels
+household_size,integer,Household members,Range 3-10
+girls_enrolled,integer,School-age girls enrolled,"8 missing values, coerce to integer"
+early_warning_received,yes/no,Flood warning received before peak,No missing
+lead_time_hours,integer,Hours between warning and flood peak (skip logic: blank when no warning),"Blank means skip logic fired, do not impute as 0"
+early_action_cash_received,yes/no,Pre-agreed anticipatory cash received,No missing
+cash_amount_kes,text (should be numeric),Cash amount received in KES (mixed formats: comma strings and plain numbers),"Strip commas, convert to numeric, blank = did not receive"
+displacement_days,integer,Days household displaced after flood peak,Poisson-like counts
+asset_loss_kes,numeric,Estimated asset losses in KES,25 missing values
+school_materials_lost,yes/no,Learning materials destroyed,No missing
+school_disrupted,yes/no,Girls schooling interrupted in the 30 days after the flood,Outcome variable for the inferential test
