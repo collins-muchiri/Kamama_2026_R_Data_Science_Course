@@ -156,3 +156,7 @@ The module ends with a one-page proposal, drafted in the exercises with explicit
 - [ ] I ran the exercises and checked my answers against the solutions.
 
 **Next:** Module 36 - Capstone project: analysis, model and report, where your proposal becomes a pipeline you can run top to bottom.
+
+## Free YouTube video and hands-on practice
+
+Open the [free Module 35 video walkthrough and practical task](../../resources/youtube-practice-pathway.md#module-35-capstone-scoping). Recreate the technique yourself, complete the build task, and save your script plus output as a reproducible learning artifact. The video is optional reinforcement; this lesson and its exercises remain the source of truth.
