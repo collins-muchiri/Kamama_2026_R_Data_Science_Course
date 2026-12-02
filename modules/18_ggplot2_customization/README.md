@@ -381,3 +381,7 @@ The `scale` argument is a handy shortcut: `ggsave("fig.png", scale = 2)` doubles
 - [ ] I can state the data source in the caption of every figure I plan to share.
 
 **Next:** Module 19 - Descriptive statistics and distributions, where the plots you can now customize become the visual side of numbers that summarize center, spread, and shape.
+
+## Free YouTube video and hands-on practice
+
+Open the [free Module 18 video walkthrough and practical task](../../resources/youtube-practice-pathway.md#module-18-ggplot2-customization). Recreate the technique yourself, complete the build task, and save your script plus output as a reproducible learning artifact. The video is optional reinforcement; this lesson and its exercises remain the source of truth.
