@@ -224,3 +224,7 @@ The manifest is the thing you attach to the email that shares the report pack: i
 - [ ] I ran the exercises and checked my answers against the solutions.
 
 **Next:** Module 31 - Accessing APIs from R, where your automated reports learn to fetch their own data from live APIs instead of local files.
+
+## Free YouTube video and hands-on practice
+
+Open the [free Module 30 video walkthrough and practical task](../../resources/youtube-practice-pathway.md#module-30-automated-reporting). Recreate the technique yourself, complete the build task, and save your script plus output as a reproducible learning artifact. The video is optional reinforcement; this lesson and its exercises remain the source of truth.
