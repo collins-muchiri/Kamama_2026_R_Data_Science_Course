@@ -1,7 +1,7 @@
 # Implementation Report - 2026 Curriculum Upgrade
 
 **Version:** 2.0.0  
-**Branch:** `course-upgrade-2026` (all work; `main` untouched, PR pending review)  
+**Integration:** merged into `main` via PR #1 (`d974d0c`) and PR #2 (`476aa1e`) on 2026-12-02.  
 **Date:** December 2026  
 **Companion ledger:** `docs/IMPLEMENTATION_STATUS.md` (commit-level record)  
 **Pre-upgrade baseline:** `docs/REPOSITORY_AUDIT.md` (scorecard 7.4/10 at commit `b7283f8`)
@@ -161,10 +161,11 @@ R", not padding.
 
 ## 7. Branch and merge status
 
-- All work lives on `course-upgrade-2026`; `main` was never written to.
-- The branches `curriculum-upgrade` and `curriculum-upgrade-2026` still
-  point at main's `b7283f8` (they predate this work and carry nothing); they
-  can be deleted or fast-forwarded at merge time.
-- A pull request `course-upgrade-2026` -> `main` accompanies this report.
-  **Merging requires explicit authorization** per the upgrade's ground
-  rules; the PR carries the green CI run as its verification evidence.
+- PR #1 (`course-upgrade-2026` -> `main`) merged on 2026-12-02 as
+  `d974d0ca8c292f827f4e128ac07aef4f12f70acd`.
+- PR #2 (`wave2-completion` -> `main`) merged on 2026-12-02 as
+  `476aa1e0b941844ee7f07e2e44783109410ecc5a`, bringing the offline Gapminder
+  CSV/cache fix and Module 00 exercises/solutions.
+- The `curriculum-upgrade` and `curriculum-upgrade-2026` aliases were
+  fast-forwarded to the integrated `main`; the original feature branches
+  remain as historical refs and are behind `main`.
