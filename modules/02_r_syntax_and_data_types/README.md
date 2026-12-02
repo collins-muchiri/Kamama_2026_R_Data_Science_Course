@@ -261,3 +261,7 @@ None of these rules change what the code does; they change how fast the next per
 - [ ] `02_syntax_and_types.R` runs top to bottom in a fresh session.
 
 **Next:** Module 03 - Vectors and vectorized operations, where the single values you stored today grow into the structures R does its real work with.
+
+## Free YouTube video and hands-on practice
+
+Open the [free Module 02 video walkthrough and practical task](../../resources/youtube-practice-pathway.md#module-02-r-syntax-and-data-types). Recreate the technique yourself, complete the build task, and save your script plus output as a reproducible learning artifact. The video is optional reinforcement; this lesson and its exercises remain the source of truth.
