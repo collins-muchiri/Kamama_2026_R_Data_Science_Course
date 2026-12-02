@@ -199,3 +199,7 @@ if (file.exists(".gitignore")) {
 - [ ] I have read the repository's `.gitignore` and can say which course files git does not track.
 
 **Next:** Module 12 - Importing data: CSV, Excel, JSON, where the carefully built paths finally load real datasets.
+
+## Free YouTube video and hands-on practice
+
+Open the [free Module 11 video walkthrough and practical task](../../resources/youtube-practice-pathway.md#module-11-files-and-paths). Recreate the technique yourself, complete the build task, and save your script plus output as a reproducible learning artifact. The video is optional reinforcement; this lesson and its exercises remain the source of truth.
