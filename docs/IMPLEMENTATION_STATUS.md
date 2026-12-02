@@ -1,6 +1,6 @@
 # Implementation Status - 2026 Curriculum Upgrade
 
-**Branch:** `course-upgrade-2026` (never merged to main without review)  
+**Integration:** curriculum upgrade merged to `main` via PR #1 (merge SHA `d974d0c`); offline Gapminder and Module 00 completion merged via PR #2 (merge SHA `476aa1e`).  
 **Last updated:** December 2026, end of Phase 10  
 **This file is the honest ledger of the upgrade.** Anything not listed as
 committed here is not done, whatever any other document may claim. Final
@@ -8,7 +8,7 @@ QA evidence: `docs/IMPLEMENTATION_REPORT.md`.
 
 ---
 
-## 1. Committed on this branch (verified by GitHub API after each commit)
+## 1. Integration ledger (original commits verified against GitHub)
 
 | Phase | Deliverable | Files | Commit |
 |---|---|---|---|
@@ -59,9 +59,9 @@ Recorded from GitHub Actions on branch `course-upgrade-2026`:
 4. **Human execution sweep of all 72 R scripts** - a maintainer with R
    runs each script top-to-bottom once and records results; deliberately
    outside CI's network-free design.
-5. **PR merge authorization** - a pull request `course-upgrade-2026` ->
-   `main` is open with green CI as evidence; merging requires explicit
-   authorization.
+5. **Free video and applied-learning pathway** - implemented in
+   `resources/youtube-practice-pathway.md`, with individual links added to
+   module READMEs 00-40.
 
 ## 4. Verification honesty (read this before trusting any "done")
 
@@ -81,8 +81,9 @@ Recorded from GitHub Actions on branch `course-upgrade-2026`:
 
 ## 5. Main-branch safety
 
-`main` was never written to. All work lives on `course-upgrade-2026`, with
-`curriculum-upgrade`, `curriculum-upgrade-2026` and `wave2-completion`
-untouched by this upgrade (the first two still point at main's `b7283f8`
-and carry nothing). Merge happens only through the reviewed PR after
-explicit authorization.
+`main` is the source of truth and now contains both reviewed integrations:
+PR #1 (`course-upgrade-2026` to `main`, merge commit `d974d0c`) and PR #2
+(`wave2-completion` to `main`, merge commit `476aa1e`). The two curriculum
+alias branches were fast-forwarded to `main` after those merges. The original
+feature branches remain as historical refs and are behind `main`; they do
+not contain unique changes that still need integrating.
