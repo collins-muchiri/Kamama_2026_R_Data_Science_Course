@@ -1,7 +1,7 @@
 # Kamama 2026 R Data Science Course - Syllabus
 
 **Version:** 2.0 (2026 curriculum upgrade)  
-**Duration:** 16 weeks at 8-10 hours/week (238-240 guided hours)  
+**Duration:** 16 weeks at 8-10 hours/week (approximately 128-160 guided hours)  
 **Audience:** absolute beginners through working professionals; three pacing tracks (see `docs/LEARNING_PATH.md`)  
 **Prerequisites:** none beyond curiosity; no prior programming or statistics assumed  
 **License:** MIT (see `LICENSE`)
