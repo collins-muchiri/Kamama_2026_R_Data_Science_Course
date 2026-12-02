@@ -4,6 +4,7 @@
 # tidy tables, never hard-coded.
 
 library(dplyr)
+library(stringr)
 library(ggplot2)
 library(sf)
 
@@ -45,7 +46,7 @@ ggsave("outputs/fig1_county_casualty_density.png", p1,
 
 # ---- Figure 2: top high-casualty roads -------------------------------------
 top_roads <- read.csv("data/tidy/top_roads_national.csv") |>
-  mutate(road_std = forcats::fct_reorder(road_std, casualties))
+  mutate(road_std = stats::reorder(road_std, casualties))
 
 p2 <- ggplot(top_roads, aes(x = casualties, y = road_std)) +
   geom_col(fill = "#2a7f62") +
@@ -59,7 +60,8 @@ p2 <- ggplot(top_roads, aes(x = casualties, y = road_std)) +
 ggsave("outputs/fig2_top_roads.png", p2, width = 8, height = 6, dpi = 300)
 
 # ---- Figure 3: hour-of-day x road-user profile -----------------------------
-hour_victim <- read.csv("data/tidy/casualties_hour_by_victim.csv")
+hour_victim <- read.csv("data/tidy/casualties_hour_by_victim.csv") |>
+  mutate(victim_std = stats::reorder(victim_std, casualties, FUN = sum))
 
 p3 <- ggplot(hour_victim, aes(x = hour_of_day, y = casualties, color = victim_std)) +
   geom_line(linewidth = 0.9) +
@@ -76,7 +78,7 @@ ggsave("outputs/fig3_hour_by_victim.png", p3, width = 9, height = 5.5, dpi = 300
 
 # ---- Figure 4: Nairobi network profile -------------------------------------
 network_km <- read.csv("data/tidy/nairobi_network_length_by_class.csv") |>
-  mutate(highway = forcats::fct_reorder(highway, total_km))
+  mutate(highway = stats::reorder(highway, total_km))
 
 p4 <- ggplot(network_km, aes(x = total_km, y = highway)) +
   geom_col(fill = "#7a5230") +

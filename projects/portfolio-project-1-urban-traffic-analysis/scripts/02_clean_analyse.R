@@ -5,6 +5,7 @@
 
 library(readxl)
 library(dplyr)
+library(tidyr)
 library(stringr)
 library(lubridate)
 library(sf)
@@ -35,7 +36,7 @@ classify_crash <- function(text) {
   case_when(
     str_detect(t, "HEAD[- ]?ON")                             ~ "Head-on collision",
     str_detect(t, "KNOCKED?( DOWN| BY)|RAN OVER|PEDESTRIAN")  ~ "Pedestrian struck",
-    str_detect(t, "LOS[TET]+ CONTROL")                        ~ "Loss of control",
+    str_detect(t, "LOS[TES]+ CONTROL")                        ~ "Loss of control",
     str_detect(t, "OVERTURN|ROLLED|TIPPED")                   ~ "Overturn / rollover",
     str_detect(t, "REAR")                                     ~ "Rear-end collision",
     str_detect(t, "SIDE[- ]?SWIPE|SIDE[- ]?IMPACT|OBLIQUE")   ~ "Side / oblique impact",

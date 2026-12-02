@@ -23,7 +23,9 @@ if (!file.exists(crash_path)) {
     req_retry(max_tries = 3, max_seconds = 60) |>
     req_download(crash_path)
 }
-stopifnot("crash workbook looks truncated" = file.size(crash_path) > 100000)
+if (file.size(crash_path) <= 100000) {
+  stop("Crash workbook looks truncated - delete it and re-run.")
+}
 
 # ---- 2. County boundaries, COD-AB admin level 1 (HDX, CC BY-IGO) -----------
 bnd_url <- paste0(
@@ -36,12 +38,16 @@ if (!file.exists(bnd_zip)) {
     req_retry(max_tries = 3, max_seconds = 90) |>
     req_download(bnd_zip)
 }
-stopifnot("boundary zip looks truncated" = file.size(bnd_zip) > 1000000)
+if (file.size(bnd_zip) <= 1000000) {
+  stop("Boundary zip looks truncated - delete it and re-run.")
+}
 if (!dir.exists("data/raw/ken_admin_boundaries")) {
   unzip(bnd_zip, exdir = "data/raw/ken_admin_boundaries")
 }
 counties <- st_read("data/raw/ken_admin_boundaries/ken_admin1.geojson", quiet = TRUE)
-stopifnot("expected 47 county polygons" = nrow(counties) == 47L)
+if (nrow(counties) != 47L) {
+  stop(sprintf("Expected 47 county polygons, got %d.", nrow(counties)))
+}
 
 # ---- 3. County population, 2019 census (HDX COD-PS, CC BY-IGO) -------------
 pop_url <- paste0(
@@ -54,7 +60,9 @@ if (!file.exists(pop_path)) {
     req_retry(max_tries = 3, max_seconds = 60) |>
     req_download(pop_path)
 }
-stopifnot("population CSV looks truncated" = file.size(pop_path) > 10000)
+if (file.size(pop_path) <= 10000) {
+  stop("Population CSV looks truncated - delete it and re-run.")
+}
 
 # ---- 4. Nairobi road network from OpenStreetMap (ODbL) ---------------------
 # A live Overpass query over a Nairobi bounding box; bbox = c(xmin, ymin,
@@ -75,15 +83,14 @@ if (!file.exists(roads_path)) {
   nairobi_roads <- roads$osm_lines |>
     select(highway, name, maxspeed, lanes, geometry)
 
-  stopifnot(
-    "Overpass returned too few features - retry later" =
-      nrow(nairobi_roads) > 20000
-  )
+  if (nrow(nairobi_roads) <= 20000) {
+    stop("Overpass returned too few features - the API may be throttled; retry later.")
+  }
   st_write(nairobi_roads, roads_path, delete_dsn = TRUE)
 }
 
 nairobi_roads <- st_read(roads_path, quiet = TRUE)
 message(sprintf(
-  "Inputs verified: 1,118 casualty rows expected; %d Nairobi network lines across %d classes.",
+  "Inputs verified. Nairobi network: %d line features across %d classes.",
   nrow(nairobi_roads), length(unique(nairobi_roads$highway))
 ))
