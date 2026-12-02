@@ -1,0 +1,62 @@
+# CI for the Kamama 2026 R Data Science Course
+#
+# What runs:
+#   1. Static hygiene gate (scripts/parse_check.R, base R only): parses every
+#      .R file in the repository, verifies module template compliance
+#      (lesson README with objectives + exercises/ + solutions/) and root
+#      documentation presence. Exits non-zero on any failure.
+#   2. Grading-harness tests (tests/testthat/): cover the documented semantics
+#      of assessments/interactive/check_submission.R using fixture submissions
+#      generated in-process.
+#
+# Design guarantees:
+#   - CI never executes course code: parse_check.R parses files without
+#     running them, and the tests run only against fixtures.
+#   - CI never fetches external data. Missing optional external datasets can
+#     therefore never fail this workflow.
+#
+# Honesty note (December 2026): authored and statically reviewed during the
+# 2026 curriculum upgrade. No R runtime existed in the authoring environment,
+# so the first real execution happens on the next push that triggers Actions.
+
+name: course-checks
+
+on:
+  push:
+    branches: [main, course-upgrade-2026]
+  pull_request:
+    branches: [main, course-upgrade-2026]
+
+jobs:
+  hygiene:
+    name: Static hygiene (parse_check.R)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: 'release'
+
+      - name: Run static hygiene gate
+        run: Rscript scripts/parse_check.R
+
+  tests:
+    name: Harness tests (testthat)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: 'release'
+
+      - name: Install testthat
+        run: Rscript -e 'install.packages("testthat", repos = "https://cloud.r-project.org")'
+
+      - name: Run harness tests (fail job on any failed or errored test)
+        run: >
+          Rscript -e
+          'res <- testthat::test_dir("tests/testthat", reporter = "summary");
+          df <- as.data.frame(res);
+          if (any(df$failed > 0) || any(df$error > 0)) quit(status = 1) else invisible()'
