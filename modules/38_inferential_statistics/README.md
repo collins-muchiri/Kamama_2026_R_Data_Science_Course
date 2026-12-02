@@ -206,3 +206,7 @@ The bootstrap replaces theory with computation. It inherits the sample's skew ra
 - R for Data Science (2e), ch. 11 - EDA context for when formal tests are needed: https://r4ds.hadley.nz/
 
 **Next:** Module 21 - Linear regression, where the two-group comparison generalizes to continuous predictors and multiple covariates.
+
+## Free YouTube video and hands-on practice
+
+Open the [free Module 38 video walkthrough and practical task](../../resources/youtube-practice-pathway.md#module-38-inferential-statistics). Recreate the technique yourself, complete the build task, and save your script plus output as a reproducible learning artifact. The video is optional reinforcement; this lesson and its exercises remain the source of truth.
