@@ -308,3 +308,7 @@ Because `case_when()` matches top-down, the band boundaries never overlap. Once 
 - [ ] I can explain when `switch()` is appropriate and when the job calls for `case_when()`.
 
 **Next:** Module 08 - Loops and iteration: for, while, apply family, where the same decision logic you just wrote gets applied repeatedly across groups, lists, and files.
+
+## Free YouTube video and hands-on practice
+
+Open the [free Module 07 video walkthrough and practical task](../../resources/youtube-practice-pathway.md#module-07-conditionals). Recreate the technique yourself, complete the build task, and save your script plus output as a reproducible learning artifact. The video is optional reinforcement; this lesson and its exercises remain the source of truth.
