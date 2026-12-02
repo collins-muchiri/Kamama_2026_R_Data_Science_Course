@@ -11,7 +11,7 @@ These projects are designed to move from course concepts to reproducible analysi
 | Project | Learning outcome | Recommended data |
 |---|---|---|
 | [Phase 1 - Analysis script](mini-project-phase-1/README.md) | Modular R functions, input validation, transformation and tidy output | World Bank Kenya indicators (real) or Gapminder (real); self-authored files are suitable for software tests, not empirical claims |
-| [Phase 2 - EDA report](mini-project-phase-2/README.md) | Full audit, cleaning log, exploratory graphics, association and regression interpretation | World Bank Kenya indicators, Gapminder, or clearly labelled synthetic Binti survey |
+| [Phase 2 - EDA report](mini-project-phase-2/README.md) | Full audit, cleaning log, exploratory graphics, association and regression interpretation | World Bank Kenya indicators, Gapminder, optional Kaggle US Weather Events (non-commercial), or clearly labelled synthetic Binti survey |
 | [Phase 3 - Automated ML pipeline](mini-project-phase-3/README.md) | Reproducible ingestion, leakage-safe preprocessing, time-aware validation, baseline comparison and parameterized reporting | UCI Bike Sharing (CC BY 4.0) or a documented World Bank panel; Binti remains synthetic practice data |
 
 ### Portfolio projects
@@ -37,13 +37,13 @@ Use the tier-specific briefs and the [common rubric](capstone/RUBRIC.md). Capsto
 | [KNBS](https://www.knbs.or.ke/) | Official Kenya statistics and national context | Publication-specific terms; the 2026 Economic Survey is CC BY-NC 4.0 and must not be used commercially |
 | [Open-Meteo Historical API](https://open-meteo.com/en/docs/historical-weather-api) | Consistent ERA5 daily climate series | CC BY 4.0; attribute Open-Meteo and identify model/resolution |
 | [UCI Bike Sharing](https://archive.ics.uci.edu/dataset/275/bike-sharing-dataset) | Real hourly demand prediction and time-series validation | CC BY 4.0; cite Fanaee-T (2013), DOI 10.24432/C5W894 |
-| [Kaggle Datasets](https://www.kaggle.com/datasets) | Dataset discovery and learning candidates | **Per-dataset licence only.** Do not assume Kaggle access means reuse rights. Exclude unknown, restricted, or incompatible licences. |
+| [Kaggle US Weather Events](https://www.kaggle.com/datasets/sobhanmoosavi/us-weather-events) | Large event-level EDA and data-engineering exercise (Mini-project 2) | CC BY-NC-SA 4.0; non-commercial only, attribution and share-alike conditions apply; US-only data |
 
 ### Kaggle acceptance checklist
 
 Before using any Kaggle dataset in a course project, record its canonical dataset URL, owner, version or update date, stated licence, access date, data dictionary, provenance, and redistribution conditions. Prefer an explicit licence that permits the intended use and redistribution (for example, CC0 or CC BY where appropriate). A licence marked "Other" requires inspection of the actual terms; it is not automatically open. Do not commit Kaggle credentials, API tokens, or downloaded files whose terms prohibit redistribution.
 
-The Kaggle road-accident competition dataset considered during this review was **not incorporated** because the available dataset description did not establish a verifiable reuse licence. This is an intentional provenance decision, not a technical limitation.
+The Kaggle US Weather Events dataset is included as an optional, non-commercial EDA source after its dataset page identified CC BY-NC-SA 4.0. The separate Kaggle road-accident competition dataset considered during this review was **not incorporated** because the available dataset description did not establish a verifiable reuse licence. This is an intentional provenance decision, not a technical limitation.
 
 ## Reproducibility requirements
 

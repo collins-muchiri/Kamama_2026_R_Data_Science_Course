@@ -132,3 +132,14 @@ Every entry states: source, access route, license, freshness, limitations, and t
 ### 11. Kaggle dataset discovery - licence verification is mandatory
 
 Kaggle is a dataset-hosting and discovery platform, not a blanket open-data licence. Each dataset publisher supplies a licence. Before using any Kaggle dataset, record its canonical URL, uploader, version, access date, licence text and redistribution permissions. Prefer an explicit permissive licence that fits the intended use. "Other" or missing licence metadata requires assessing the actual terms and is not automatically open. Do not commit credentials or publish downloads whose licence restricts redistribution. A road-accident competition dataset considered during the December 2026 review was not incorporated because its reuse licence could not be verified from the information retrieved.
+
+
+### 12. Kaggle US Weather Events (2016–2022) - large-scale event EDA
+
+- **Source:** [Sobhan Moosavi, US Weather Events (2016–2022), Kaggle](https://www.kaggle.com/datasets/sobhanmoosavi/us-weather-events).
+- **Scale and coverage:** dataset description states approximately 8.6 million events across 49 U.S. states, January 2016–December 2022, drawn from 2,071 airport-based weather stations.
+- **Licence:** CC BY-NC-SA 4.0 as stated on the Kaggle dataset page. Non-commercial use only; provide attribution and honour the ShareAlike condition for adapted material. Re-check the live page and current terms before each new use.
+- **Research citation:** Moosavi, S., Samavatian, M. H., Nandi, A., Parthasarathy, S., & Ramnath, R. (2019). "Short and Long-term Pattern Discovery Over Large-Scale Geo-Spatiotemporal Data." Proceedings of the 25th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining.
+- **Course fit:** Mini-project 2 large-data EDA / data engineering; optional weather-event classification and seasonality analysis.
+- **Limitations:** United States only; airport-station reporting and event extraction are not equivalent to a complete meteorological record. This dataset must not be used to infer Kenyan weather patterns. Raw data are large and should be downloaded by the learner, not committed to the repository.
+
