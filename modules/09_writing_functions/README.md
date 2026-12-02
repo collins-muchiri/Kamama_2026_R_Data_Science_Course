@@ -292,3 +292,7 @@ Look at what the four functions share: each validates its inputs, each does exac
 - [ ] My functions have `#'` documentation blocks, and I can explain what makes a function pure.
 
 **Next:** Module 10 - Debugging and error handling, where you learn what to do when the functions you just wrote refuse to behave.
+
+## Free YouTube video and hands-on practice
+
+Open the [free Module 09 video walkthrough and practical task](../../resources/youtube-practice-pathway.md#module-09-writing-functions). Recreate the technique yourself, complete the build task, and save your script plus output as a reproducible learning artifact. The video is optional reinforcement; this lesson and its exercises remain the source of truth.
