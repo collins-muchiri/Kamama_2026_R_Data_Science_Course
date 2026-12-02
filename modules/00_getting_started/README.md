@@ -53,3 +53,7 @@ If both lines run without errors, your environment is ready.
 - R is the language; RStudio is the interface you use to work with it.
 - The console runs commands immediately; scripts save them for reuse.
 - Every module follows the same structure: read, run, practice, check.
+
+## Free YouTube video and hands-on practice
+
+Open the [free Module 00 video walkthrough and practical task](../../resources/youtube-practice-pathway.md#module-00-course-orientation-and-environment-setup). Recreate the technique yourself, complete the build task, and save your script plus output as a reproducible learning artifact. The video is optional reinforcement; this lesson and its exercises remain the source of truth.
