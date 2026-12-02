@@ -293,3 +293,7 @@ From here on, every dataset in the course enters your session through a load lik
 - [ ] I have imported the survey CSV, a temporary xlsx, and a JSON round trip in one session.
 
 **Next:** Module 13 - Exporting data, where you write results back out in the formats your collaborators need.
+
+## Free YouTube video and hands-on practice
+
+Open the [free Module 12 video walkthrough and practical task](../../resources/youtube-practice-pathway.md#module-12-importing-data). Recreate the technique yourself, complete the build task, and save your script plus output as a reproducible learning artifact. The video is optional reinforcement; this lesson and its exercises remain the source of truth.
