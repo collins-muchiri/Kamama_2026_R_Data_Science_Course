@@ -234,3 +234,7 @@ ggsave(file.path("outputs", "gapminder_elbow.png"),
 - [ ] I built the Ward dendrogram, cut it at k = 3, cross-tabulated against k-means, and reproduced the canonical iris result where setosa separates cleanly.
 
 **Next:** Module 26 - Prediction and time series basics, where the data gains an ordering and the question becomes what comes next.
+
+## Free YouTube video and hands-on practice
+
+Open the [free Module 25 video walkthrough and practical task](../../resources/youtube-practice-pathway.md#module-25-clustering). Recreate the technique yourself, complete the build task, and save your script plus output as a reproducible learning artifact. The video is optional reinforcement; this lesson and its exercises remain the source of truth.
