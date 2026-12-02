@@ -247,3 +247,6 @@ cor(continent_means$mean_gdp, continent_means$mean_life)
 
 **Next:** Module 21 - Linear regression, where the straight line you have been sketching with `geom_smooth(method = "lm")` finally gets an equation you can read, interpret, and check.
 
+## Free YouTube video and hands-on practice
+
+Open the [free Module 20 video walkthrough and practical task](../../resources/youtube-practice-pathway.md#module-20-correlation-analysis). Recreate the technique yourself, complete the build task, and save your script plus output as a reproducible learning artifact. The video is optional reinforcement; this lesson and its exercises remain the source of truth.
