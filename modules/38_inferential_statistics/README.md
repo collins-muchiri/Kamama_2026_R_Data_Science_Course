@@ -17,11 +17,11 @@ By the end of this module you will be able to:
 6. Report effect sizes (Cohen's d, risk difference, Cramer's V) alongside p-values. [Apply]
 7. Bootstrap a statistic when parametric assumptions are doubtful. [Apply]
 
-Module 19 described data you can see. This module makes the jump every real analysis requires: using a **sample** to say something honest about a **population** you will never fully observe. Everything here runs on data committed in this course - the Binti Rising household survey - so every number can be recomputed by hand or by script. The companion script is `38_inference.R`.
+Module 19 described data you can see. This module introduces the logic of using a **sample** to quantify uncertainty about a **population**. The Binti Rising household survey in this repository is **synthetic teaching data**: its rows are simulated, not a random sample of Kenya's households, and its results must never be presented as evidence about real people, counties, or programme impact. We use it to demonstrate statistical procedures and reproduce every calculation. The companion script is `38_inference.R`.
 
 ## 1. The sampling distribution: the idea behind all of inference
 
-Suppose the Binti Rising survey had 100 households, but Kenya has millions. A different random sample of 100 would give a different mean age. The **sampling distribution** of the mean is the distribution of that mean across all possible samples. We cannot draw infinite samples - but we can simulate the process:
+Suppose we repeatedly draw 30 records **with replacement** from the course's synthetic Binti Rising dataset. Each draw gives a slightly different mean age. The **sampling distribution** of the mean is the distribution of that statistic across repeated samples under the resampling model. This exercise illustrates sampling variability; it does not turn synthetic records into a representative sample of Kenya. We cannot draw infinitely many samples - but we can simulate the process:
 
 ```r
 # Respondent ages in the observed sample (20-57 per the data dictionary)
@@ -32,7 +32,7 @@ ages <- binti$respondent_age[!is.na(binti$respondent_age)]
 length(ages)               # the number of recorded ages
 
 set.seed(2026)
-sample_means <- replicate(5000, mean(sample(ages, size = 30)))
+sample_means <- replicate(5000, mean(sample(ages, size = 30, replace = TRUE)))
 hist(sample_means, breaks = 30, col = "grey85",
      main = "Sampling distribution of the mean (n = 30)",
      xlab = "Mean respondent age")
@@ -52,7 +52,7 @@ where `s` is the sample standard deviation. Watch the bell emerge as the sample 
 set.seed(2026)
 par(mfrow = c(1, 3))
 for (n in c(5, 30, 100)) {
-  m <- replicate(5000, mean(sample(ages, size = n)))
+  m <- replicate(5000, mean(sample(ages, size = n, replace = TRUE)))
   hist(m, breaks = 30, col = "grey85", main = paste("n =", n),
        xlab = "mean age", xlim = c(28, 48))
 }
@@ -74,10 +74,14 @@ Three consequences drive the rest of the module:
 A 95% confidence interval is built as **estimate plus/minus 1.96 x standard error** (for large n). R computes it directly:
 
 ```r
-t.test(ages)
-#> One Sample t-test
-#> mean of x  ... plus the 95 percent confidence interval
+mean_age <- mean(ages)
+se_age <- sd(ages) / sqrt(length(ages))
+t_critical <- qt(0.975, df = length(ages) - 1)
+mean_age + c(-1, 1) * t_critical * se_age
+#> lower and upper endpoints of the 95% t-based interval
 ```
+
+This formula teaches how a t-based interval is constructed; because the records are synthetic, the interval is only a demonstration under an assumed sampling model and is not an estimate for Kenya's population.
 
 Interpretation, done carefully: if we repeated the survey many times and built an interval each time, about 95% of those intervals would contain the true population mean. The probability statement is about the *procedure*, not about this one interval. A single realized interval either contains the truth or does not - we just do not know which.
 
@@ -115,9 +119,10 @@ mean_y <- mean(binti$displacement_days[binti$warning_f == "yes"], na.rm = TRUE)
 mean_n <- mean(binti$displacement_days[binti$warning_f == "no"],  na.rm = TRUE)
 sd_y <- sd(binti$displacement_days[binti$warning_f == "yes"], na.rm = TRUE)
 sd_n <- sd(binti$displacement_days[binti$warning_f == "no"],  na.rm = TRUE)
-pooled_sd <- sqrt(((length(which(binti$warning_f == "yes")) - 1) * sd_y^2 +
-                   (length(which(binti$warning_f == "no"))  - 1) * sd_n^2) /
-                  (sum(!is.na(binti$displacement_days)) - 2))
+n_y <- sum(binti$warning_f == "yes" & !is.na(binti$displacement_days))
+n_n <- sum(binti$warning_f == "no"  & !is.na(binti$displacement_days))
+pooled_sd <- sqrt(((n_y - 1) * sd_y^2 + (n_n - 1) * sd_n^2) /
+                  (n_y + n_n - 2))
 cohens_d <- (mean_y - mean_n) / pooled_sd
 cohens_d
 #> ~0.2 small, ~0.5 medium, ~0.8 large (conventional benchmarks)
