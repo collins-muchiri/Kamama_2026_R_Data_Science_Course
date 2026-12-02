@@ -284,3 +284,7 @@ Three sentences of caution belong in every report of this analysis. First, the c
 - [ ] I moved the threshold, watched sensitivity and specificity trade places, and produced the ROC curve and AUC for both the logistic model and the tree.
 
 **Next:** Module 25 - Clustering, where the response variable disappears and the task becomes finding structure among the features themselves.
+
+## Free YouTube video and hands-on practice
+
+Open the [free Module 24 video walkthrough and practical task](../../resources/youtube-practice-pathway.md#module-24-classification-models). Recreate the technique yourself, complete the build task, and save your script plus output as a reproducible learning artifact. The video is optional reinforcement; this lesson and its exercises remain the source of truth.
