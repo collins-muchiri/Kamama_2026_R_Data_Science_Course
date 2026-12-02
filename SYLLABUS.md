@@ -10,7 +10,9 @@
 
 ## How to read this syllabus
 
-The course is organized into **nine stages (0-8)**. Module directory numbers reflect authoring order; the **learning order is the stage order below**. A module's own README always states its prerequisites and estimated time, and every module follows the same learner sequence: read the lesson, run the companion script, do the guided exercises, do the independent exercises, take the knowledge check, compare with solutions.
+The course is organized into **nine stages (0-8)**. Module directory numbers reflect authoring order; the **learning order is the stage order below**. A module's own README always states its prerequisites and estimated time, and every module follows the same learner sequence: read the lesson, run the companion script, do the guided exercises, do the independent exercises, take the knowledge check, compare with solutions, then optionally use the free video and practical extension.
+
+Every module has an optional [free YouTube walkthrough and practical build task](resources/youtube-practice-pathway.md). Use the video to reinforce the topic, then complete the build task and save the resulting code/output. The written lesson, module exercises and formal assessments remain the required curriculum.
 
 | Stage | Title | Modules (learning order) | Weeks | Summative checkpoint |
 |---|---|---|---|---|
