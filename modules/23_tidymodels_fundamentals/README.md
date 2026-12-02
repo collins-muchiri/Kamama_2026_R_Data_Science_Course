@@ -224,3 +224,7 @@ Running the steps by hand on the full dataset - scaling all rows together, compu
 - [ ] I can explain, step by step, how a workflow prevents leakage.
 
 **Next:** Module 24 - Classification models, where the two-class case gets its own machinery: logistic regression, thresholds, confusion matrices, and ROC curves on the Binti Rising survey.
+
+## Free YouTube video and hands-on practice
+
+Open the [free Module 23 video walkthrough and practical task](../../resources/youtube-practice-pathway.md#module-23-tidymodels-fundamentals). Recreate the technique yourself, complete the build task, and save your script plus output as a reproducible learning artifact. The video is optional reinforcement; this lesson and its exercises remain the source of truth.
