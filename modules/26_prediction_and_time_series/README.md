@@ -270,3 +270,7 @@ An honest forecast paragraph writes the caveats next to the numbers. This model 
 - [ ] I ran the exercises and checked my answers against the solutions.
 
 **Next:** Module 27 - Model evaluation and validation, where cross-validation replaces a single held-out stretch with a far steadier measure of model skill.
+
+## Free YouTube video and hands-on practice
+
+Open the [free Module 26 video walkthrough and practical task](../../resources/youtube-practice-pathway.md#module-26-prediction-and-time-series). Recreate the technique yourself, complete the build task, and save your script plus output as a reproducible learning artifact. The video is optional reinforcement; this lesson and its exercises remain the source of truth.
