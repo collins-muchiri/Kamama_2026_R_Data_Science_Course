@@ -296,3 +296,7 @@ Record the fix in the script itself - never only in the console, where it will v
 - [ ] The Module 10 script runs top to bottom on my machine, and my `exercises.R` holds my fixed versions.
 
 **Next:** Module 11 - Working with files and paths, where you will learn how R actually finds files, so that `cannot open the connection` becomes rare.
+
+## Free YouTube video and hands-on practice
+
+Open the [free Module 10 video walkthrough and practical task](../../resources/youtube-practice-pathway.md#module-10-debugging-and-error-handling). Recreate the technique yourself, complete the build task, and save your script plus output as a reproducible learning artifact. The video is optional reinforcement; this lesson and its exercises remain the source of truth.
