@@ -1,8 +1,10 @@
 # Implementation Status - 2026 Curriculum Upgrade
 
 **Branch:** `course-upgrade-2026` (never merged to main without review)  
-**Last updated:** December 2026  
-**This file is the honest ledger of the upgrade.** Anything not listed as committed here is not done, whatever any other document may claim.
+**Last updated:** December 2026, end of Phase 10  
+**This file is the honest ledger of the upgrade.** Anything not listed as
+committed here is not done, whatever any other document may claim. Final
+QA evidence: `docs/IMPLEMENTATION_REPORT.md`.
 
 ---
 
@@ -14,39 +16,73 @@
 | 2 | Stage 0-8 syllabus (workload, checkpoints, pacing tracks, honesty policy) | `SYLLABUS.md` | `33fba7a` |
 | 2 | Measurable learning objectives, course + stage + module levels, assessment alignment matrix | `LEARNING_OBJECTIVES.md` | `33fba7a` |
 | 3 | Module Template A-H (the standard every module follows) + retrofit status | `docs/MODULE_TEMPLATE.md` | `1c43653` |
-| 4 | Assessment Framework: Levels 1-5, four scoring criteria, bands, automated-checking boundaries, AI-use policy | `assessments/ASSESSMENT_FRAMEWORK.md` | `1c43653` |
+| 4 | Assessment Framework: Levels L1-L5, four scoring criteria, bands, automated-checking boundaries, AI-use policy | `assessments/ASSESSMENT_FRAMEWORK.md` | `1c43653` |
 | Stats gap | Module 38 - Inferential statistics (lesson + script + exercises + solutions; CLT simulation, t-tests, prop.test with deliberate column-ordering, chi-square, Cramer's V, bootstrap) | `modules/38_inferential_statistics/*` (4 files) | `9122892` |
 | Stats gap | Module 39 - Experimental design and causal reasoning (confounding simulation, randomization + balance checks, A/B testing + power simulation, Simpson's paradox with the published kidney-stone data) | `modules/39_experimental_design_causality/*` (4 files) | `9bd157c` |
 | Stats gap | Module 40 - Bayesian primer, optional deep track (Beta-Binomial conjugacy, credible vs confidence intervals, prior-sensitivity demonstrations, Normal-Normal, grid-posterior recipe) | `modules/40_bayesian_primer/*` (4 files) | `9bd157c` |
+| Ledger v1 | First status ledger (Phases 1-4 + modules 38-40) | `docs/IMPLEMENTATION_STATUS.md` | `909130f` |
+| 6 | Base-R hygiene gate (parse every R script, check module template compliance, verify root docs) | `scripts/parse_check.R` | `09e9993` |
+| 5 | Verified dataset catalog (World Bank/WHO GHO/UNHCR/HDX/NASA POWER/KNBS/openAfrica/UCI with licenses, access routes, limitations) | `data/DATASETS.md` | `d535d34` |
+| 5 | World Bank Kenya fetch script (jsonlite, git-ignored cache, honest not-executed note) | `data/fetch_scripts/fetch_worldbank_kenya.R` | `9148b9d` |
+| 6 | DESCRIPTION environment manifest (not an installable package; documents the teaching stack) | `DESCRIPTION` | `64462e3` |
+| 6 | Test helper isolating the grading harness (strips CLI guard, provides spec/fixture builders) | `tests/testthat/helper-check_submission.R` | `4625f18` |
+| 6 | Test suite covering all documented harness semantics (COMPLETE, PARTIAL, syntax/empty/duplicate/runtime/unrecognized) | `tests/testthat/test-check_submission.R` | `175e411` |
+| 6+7 | CI workflow + accessibility guide + contributing guide + changelog | `.github/workflows/course-checks.yml`, `docs/ACCESSIBILITY.md`, `CONTRIBUTING.md`, `CHANGELOG.md` | `c6d6f48` |
+| 8 | Documentation system: README 14-entry upgrade, Stage 0-8 PROGRESS tracker, INSTALLATION, REPRODUCIBILITY (renv workflow, honest lockfile status), LEARNING_PATH (fast/standard/deep), GLOSSARY (~100 terms) | `README.md`, `PROGRESS.md`, `docs/INSTALLATION.md`, `docs/REPRODUCIBILITY.md`, `docs/LEARNING_PATH.md`, `docs/GLOSSARY.md` | `e163e7a` |
+| 9 | Tiered capstones A/B/C + common rubric with tier weights; capstone + projects routing updated | `projects/capstone/RUBRIC.md`, `capstone-a-beginner.md`, `capstone-b-intermediate.md`, `capstone-c-advanced.md`, `projects/capstone/README.md`, `projects/README.md` | `f7d2b69` |
+| QA fix | CI fix from real-execution finding: setup-r-dependencies (PPM binaries) replaces the repos=-overridden install | `.github/workflows/course-checks.yml` | `9c64ba4` |
+| 10 | Final implementation report (evidence-based 9-dimension scorecard 8.9/10) + this ledger update | `docs/IMPLEMENTATION_REPORT.md`, `docs/IMPLEMENTATION_STATUS.md` | this commit |
 
-All three new modules follow Template A-H from birth: estimated time, prerequisites, measurable objectives, concepts-before-code, runnable companion script with expected outputs, guided + independent exercises, knowledge check with separated answer key, further reading, next-module bridge.
+## 2. Real-execution verification (this upgrade's strongest claims)
 
-## 2. Prepared and ready to commit (blocked mid-session by a GitHub App permission error, 403 on write)
+Recorded from GitHub Actions on branch `course-upgrade-2026`:
 
-These files were fully drafted when the branch write started failing. Content is preserved in the working session and will be committed as soon as repository write access is restored:
+1. **CI ran for real, three times.** First two runs (commits `c6d6f48`,
+   `e163e7a`): hygiene job PASSED, test job failed at package installation
+   (explicit `repos=` override bypassed Posit Package Manager binaries;
+   root cause and fix documented in the workflow header). Third run
+   (commit `9c64ba4`, run ID 46921972432): **both jobs green**.
+2. **Hygiene gate passed on the live repository:** 72 R files parse, 41
+   modules template-compliant, required root docs present ("All checks
+   passed: 72 R files parse; module structure and root docs complete.").
+3. **Grading-harness tests passed:** `check_submission: ........` (all
+   assertions green under `stop_on_failure = TRUE`, testthat 3.3.2).
 
-- `data/DATASETS.md` - verified catalog of real public sources (World Bank API, WHO GHO, UNHCR/HDX, NASA POWER, KNBS, openAfrica, UCI ML Repo) with licenses, access routes, limitations; in-repo datasets documented; rules for adding sources.
-- `data/fetch_scripts/fetch_worldbank_kenya.R` - jsonlite fetcher for 4 Kenya indicators, caches to a git-ignored folder, never commits raw downloads; carries an explicit not-executed-in-authoring-environment honesty note.
-- `DESCRIPTION` - environment manifest (R >= 4.3, Suggests: tidyverse stack, here, rmarkdown, knitr, learnr, tidymodels, shiny, jsonlite, httr, DBI, RSQLite, renv, testthat); explicitly not an installable package.
-- `scripts/parse_check.R` - base-R hygiene gate: parses every course .R file, checks module template compliance (README + exercises + solutions + objectives block), exits non-zero on failure.
-- `tests/testthat/helper-check_submission.R` + `tests/testthat/test-check_submission.R` - 7 tests covering the documented harness semantics (COMPLETE scoring, PARTIAL RESULT on missing blocks, syntax-error notification, empty blocks, duplicate-header handling, runtime errors, unrecognized-block notices).
-- `.github/workflows/course-checks.yml` - CI: parse-check + template compliance + testthat on push/PR (r-lib/actions/setup-r).
+## 3. Remaining after Phase 10 (tracked, not silently dropped)
 
-## 3. Remaining after access is restored
-
-1. **Phase 7:** `docs/ACCESSIBILITY.md` (low-spec/offline guidance, plain-language policy, colorblind-safe figures).
-2. **Phase 8:** README.md upgrade (14-section learner entry point), `docs/REPRODUCIBILITY.md`, `docs/INSTALLATION.md`, `docs/LEARNING_PATH.md` (fast/standard/deep tracks), `docs/GLOSSARY.md`, `CONTRIBUTING.md`, `CHANGELOG.md`, `PROGRESS.md` update (stages 0-8 + modules 38-40 + capstone tiers).
-3. **Phase 9:** tiered capstone briefs `projects/capstone/capstone-a-beginner.md` / `capstone-b-intermediate.md` / `capstone-c-advanced.md` + `RUBRIC.md`; update `projects/README.md` pointer.
-4. **Phase 10:** final `docs/IMPLEMENTATION_REPORT.md` with evidence-based 9-dimension scores and explicit unverified-items disclosure.
-5. **PR:** open a pull request `course-upgrade-2026` -> `main` for human review; merging requires explicit authorization.
+1. **`renv.lock` generation** - needs an R runtime; exact commands in
+   `docs/REPRODUCIBILITY.md` section 3; maintainer task.
+2. **Template retrofit for modules 01-37** - per-module knowledge checks
+   and further-reading lines, scoped in `docs/MODULE_TEMPLATE.md`.
+3. **learnr tutorials for modules 38-40**; accessibility audit of the
+   existing two tutorials (`docs/ACCESSIBILITY.md`).
+4. **Human execution sweep of all 72 R scripts** - a maintainer with R
+   runs each script top-to-bottom once and records results; deliberately
+   outside CI's network-free design.
+5. **PR merge authorization** - a pull request `course-upgrade-2026` ->
+   `main` is open with green CI as evidence; merging requires explicit
+   authorization.
 
 ## 4. Verification honesty (read this before trusting any "done")
 
-- **Executed:** only GitHub API reads/writes. **No R runtime exists in the authoring environment**, so no R script - existing or new - was executed there. All code claims rest on static review (parse-level correctness, standard API usage, committed data with fallbacks).
-- **Not executed anywhere:** the testthat suite (written against the harness's actual source, reviewed line by line), the CI workflow (authored, never run), the World Bank fetcher (documented, network unverified).
-- Every new R script states its assumptions at the top; the audit and this file distinguish *verified structure* from *verified execution* throughout.
-- Retrofit debt (per-module knowledge checks and further-reading lines for modules 01-37, learnr tutorials for the new modules) is scoped in `docs/MODULE_TEMPLATE.md` and tracked here rather than silently dropped.
+- **Executed for real:** GitHub API operations; the CI hygiene gate
+  (parse_check.R) and the testthat suite on GitHub-hosted runners; local
+  verification of token scopes and branch state.
+- **Never executed:** any lesson/lab/module R script (no R runtime in the
+  authoring environment; CI parses without running), the World Bank
+  fetcher (network unverified), the learnr tutorials.
+- The audit and this ledger distinguish *verified structure* (API
+  enumeration + CI-verified parsing) from *verified execution* (CI-backed
+  for infrastructure code) throughout; claims never exceed their basis.
+- Retrofit debt (per-module knowledge checks and further-reading lines for
+  modules 01-37, learnr tutorials for the new modules) is scoped in
+  `docs/MODULE_TEMPLATE.md` and tracked in section 3 rather than silently
+  dropped.
 
 ## 5. Main-branch safety
 
-`main` was never written to. All work lives on `course-upgrade-2026`, with `curriculum-upgrade-2026` and `wave2-completion` untouched by this upgrade. Merge happens only through a reviewed PR after explicit authorization.
+`main` was never written to. All work lives on `course-upgrade-2026`, with
+`curriculum-upgrade`, `curriculum-upgrade-2026` and `wave2-completion`
+untouched by this upgrade (the first two still point at main's `b7283f8`
+and carry nothing). Merge happens only through the reviewed PR after
+explicit authorization.
