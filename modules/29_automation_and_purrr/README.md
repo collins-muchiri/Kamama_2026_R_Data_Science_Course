@@ -295,3 +295,7 @@ Edit `.Renviron` with `file.edit("~/.Renviron")` or `usethis::edit_r_environ()`,
 - [ ] I sketched a cron line or Task Scheduler task for my own pipeline and know why paths are absolute and secrets live in `.Renviron`.
 
 **Next:** Module 30 - Automated reporting: parameterized R Markdown, where the pipeline's outputs become documents that regenerate themselves for every county and every quarter.
+
+## Free YouTube video and hands-on practice
+
+Open the [free Module 29 video walkthrough and practical task](../../resources/youtube-practice-pathway.md#module-29-automation-and-purrr). Recreate the technique yourself, complete the build task, and save your script plus output as a reproducible learning artifact. The video is optional reinforcement; this lesson and its exercises remain the source of truth.
