@@ -103,7 +103,8 @@ Every module follows the same sequence:
 5. **Take the knowledge check** (phase quizzes in `assessments/quizzes/`;
    answer keys are kept separately in `assessments/answers/` - closed-book
    first attempt).
-6. **Record progress** in `PROGRESS.md` and move to the next module.
+6. **Watch and build (optional companion):** open the [free YouTube walkthrough and practical task](resources/youtube-practice-pathway.md) for the current module. Recreate the technique yourself and save the output as a small, reproducible artifact.
+7. **Record progress** in `PROGRESS.md` and move to the next module.
 
 ## 8. Pacing tracks
 
@@ -178,6 +179,11 @@ hardware, working offline, plain-language policy and the glossary, the
 Required/Optional/Advanced content layers, colorblind-safe figures, and the
 honest status of assistive-technology support.
 
+**Free video + practical pathway:** `resources/youtube-practice-pathway.md`
+provides a topic-matched YouTube lesson and an applied build task for every
+module from 00 to 40. Videos are optional supplements; the written lessons,
+exercises and assessment criteria remain authoritative.
+
 ## 14. Contributing, license, and support
 
 - **Contributing:** `CONTRIBUTING.md` - contribution types, ground rules,
@@ -210,7 +216,7 @@ Kamama_2026_R_Data_Science_Course/
 │                        # + fetch_scripts/
 ├── projects/            # mini-projects, portfolio projects,
 │                        # capstone tiers A/B/C + RUBRIC
-├── resources/           # cheatsheets, curriculum evaluation
+├── resources/           # cheatsheets, YouTube/practice pathway, evaluation
 ├── docs/                # audit, template, learning path, installation,
 │                        # reproducibility, glossary, accessibility,
 │                        # implementation status + report
