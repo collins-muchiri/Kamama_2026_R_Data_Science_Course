@@ -1,6 +1,6 @@
 # Applied R Data Science Projects
 
-These projects are designed to move from course concepts to reproducible analysis of practical questions. They use public or openly licensed data where possible, with a strong Kenya and East Africa focus.
+These projects are designed to move from course concepts to reproducible analysis of practical questions. They use publicly accessible, open-licensed or otherwise permissioned data, with a strong Kenya and East Africa focus. Each source retains its own licence and restrictions.
 
 > **Data integrity rule:** a dataset being downloadable does not make it open. Record the source, dataset version, retrieval date, licence, transformations, and known limitations before analysis. Never publish restricted, personal, or unlicensed data.
 

@@ -2,7 +2,7 @@
 
 Course datasets live here. Rules for anything added to this folder:
 
-1. **Open licenses only.** Every dataset must come from an openly licensed source (for example: govdata.ke, data.humdata.org, Kaggle datasets only where an explicit dataset-level open licence is verified, UCI ML Repository, gapminder). Record the source and license in the dataset's own README.
+1. **Licence-compatible sources only.** Prefer open licences (for example CC0, CC BY and Open Data Commons). A source with non-commercial or share-alike terms may be used only for clearly labelled non-commercial learning/research where all conditions are satisfied; identify it as restricted-use rather than open data. Record the exact source and licence in the dataset's own README.
 2. **No copyrighted or personal data.** Never commit scraped content, restricted publications or anything containing personal identifiers.
 3. **Naming convention:** `dataset-name_source_year.csv` (lowercase, hyphens, no spaces), for example `hiv-prevalence_knbs_2023.csv`.
 4. **Small files only.** Keep raw files under ~25 MB; larger data should be downloaded by a script in the module, not committed.

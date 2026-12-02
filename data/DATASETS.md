@@ -1,7 +1,7 @@
 # Dataset Catalog - verified real-world sources
 
 **Version:** 2.0 (2026 curriculum upgrade)
-**Policy:** see `data/README.md` (open licenses only, no personal data, small committed files, fetch-by-script for large data)
+**Policy:** see `data/README.md` (licence-compatible sources, no personal data, small committed files, fetch-by-script for large data)
 **Regional priority:** Kenya and East Africa first, then global sources
 
 ---
