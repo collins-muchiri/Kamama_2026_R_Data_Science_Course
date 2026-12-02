@@ -22,6 +22,12 @@ pace, weekly hours, and how much optional depth they take on.
 Switching tracks is allowed at any stage boundary - just record the change
 in `PROGRESS.md` and re-check the new track's skipped/added items.
 
+A free [YouTube video and hands-on companion pathway](../resources/youtube-practice-pathway.md)
+provides one topic-matched walkthrough and an applied task for every module
+00-40. Use it as optional reinforcement on any track; watching videos does
+not replace running the scripts, completing the exercises, or passing the
+course checkpoints.
+
 ## 2. Fast track - 10 weeks at 12-15 h/week
 
 Required modules only; the two portfolio projects and optional/advanced
@@ -100,3 +106,6 @@ The Standard schedule stretched to ~1.3x, plus:
   the four criteria and weights are stable across versions.
 - The Kenya/East-Africa dataset catalog (`data/DATASETS.md`) provides local
   replacements without changing any lesson structure.
+- The free YouTube pathway (`resources/youtube-practice-pathway.md`) adds a
+  practical video and a build task to each module; instructors can use the
+  task as a lab extension or optional preparation.
