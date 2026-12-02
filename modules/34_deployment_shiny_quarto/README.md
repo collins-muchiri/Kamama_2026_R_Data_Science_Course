@@ -247,3 +247,7 @@ Choosing between the levels is a three-question test. Does the reader need to ch
 - [ ] I ran the exercises and checked my answers against the solutions.
 
 **Next:** Module 35 - Capstone project: scoping and data selection, where Phase 4 begins and you choose the dataset your final project will be built on.
+
+## Free YouTube video and hands-on practice
+
+Open the [free Module 34 video walkthrough and practical task](../../resources/youtube-practice-pathway.md#module-34-deployment-with-shiny-and-quarto). Recreate the technique yourself, complete the build task, and save your script plus output as a reproducible learning artifact. The video is optional reinforcement; this lesson and its exercises remain the source of truth.
