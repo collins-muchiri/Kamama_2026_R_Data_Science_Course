@@ -226,3 +226,7 @@ Close the course the way a reviewer would: run the checks, read the flags, publi
 - [ ] I ticked Modules 35, 36, and 37 in `PROGRESS.md` - Milestone 4 is complete - and I published my capstone.
 
 **Course complete.** Finishing this checklist completes Milestone 4 in `PROGRESS.md`: tick Modules 35-37, publish your capstone, and you have finished the Kamama 2026 R Data Science Course - with a working, licensed, published project to show for it.
+
+## Free YouTube video and hands-on practice
+
+Open the [free Module 37 video walkthrough and practical task](../../resources/youtube-practice-pathway.md#module-37-capstone-portfolio-publishing). Recreate the technique yourself, complete the build task, and save your script plus output as a reproducible learning artifact. The video is optional reinforcement; this lesson and its exercises remain the source of truth.
