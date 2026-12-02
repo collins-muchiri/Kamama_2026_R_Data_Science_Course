@@ -205,3 +205,7 @@ The duplicate check confirms three repeated submission IDs (BR-0100, BR-0125, BR
 - [ ] I formatted a date as "15 October 2026" with `format()`.
 
 **Next:** Module 07 - Conditionals: if, else, ifelse, switch, where the date columns you built here start driving decisions about households, warnings, and eligibility.
+
+## Free YouTube video and hands-on practice
+
+Open the [free Module 06 video walkthrough and practical task](../../resources/youtube-practice-pathway.md#module-06-dates-and-times). Recreate the technique yourself, complete the build task, and save your script plus output as a reproducible learning artifact. The video is optional reinforcement; this lesson and its exercises remain the source of truth.
