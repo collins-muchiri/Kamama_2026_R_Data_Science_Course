@@ -196,3 +196,7 @@ nzchar(my_key)
 - [ ] I ran the exercises and checked my answers against the solutions.
 
 **Next:** Module 32 - Databases and SQL from R, where data that outgrows memory moves into a real database that you query with SQL.
+
+## Free YouTube video and hands-on practice
+
+Open the [free Module 31 video walkthrough and practical task](../../resources/youtube-practice-pathway.md#module-31-accessing-apis). Recreate the technique yourself, complete the build task, and save your script plus output as a reproducible learning artifact. The video is optional reinforcement; this lesson and its exercises remain the source of truth.
