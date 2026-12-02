@@ -285,3 +285,7 @@ Notice what the comparison teaches: the loop was fine, but the map pipeline stat
 - [ ] I built a table with `map()` plus `list_rbind()` and can draw the split-apply-combine diagram from memory.
 
 **Next:** Module 09 - Writing functions, where the pipelines you have been retyping become named, tested, reusable tools.
+
+## Free YouTube video and hands-on practice
+
+Open the [free Module 08 video walkthrough and practical task](../../resources/youtube-practice-pathway.md#module-08-loops-and-iteration). Recreate the technique yourself, complete the build task, and save your script plus output as a reproducible learning artifact. The video is optional reinforcement; this lesson and its exercises remain the source of truth.
