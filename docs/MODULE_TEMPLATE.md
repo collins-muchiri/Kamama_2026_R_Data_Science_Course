@@ -1,4 +1,4 @@
-# Module Template A-H - the standard every module follows
+# Module Template A-I - the standard every module follows
 
 **Version:** 2.0 (2026 curriculum upgrade)  
 **Scope:** every directory in `modules/`, existing and future.
@@ -9,7 +9,7 @@
 
 A learner who finishes Module 02 knows exactly how Module 20 will feel: same fixed sections in the same order, with the same promise - concepts before code, every output verifiable, every exercise answered. The template is the course's contract with the learner. Maintainers add modules by filling this contract, not by inventing a new one.
 
-## The eight required sections
+## Eight core sections plus one recommended companion
 
 | Section | Where it lives | Required content | Verified by |
 |---|---|---|---|
@@ -21,6 +21,7 @@ A learner who finishes Module 02 knows exactly how Module 20 will feel: same fix
 | **F. Knowledge check** | end of `README.md` ("Check yourself") | 5-10 questions mixed recall + reasoning, with the answer key **separated** (in the module's `solutions/` or `assessments/answers/`) | quiz audit |
 | **G. Independent answers file** | `solutions/README.md` | Worked answers to D, E, and F; each answer explains *why*, not just *what*; opens with a "try first" warning | solutions audit |
 | **H. Further reading** | end of `README.md` | 2-4 external references (free, stable links) + the Next-module bridge | lesson audit |
+| **I. Free video + practical transfer** | module `README.md` link to `resources/youtube-practice-pathway.md` | one topic-matched free YouTube walkthrough and one practical task with a concrete learner artifact; video is optional and the repository lesson remains authoritative | link + task audit |
 
 ## Fixed learner sequence (unchanged from v1)
 
@@ -30,7 +31,9 @@ A learner who finishes Module 02 knows exactly how Module 20 will feel: same fix
 4. Do independent exercises without hints (E).  
 5. Take the knowledge check before looking at answers (F).  
 6. Compare everything against the solutions file (G).  
-7. Follow further reading if hungry (H), then tick the module in `PROGRESS.md`.
+7. Follow further reading if useful (H).
+8. Optionally watch the linked free video and complete its practical transfer task (I); save your code and output as evidence.
+9. Tick the module in `PROGRESS.md`.
 
 ## Writing rules
 
@@ -41,6 +44,12 @@ A learner who finishes Module 02 knows exactly how Module 20 will feel: same fix
 - Difficulty tiers: sections tagged `[Required]`, `[Optional]`, `[Advanced]` inline so fast/deep tracks can navigate.
 
 ## Retrofit status (2026 upgrade)
+
+The I companion is now available for every module 00-40 through
+`resources/youtube-practice-pathway.md`; each module README links to its own
+video/task section. Maintain links as supplementary learning resources,
+verify availability periodically, and never make a paid subscription a
+prerequisite.
 
 All 38 original modules satisfy A-E, G, and the Next-module part of H (verified in `docs/REPOSITORY_AUDIT.md`, section 4). The upgrade adds:
 
