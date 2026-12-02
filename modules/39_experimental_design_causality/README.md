@@ -163,3 +163,7 @@ For any headline like "X is associated with better Y", interrogate:
 - OpenIntro Statistics, ch. 1.3 - experiments vs observational studies.
 
 **Next:** Module 23 - Machine learning fundamentals with tidymodels (Stage 6). For the optional Bayesian companion, take Module 40 first.
+
+## Free YouTube video and hands-on practice
+
+Open the [free Module 39 video walkthrough and practical task](../../resources/youtube-practice-pathway.md#module-39-experimental-design-and-causal-reasoning). Recreate the technique yourself, complete the build task, and save your script plus output as a reproducible learning artifact. The video is optional reinforcement; this lesson and its exercises remain the source of truth.
