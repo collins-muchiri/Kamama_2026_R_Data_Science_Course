@@ -21,10 +21,10 @@ Both follow the same rules as the capstone: real data, honest limitations, a pip
 
 ## Capstone Project (Weeks 14-16)
 
-The final deliverable of the course, designed to be portfolio-grade:
+The final deliverable of the course, designed to be portfolio-grade, published to **your own** GitHub repository. In v2.0 the capstone is **tiered** - choose one brief from `projects/capstone/`:
 
-- A real, openly licensed dataset of your choice (see `data/README.md` for source policy).
-- A clearly stated question, a reproducible pipeline, at least one model with honest evaluation, and a written report a non-technical reader can follow.
-- Published to **your own** GitHub repository so it becomes part of your professional portfolio.
+- **Tier A - Beginner EDA** (`projects/capstone/capstone-a-beginner.md`): a complete, honest exploratory analysis of one public dataset, with inferential statistics (Modules 19-21, 38 skills).
+- **Tier B - Statistical investigation** (`projects/capstone/capstone-b-intermediate.md`): question-driven inference, a regression model with diagnostics, and an explicit causal-reasoning discussion (Modules 38-39 skills).
+- **Tier C - End-to-end predictive modeling** (`projects/capstone/capstone-c-advanced.md`): full tidymodels pipeline with resampling, tuning, honest evaluation and interpretability (Modules 23-28 skills).
 
-The full capstone brief (requirements, rubric and submission checklist) is added to `projects/capstone/` when the Phase 4 content is written. Until then, use the milestones in `PROGRESS.md` to gauge readiness.
+The common requirements, rubric weights per tier, grading bands and mandatory items (baseline comparison, limitations section, data-provenance statement, AI-use disclosure) are in `projects/capstone/RUBRIC.md`; the general brief and submission checklist are in `projects/capstone/README.md`. Track choice guidance lives in `docs/LEARNING_PATH.md`.
