@@ -18,13 +18,15 @@ binti <- read.csv(
 nrow(binti)                          # rows: households in the synthetic survey
 names(binti)                         # column dictionary: data/binti-rising/README.md
 
+# IMPORTANT: this is synthetic teaching data, not a representative sample
+# of Kenyan households; do not use its results as real-world evidence.
 ages <- binti$respondent_age[!is.na(binti$respondent_age)]
-length(ages)                         # recorded respondent ages (20-57)
+length(ages)                         # recorded synthetic respondent ages (20-57)
 
 # ---- 2. Sampling distribution by simulation -----------------
 
 set.seed(2026)
-sample_means <- replicate(5000, mean(sample(ages, size = 30)))
+sample_means <- replicate(5000, mean(sample(ages, size = 30, replace = TRUE)))
 
 hist(sample_means, breaks = 30, col = "grey85", border = "white",
      main = "Sampling distribution of the mean (n = 30)",
@@ -40,7 +42,7 @@ sd(ages) / sqrt(30)                  # the CLT formula predicts it
 set.seed(2026)
 par(mfrow = c(1, 3))
 for (n in c(5, 30, 100)) {
-  m <- replicate(5000, mean(sample(ages, size = n)))
+  m <- replicate(5000, mean(sample(ages, size = n, replace = TRUE)))
   hist(m, breaks = 30, col = "grey85", border = "white",
        main = paste("n =", n), xlab = "mean age", xlim = c(28, 48))
 }
@@ -48,10 +50,13 @@ par(mfrow = c(1, 1))
 
 # ---- 4. One-sample confidence interval ----------------------
 
-t.test(ages)
-#> mean of x plus the 95 percent confidence interval
-
-t.test(ages)$conf.int                # just the interval
+mean_age <- mean(ages)
+se_age <- sd(ages) / sqrt(length(ages))
+t_critical <- qt(0.975, df = length(ages) - 1)
+mean_age + c(-1, 1) * t_critical * se_age
+#> lower and upper endpoints of the 95% t-based interval
+# This is a teaching calculation only; the synthetic data do not
+# support population claims about Kenya.
 
 # ---- 5. Two-sample t-test: displacement by early warning ----
 
