@@ -9,6 +9,8 @@ Standard pace: 16 weeks at 8-10 hours per week. If you fall behind,
 prioritize Required content; the Fast and Deep tracks are in
 `docs/LEARNING_PATH.md`.
 
+Optional reinforcement: use the [free YouTube walkthroughs and practical tasks](resources/youtube-practice-pathway.md) for any module. Video viewing is not required for completion; the learner evidence is the code, analysis and course exercises.
+
 ## Stage 0 - Onboarding and environment setup (Weeks 0-1)
 
 - [ ] 00 Course orientation and environment setup
