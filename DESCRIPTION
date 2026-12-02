@@ -1,0 +1,37 @@
+Package: KamamaCourse
+Type: Course
+Title: Kamama 2026 R Data Science Course
+Version: 2.0.0
+Authors@R: person(given = "Muchiri Collins", family = "Kamama", email = "83084745+collins-muchiri@users.noreply.github.com", role = c("aut", "cre"))
+Description: A self-contained, university-grade R data science curriculum:
+    38 original modules plus three new statistical-depth modules (inferential
+    statistics, experimental design and causal reasoning, Bayesian primer),
+    a five-level assessment framework, reproducibility infrastructure, and
+    tiered capstone projects. This file documents the teaching environment;
+    it is NOT an installable R package.
+License: MIT
+Encoding: UTF-8
+Depends:
+    R (>= 4.3.0)
+Suggests:
+    tidyverse,
+    readr,
+    dplyr,
+    tidyr,
+    stringr,
+    lubridate,
+    forcats,
+    ggplot2,
+    here,
+    rmarkdown,
+    knitr,
+    learnr,
+    tidymodels,
+    shiny,
+    jsonlite,
+    httr,
+    DBI,
+    RSQLite,
+    renv,
+    testthat
+RoxygenNote: none
