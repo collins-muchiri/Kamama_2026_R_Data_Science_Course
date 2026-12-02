@@ -249,3 +249,7 @@ One closing vocabulary item: beyond reading, `dbExecute()` runs statements that 
 - [ ] I ran the exercises and checked my answers against the solutions.
 
 **Next:** Module 33 - Git and GitHub best practices, where version control protects every script, template, and query you have written so far.
+
+## Free YouTube video and hands-on practice
+
+Open the [free Module 32 video walkthrough and practical task](../../resources/youtube-practice-pathway.md#module-32-databases-and-sql). Recreate the technique yourself, complete the build task, and save your script plus output as a reproducible learning artifact. The video is optional reinforcement; this lesson and its exercises remain the source of truth.
