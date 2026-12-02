@@ -318,3 +318,7 @@ gap_eac |>
 - [ ] I can explain the difference between `inner_join()` and `full_join()` in terms of which rows survive.
 
 **Next:** Module 16 - Exploratory data analysis (EDA), where tidy, clean tables are interrogated with questions, summaries and plots.
+
+## Free YouTube video and hands-on practice
+
+Open the [free Module 15 video walkthrough and practical task](../../resources/youtube-practice-pathway.md#module-15-data-reshaping). Recreate the technique yourself, complete the build task, and save your script plus output as a reproducible learning artifact. The video is optional reinforcement; this lesson and its exercises remain the source of truth.
