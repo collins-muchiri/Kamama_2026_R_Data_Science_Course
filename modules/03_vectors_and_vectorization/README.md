@@ -243,3 +243,7 @@ nrow(east_africa)          # 36 (3 countries x 12 years)
 - [ ] `03_vectors.R` runs top to bottom in a fresh session.
 
 **Next:** Module 04 - Strings and text basics, where you will tame messy text with the same vectorized mindset you used on numbers here.
+
+## Free YouTube video and hands-on practice
+
+Open the [free Module 03 video walkthrough and practical task](../../resources/youtube-practice-pathway.md#module-03-vectors-and-vectorization). Recreate the technique yourself, complete the build task, and save your script plus output as a reproducible learning artifact. The video is optional reinforcement; this lesson and its exercises remain the source of truth.
