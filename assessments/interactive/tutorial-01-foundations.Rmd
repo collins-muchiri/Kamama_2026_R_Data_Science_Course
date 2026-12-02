@@ -1,0 +1,142 @@
+---
+title: "Tutorial 01 - Interactive Foundations"
+output: learnr::tutorial
+runtime: shiny_prerendered
+---
+
+```{r setup, include=FALSE}
+library(learnr)
+tutorial_options(exercise.timelimit = 30)
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+## Welcome
+
+This tutorial covers Phase 1 skills: vectors, guarded functions, and debugging. Type real code into every exercise box, run it, and use the hints before the solution. Syntax errors appear next to the editor immediately - read them, they are the fastest feedback you will ever get.
+
+## Vectors and sequences
+
+R's colon operator builds integer sequences, and vectorized arithmetic transforms them element by element.
+
+```{r f1-squares, exercise=TRUE, exercise.lines=6}
+# Create `squares`: a numeric vector with the first five square numbers
+# (1, 4, 9, 16, 25), then print it.
+
+```
+
+```{r f1-squares-hint-1}
+# (1:5) builds the sequence 1, 2, 3, 4, 5.
+```
+
+```{r f1-squares-hint-2}
+# Square the whole sequence at once: (1:5)^2
+```
+
+```{r f1-squares-solution}
+squares <- (1:5)^2
+squares
+```
+
+```{r quiz-vectors, echo=FALSE}
+learnr::question(
+  "What does c(1, \"a\", 3) return?",
+  answer("A character vector: c(\"1\", \"a\", \"3\")", correct = TRUE,
+         message = "Coercion goes to the most flexible type; 1 and 3 become strings."),
+  answer("A numeric vector with an NA"),
+  answer("An error"),
+  allow_retry = TRUE
+)
+```
+
+## Writing guarded functions
+
+A function should say what it returns when it meets an edge case - not crash or return a surprise.
+
+```{r f2-mean-positive, exercise=TRUE, exercise.lines=10}
+# Write `mean_positive(x)`: the mean of strictly positive values of x,
+# and NA_real_ when x has no strictly positive values. Test it on
+# c(-1, 2, 4) and c(-1, -2).
+
+```
+
+```{r f2-mean-positive-hint-1}
+# Logical subsetting: x[x > 0] keeps only the positive values.
+```
+
+```{r f2-mean-positive-hint-2}
+# Guard the empty case first: if (length(v) == 0) return(NA_real_)
+```
+
+```{r f2-mean-positive-solution}
+mean_positive <- function(x) {
+  v <- x[x > 0]
+  if (length(v) == 0) {
+    return(NA_real_)
+  }
+  mean(v)
+}
+mean_positive(c(-1, 2, 4))
+mean_positive(c(-1, -2))
+```
+
+```{r quiz-functions, echo=FALSE}
+learnr::question(
+  "Why return NA_real_ instead of NA when no positive values exist?",
+  answer("NA_real_ is a missing value of the same type (double) the function returns, keeping the return type stable", correct = TRUE),
+  answer("There is no difference, they are the same object"),
+  answer("NA_real_ is faster to compute"),
+  allow_retry = TRUE
+)
+```
+
+## Debugging: fix a broken function
+
+This function crashes on missing values and returns a lie for empty input. Fix both defects without changing its name.
+
+```{r f3-debug-mean, exercise=TRUE, exercise.lines=10}
+safe_mean <- function(x) {
+  mean(x)   # crashes when x contains NA, returns NaN when x is empty
+}
+
+safe_mean(c(2, 4, NA))   # should print 3
+safe_mean(numeric(0))    # should print NA (not NaN)
+```
+
+```{r f3-debug-mean-hint-1}
+# mean() has an na.rm argument that ignores missing values.
+```
+
+```{r f3-debug-mean-hint-2}
+# Guard the empty case before calling mean():
+# if (length(x) == 0) return(NA_real_)
+```
+
+```{r f3-debug-mean-solution}
+safe_mean <- function(x) {
+  if (length(x) == 0) {
+    return(NA_real_)
+  }
+  mean(x, na.rm = TRUE)
+}
+safe_mean(c(2, 4, NA))
+safe_mean(numeric(0))
+```
+
+```{r quiz-debugging, echo=FALSE}
+learnr::question(
+  "Why does the course prefer stopifnot() checks over print() debugging?",
+  answer("Checks turn silent wrong results into loud early failures, in every run", correct = TRUE,
+         message = "A stopifnot() block proves the invariants every time the script runs, not just when you watch it."),
+  answer("print() is not allowed in R"),
+  answer("stopifnot() runs faster"),
+  allow_retry = TRUE
+)
+```
+
+## Done
+
+When every exercise runs cleanly, grade the two harness-covered exercises (`f1-squares`, `f2-mean-positive`) outside the tutorial with:
+
+```bash
+Rscript assessments/interactive/check_submission.R submissions/my-submission.R
+```

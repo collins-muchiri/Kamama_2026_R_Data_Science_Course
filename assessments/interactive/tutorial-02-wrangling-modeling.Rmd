@@ -1,0 +1,162 @@
+---
+title: "Tutorial 02 - Interactive Wrangling and Modeling"
+output: learnr::tutorial
+runtime: shiny_prerendered
+---
+
+```{r setup, include=FALSE}
+library(learnr)
+tutorial_options(exercise.timelimit = 60)
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+```{r shared-finder, include=FALSE}
+# Find the course project root by walking up until the data folder appears.
+find_course_root <- function(start = getwd()) {
+  d <- start
+  for (i in 1:6) {
+    if (dir.exists(file.path(d, "data"))) return(d)
+    parent <- dirname(d)
+    if (identical(parent, d)) break
+    d <- parent
+  }
+  NULL
+}
+```
+
+## Welcome
+
+This tutorial uses the course's real datasets: the Binti Rising household survey (cleaning) and gapminder (EDA and a first model). Exercises with data run only when the course project is present - the setup below finds it for you.
+
+## Cleaning: the Binti Rising survey
+
+The raw survey has duplicate submission IDs and missing values. Real analysis starts by fixing both.
+
+```{r prepare-binti, include=FALSE}
+root <- find_course_root()
+csv <- if (is.null(root)) NULL else
+  file.path(root, "data", "binti-rising", "kobo-household-survey_synthetic_2026.csv")
+if (is.null(csv) || !file.exists(csv)) {
+  binti <- NULL
+  message("binti-rising survey not found - open this tutorial from inside the course project.")
+} else {
+  binti <- read.csv(csv, stringsAsFactors = FALSE)
+}
+```
+
+```{r w1-avg-age-clean, exercise=TRUE, exercise.setup="prepare-binti", exercise.lines=8}
+# Compute `avg_age_clean`: the mean respondent_age across the survey,
+# AFTER keeping one row per submission_id and ignoring missing ages.
+
+```
+
+```{r w1-avg-age-clean-hint-1}
+# duplicated(binti$submission_id) marks the second and later copies.
+# Keep the first occurrence with !duplicated().
+```
+
+```{r w1-avg-age-clean-hint-2}
+# mean(x, na.rm = TRUE) ignores missing ages instead of returning NA.
+```
+
+```{r w1-avg-age-clean-solution}
+binti_clean <- binti[!duplicated(binti$submission_id), ]
+avg_age_clean <- mean(binti_clean$respondent_age, na.rm = TRUE)
+avg_age_clean
+```
+
+```{r quiz-cleaning, echo=FALSE}
+learnr::question(
+  "Why de-duplicate before computing an average?",
+  answer("Duplicated rows get counted twice and bias the estimate", correct = TRUE,
+         message = "Three duplicated IDs in this survey would otherwise each count twice."),
+  answer("read.csv cannot read duplicated rows"),
+  answer("It makes the file smaller on disk"),
+  allow_retry = TRUE
+)
+```
+
+## EDA: gapminder
+
+```{r prepare-gapminder, include=FALSE}
+root <- find_course_root()
+if (is.null(root)) {
+  gapminder <- NULL
+} else {
+  loader_env <- new.env(parent = globalenv())
+  suppressMessages(
+    source(file.path(root, "data", "gapminder", "load_data.R"), local = loader_env)
+  )
+  gapminder <- loader_env$gapminder
+}
+if (is.null(gapminder)) {
+  message("gapminder not found - open this tutorial from inside the course project.")
+}
+```
+
+```{r w2-kenya-life-leap, exercise=TRUE, exercise.setup="prepare-gapminder", exercise.lines=8}
+# Compute `leap_kenya`: Kenya's change in lifeExp between 1952 and 2007.
+
+```
+
+```{r w2-kenya-life-leap-hint-1}
+# First subset to Kenya: gapminder[gapminder$country == "Kenya", ]
+```
+
+```{r w2-kenya-life-leap-hint-2}
+# Index by year, then subtract: x[year == 2007] - x[year == 1952]
+```
+
+```{r w2-kenya-life-leap-solution}
+ken <- gapminder[gapminder$country == "Kenya", ]
+leap_kenya <- ken$lifeExp[ken$year == 2007] - ken$lifeExp[ken$year == 1952]
+leap_kenya
+```
+
+```{r w3-gap-by-continent, exercise=TRUE, exercise.setup="prepare-gapminder", exercise.lines=10}
+# For 2007 only: mean lifeExp per continent, sorted highest to lowest.
+# Base R or dplyr - your choice.
+
+```
+
+```{r w3-gap-by-continent-hint-1}
+# Filter to 2007 first: gapminder[gapminder$year == 2007, ]
+```
+
+```{r w3-gap-by-continent-hint-2}
+# aggregate(lifeExp ~ continent, data = gap_2007, FUN = mean),
+# then order by the result descending.
+```
+
+```{r w3-gap-by-continent-solution}
+gap_2007 <- gapminder[gapminder$year == 2007, ]
+continent_life <- aggregate(lifeExp ~ continent, data = gap_2007, FUN = mean)
+continent_life[order(-continent_life$lifeExp), ]
+```
+
+```{r quiz-eda, echo=FALSE}
+learnr::question(
+  "A linear model of lifeExp on year gives a slope of 0.33 per year for Kenya. What does the slope mean here?",
+  answer("Life expectancy rises by about 0.33 years for each additional calendar year, on average across 1952-2007", correct = TRUE),
+  answer("Kenya's population grows by 0.33 percent per year"),
+  answer("The model explains 33 percent of the variance"),
+  allow_retry = TRUE
+)
+```
+
+## A first model
+
+```{r model-demo, echo=TRUE}
+fit <- lm(lifeExp ~ year, data = gapminder[gapminder$country == "Kenya", ])
+summary(fit)$coefficients
+```
+
+The intercept is the model's estimate for year 0 - a number with no practical meaning here, which is exactly why interpretation matters more than the raw output.
+
+## Done
+
+Grade `w1-avg-age-clean` and `w2-kenya-life-leap` outside the tutorial with:
+
+```bash
+Rscript assessments/interactive/check_submission.R submissions/my-submission.R
+```
