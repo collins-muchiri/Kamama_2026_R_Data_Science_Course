@@ -95,15 +95,6 @@ Every entry states: source, access route, license, freshness, limitations, and t
 
 ---
 
-## C. Rules for adding a source to this catalog
-
-1. Verify the license on the source's own page (not a third-party summary) and quote it in the entry.
-2. Confirm the access route works (API response shape or download URL) and record it precisely.
-3. State limitations honestly: what the data cannot answer is part of the documentation.
-4. Add a fetch script under `data/fetch_scripts/` for anything a module uses programmatically; the script must cache to a git-ignored folder and never commit raw downloads.
-5. Update this catalog in the same PR as the module that introduces the source.
-
-
 ### 8. UCI Bike Sharing - hourly demand modelling
 
 - **Source:** UCI Machine Learning Repository, [Bike Sharing](https://archive.ics.uci.edu/dataset/275/bike-sharing-dataset).
@@ -143,3 +134,19 @@ Kaggle is a dataset-hosting and discovery platform, not a blanket open-data lice
 - **Course fit:** Mini-project 2 large-data EDA / data engineering; optional weather-event classification and seasonality analysis.
 - **Limitations:** United States only; airport-station reporting and event extraction are not equivalent to a complete meteorological record. This dataset must not be used to infer Kenyan weather patterns. Raw data are large and should be downloaded by the learner, not committed to the repository.
 
+### 12. Kaggle US Weather Events (2016–2022) - large-scale event EDA
+
+- **Source:** [Sobhan Moosavi, US Weather Events (2016–2022), Kaggle](https://www.kaggle.com/datasets/sobhanmoosavi/us-weather-events).
+- **Scale and coverage:** the dataset page describes approximately 8.6 million events across 49 U.S. states, January 2016–December 2022, from 2,071 airport-based weather stations.
+- **Licence:** CC BY-NC-SA 4.0 as stated on the Kaggle dataset page. Non-commercial use only; provide attribution and honour ShareAlike obligations for adapted material. Re-check current terms before use.
+- **Research citation:** Moosavi, S., Samavatian, M. H., Nandi, A., Parthasarathy, S., & Ramnath, R. (2019). "Short and Long-term Pattern Discovery Over Large-Scale Geo-Spatiotemporal Data." Proceedings of the 25th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining.
+- **Course fit:** Mini-project 2 large-data EDA / data engineering; optional weather-event classification and seasonality analysis.
+- **Limitations:** United States only; airport-station reporting and event extraction are not equivalent to a complete meteorological record. It must not be used to infer Kenyan weather patterns. Raw data are large and should be downloaded by the learner, not committed to this repository.
+
+## C. Rules for adding a source to this catalog
+
+1. Verify the license on the source's own page (not a third-party summary) and quote it in the entry.
+2. Confirm the access route works (API response shape or download URL) and record it precisely.
+3. State limitations honestly: what the data cannot answer is part of the documentation.
+4. Add a fetch script under `data/fetch_scripts/` for anything a module uses programmatically; the script must cache to a git-ignored folder and never commit raw downloads.
+5. Update this catalog in the same PR as the module that introduces the source.
