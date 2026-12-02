@@ -8,7 +8,7 @@
 
 ## Purpose
 
-One spine, five levels, four criteria. Every graded artifact in this course - from a module quiz to the capstone - sits at exactly one level and is scored against the same four criteria, so a learner's growth is comparable across the whole program.
+One spine, five levels, four criteria. Every graded artifact in this course - from a module quiz to the capstone - sits at exactly one level and is scored against the same four criteria, so a learner's growth is comparable across the whole program. The free YouTube companion pathway (`resources/youtube-practice-pathway.md`) is optional learning support: assess the learner's submitted code and interpretation, never video viewing, watch time, or access to an online platform.
 
 ## The five levels
 
