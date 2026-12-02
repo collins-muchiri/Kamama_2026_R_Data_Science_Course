@@ -261,4 +261,4 @@ The exact layout of `skim()` output varies slightly between versions - what matt
 
 ## Free YouTube video and hands-on practice
 
-Open the [free Module 01 video walkthrough and practical task](../../resources/youtube-practice-pathway.md#module-01-r-rstudio-ecosystem). Recreate the technique yourself, complete the build task, and save your script plus output as a reproducible learning artifact. The video is optional reinforcement; this lesson and its exercises remain the source of truth.
+Open the [free Module 01 video walkthrough and practical task](../../resources/youtube-practice-pathway.md#module-01-rrstudio-ecosystem). Recreate the technique yourself, complete the build task, and save your script plus output as a reproducible learning artifact. The video is optional reinforcement; this lesson and its exercises remain the source of truth.
