@@ -4,11 +4,20 @@ All notable changes to the Kamama 2026 R Data Science Course.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/);
 versions follow semantic versioning at the course level.
 
-## [2.0.0] - 2026-12 (branch `course-upgrade-2026`, PR to main pending review)
+## [Unreleased]
 
-University-grade curriculum upgrade. Everything below was committed to
-branch `course-upgrade-2026`; merging to `main` requires review and explicit
-authorization. Honest ledger: `docs/IMPLEMENTATION_STATUS.md`.
+### Added
+- Free YouTube companion pathway for all 41 modules (00-40), each with a
+  practical task and a suggested learner artifact.
+- Direct links from every module README to its corresponding video/task
+  section; course navigation, learning path and module template updated.
+
+## [2.0.0] - 2026-12
+
+University-grade curriculum upgrade, merged into `main` through PR #1 on
+2026-12-02. The offline Gapminder data loader and Module 00 exercise completion
+were merged through PR #2 on the same date. The implementation ledger is
+`docs/IMPLEMENTATION_STATUS.md`.
 
 ### Added
 - **Audit (Phase 1):** `docs/REPOSITORY_AUDIT.md` - verified inventory of all
