@@ -336,3 +336,6 @@ The defense against all three traps is the same: look at the distribution and th
 
 **Next:** Module 20 - Correlation analysis, where the distributions you can now describe start moving together, and you learn to measure how.
 
+## Free YouTube video and hands-on practice
+
+Open the [free Module 19 video walkthrough and practical task](../../resources/youtube-practice-pathway.md#module-19-descriptive-statistics). Recreate the technique yourself, complete the build task, and save your script plus output as a reproducible learning artifact. The video is optional reinforcement; this lesson and its exercises remain the source of truth.
