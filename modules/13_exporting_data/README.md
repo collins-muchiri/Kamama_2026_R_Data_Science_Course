@@ -256,3 +256,7 @@ file.info(kenya_path)$size
 - [ ] I have confirmed that my scripts never write into `data/`.
 
 **Next:** Module 14 - Data cleaning: missing values, duplicates, type coercion, where the minimal binti clean-up from this module becomes a systematic workflow.
+
+## Free YouTube video and hands-on practice
+
+Open the [free Module 13 video walkthrough and practical task](../../resources/youtube-practice-pathway.md#module-13-exporting-data). Recreate the technique yourself, complete the build task, and save your script plus output as a reproducible learning artifact. The video is optional reinforcement; this lesson and its exercises remain the source of truth.
