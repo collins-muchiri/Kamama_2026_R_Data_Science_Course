@@ -251,3 +251,7 @@ Interpretation is a writing task as much as a modeling one. Report the estimate 
 - [ ] My written interpretations report uncertainty and avoid causal over-claiming.
 
 **Next:** Module 29 - Automation: scripts, purrr, scheduling, where the analyses you can now interpret and validate start running reliably, unattended, and on time.
+
+## Free YouTube video and hands-on practice
+
+Open the [free Module 28 video walkthrough and practical task](../../resources/youtube-practice-pathway.md#module-28-model-interpretability). Recreate the technique yourself, complete the build task, and save your script plus output as a reproducible learning artifact. The video is optional reinforcement; this lesson and its exercises remain the source of truth.
