@@ -258,3 +258,7 @@ The exact layout of `skim()` output varies slightly between versions - what matt
 - [ ] Exercises attempted before opening `solutions/`.
 
 **Next:** Module 02 - R syntax, variables and basic data types, where these ideas are practiced until they are automatic.
+
+## Free YouTube video and hands-on practice
+
+Open the [free Module 01 video walkthrough and practical task](../../resources/youtube-practice-pathway.md#module-01-r-rstudio-ecosystem). Recreate the technique yourself, complete the build task, and save your script plus output as a reproducible learning artifact. The video is optional reinforcement; this lesson and its exercises remain the source of truth.
