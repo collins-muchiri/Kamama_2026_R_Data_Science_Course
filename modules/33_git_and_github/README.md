@@ -245,3 +245,7 @@ The distinction that matters on shared work: `git revert` adds a corrective comm
 - [ ] I ran the exercises and checked my answers against the solutions.
 
 **Next:** Module 34 - Deployment basics: Shiny and Quarto publishing, where the reports you have automated, queried, and now version-controlled finally reach their readers on the web.
+
+## Free YouTube video and hands-on practice
+
+Open the [free Module 33 video walkthrough and practical task](../../resources/youtube-practice-pathway.md#module-33-git-and-github). Recreate the technique yourself, complete the build task, and save your script plus output as a reproducible learning artifact. The video is optional reinforcement; this lesson and its exercises remain the source of truth.
