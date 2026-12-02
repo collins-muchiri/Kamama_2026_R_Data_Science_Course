@@ -38,8 +38,13 @@ Desktop, Git**. No container, cloud platform, or paid tool is required.
   `load_data.R` scripts cache downloads locally, so once present they work
   without internet.
 - Network-required content is isolated and marked: Module 31 (APIs), Module
-  34 (publishing), and the optional fetch scripts under `data/fetch_scripts/`.
-  Each states what needs connectivity and what works offline.
+  34 (publishing), the optional YouTube video pathway, and the fetch scripts
+  under `data/fetch_scripts/`. Each states what needs connectivity and what
+  works offline.
+- YouTube videos are optional supplements, not prerequisites or graded
+  requirements. Learners with limited connectivity can complete every
+  outcome using the repository's plain-text lessons, local scripts, exercises
+  and practical task descriptions in `resources/youtube-practice-pathway.md`.
 - Package installation is a one-time step (`docs/INSTALLATION.md`); the
   `Suggests:` field of `DESCRIPTION` lists the full teaching stack so a
   learner can pre-install everything in a single session before going
