@@ -249,3 +249,7 @@ ggsave(
 - [ ] I can save a stored plot object with `ggsave()` at 300 dpi.
 
 **Next:** Module 18 - Data visualization II: customization and multi-panel figures, where today's fundamentals grow into polished, publication-ready graphics.
+
+## Free YouTube video and hands-on practice
+
+Open the [free Module 17 video walkthrough and practical task](../../resources/youtube-practice-pathway.md#module-17-ggplot2-fundamentals). Recreate the technique yourself, complete the build task, and save your script plus output as a reproducible learning artifact. The video is optional reinforcement; this lesson and its exercises remain the source of truth.
