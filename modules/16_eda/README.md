@@ -272,3 +272,7 @@ binti |>
 - [ ] My binti county profile table computes every statistic with code.
 
 **Next:** Module 17 - Data visualization I: ggplot2 fundamentals, where the summaries and comparisons from this module become properly labeled, faceted and saved figures.
+
+## Free YouTube video and hands-on practice
+
+Open the [free Module 16 video walkthrough and practical task](../../resources/youtube-practice-pathway.md#module-16-exploratory-data-analysis). Recreate the technique yourself, complete the build task, and save your script plus output as a reproducible learning artifact. The video is optional reinforcement; this lesson and its exercises remain the source of truth.
