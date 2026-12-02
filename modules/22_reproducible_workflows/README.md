@@ -202,3 +202,7 @@ When a project outgrows a `sessionInfo()` footnote, renv pins the exact package 
 - [ ] I printed `sessionInfo()` and can explain in one sentence what `renv::snapshot()` and `renv::restore()` would add.
 
 **Next:** Module 23 - Machine learning fundamentals with tidymodels, where the rerunnable-project discipline you just built becomes the container for your first train-and-test machine learning workflows.
+
+## Free YouTube video and hands-on practice
+
+Open the [free Module 22 video walkthrough and practical task](../../resources/youtube-practice-pathway.md#module-22-reproducible-workflows). Recreate the technique yourself, complete the build task, and save your script plus output as a reproducible learning artifact. The video is optional reinforcement; this lesson and its exercises remain the source of truth.
