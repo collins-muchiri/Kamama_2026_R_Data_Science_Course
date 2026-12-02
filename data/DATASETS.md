@@ -102,3 +102,33 @@ Every entry states: source, access route, license, freshness, limitations, and t
 3. State limitations honestly: what the data cannot answer is part of the documentation.
 4. Add a fetch script under `data/fetch_scripts/` for anything a module uses programmatically; the script must cache to a git-ignored folder and never commit raw downloads.
 5. Update this catalog in the same PR as the module that introduces the source.
+
+
+### 8. UCI Bike Sharing - hourly demand modelling
+
+- **Source:** UCI Machine Learning Repository, [Bike Sharing](https://archive.ics.uci.edu/dataset/275/bike-sharing-dataset).
+- **Citation:** Fanaee-T, H. (2013). *Bike Sharing* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5W894.
+- **Licence:** Creative Commons Attribution 4.0 International (CC BY 4.0), as stated on the dataset's official page.
+- **Contents:** 17,389 hourly and daily rental-count observations from Capital Bikeshare, Washington, D.C., 2011–2012, with calendar and weather features.
+- **Course fit:** Mini-project 3 regression pipeline; Capstone Tier C.
+- **Limitations:** specific city and period; not a Kenya demand dataset. When predicting `cnt`, exclude `casual` and `registered` because they are direct components of the target. Use chronological splits and cite the dataset.
+
+### 9. KNBS Economic Survey 2026 - official Kenya national traffic aggregates
+
+- **Source:** Kenya National Bureau of Statistics (2026), *Economic Survey 2026*, Table 13.6(a), printed page 304. [Official report](https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf); [KNBS repository record](https://repository.knbs.or.ke/entities/publication/0e833fb6-486a-43ed-987f-7d8051c0f7ee).
+- **Licence:** Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0), as recorded in the KNBS repository. Commercial reuse is not permitted under this licence without separate permission. Review report notes for third-party content exceptions.
+- **Contents:** national annual reported accidents and persons killed, seriously injured and slightly injured, 2021–2025; 2025 is provisional. Underlying table source: National Police Service, Traffic Department.
+- **Course fit:** Urban Traffic Analysis portfolio project as a separate official national context series.
+- **Limitations:** national annual aggregates, not county or road-segment data. Do not join these figures to HDX 2016–2017 casualty-level records or use them to create county estimates.
+
+### 10. Open-Meteo Historical Weather API - ERA5 climate features
+
+- **Source:** [Open-Meteo Historical Weather API](https://open-meteo.com/en/docs/historical-weather-api), ERA5 model.
+- **Licence:** CC BY 4.0; provide attribution to Open-Meteo and identify the selected reanalysis model.
+- **Contents:** daily precipitation, mean/maximum/minimum 2 m temperature and other supported variables; ERA5 archive from 1940.
+- **Course fit:** climate portfolio project; capstone Tier B/C sensitivity work.
+- **Limitations:** ERA5 is gridded reanalysis at approximately 0.25 degrees (~25 km), not a weather station observation. Pin the model for multi-decadal consistency; the API default Best Match can combine models and resolutions.
+
+### 11. Kaggle dataset discovery - licence verification is mandatory
+
+Kaggle is a dataset-hosting and discovery platform, not a blanket open-data licence. Each dataset publisher supplies a licence. Before using any Kaggle dataset, record its canonical URL, uploader, version, access date, licence text and redistribution permissions. Prefer an explicit permissive licence that fits the intended use. "Other" or missing licence metadata requires assessing the actual terms and is not automatically open. Do not commit credentials or publish downloads whose licence restricts redistribution. A road-accident competition dataset considered during the December 2026 review was not incorporated because its reuse licence could not be verified from the information retrieved.

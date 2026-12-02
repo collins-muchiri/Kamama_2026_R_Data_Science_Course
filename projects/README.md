@@ -1,30 +1,61 @@
-# Projects
+# Applied R Data Science Projects
 
-Portfolio-level work. Three kinds of projects live here:
+These projects are designed to move from course concepts to reproducible analysis of practical questions. They use public or openly licensed data where possible, with a strong Kenya and East Africa focus.
 
-## Mini-Projects (one per course phase)
+> **Data integrity rule:** a dataset being downloadable does not make it open. Record the source, dataset version, retrieval date, licence, transformations, and known limitations before analysis. Never publish restricted, personal, or unlicensed data.
 
-Short, focused builds (1-2 days each) that consolidate a phase:
+## Project pathways
 
-1. **Phase 1:** a well-organized multi-function script that processes a small text/data file.
-2. **Phase 2:** an end-to-end EDA report (import, clean, visualize, summarize) rendered with R Markdown.
-3. **Phase 3:** an automated pipeline that pulls data, trains a model and renders a parameterized report.
+### Mini-projects
 
-## Portfolio Projects (standalone, interview-grade)
+| Project | Learning outcome | Recommended data |
+|---|---|---|
+| [Phase 1 - Analysis script](mini-project-phase-1/README.md) | Modular R functions, input validation, transformation and tidy output | World Bank Kenya indicators (real) or Gapminder (real); self-authored files are suitable for software tests, not empirical claims |
+| [Phase 2 - EDA report](mini-project-phase-2/README.md) | Full audit, cleaning log, exploratory graphics, association and regression interpretation | World Bank Kenya indicators, Gapminder, or clearly labelled synthetic Binti survey |
+| [Phase 3 - Automated ML pipeline](mini-project-phase-3/README.md) | Reproducible ingestion, leakage-safe preprocessing, time-aware validation, baseline comparison and parameterized reporting | UCI Bike Sharing (CC BY 4.0) or a documented World Bank panel; Binti remains synthetic practice data |
 
-Two larger builds that use big, openly licensed datasets - including geographical information - to answer real-world questions. Each ships a reproducible pipeline and states its limitations honestly:
+### Portfolio projects
 
-1. **Portfolio Project 1 - Urban Traffic Analysis** (`portfolio-project-1-urban-traffic-analysis/`): Kenya road-safety intelligence from the national open crash database, joined to county boundaries and census population, with an OpenStreetMap network case study of Nairobi.
-2. **Portfolio Project 2 - Climate Change Impact Assessment** (`portfolio-project-2-climate-impact-assessment/`): 45 years of daily precipitation for all 47 Kenyan county centroids, distilled into SPI-12 drought indices, rank-based trend tests and county-level maps.
+1. **[Urban Traffic Analysis](portfolio-project-1-urban-traffic-analysis/README.md)** — historical Kenya casualty records (2016–2017), 2019 county population, county boundaries, and an OpenStreetMap Nairobi network case study. A separately sourced KNBS national series (2021–2025; 2025 provisional) adds recent national context. These are different statistical units and periods and are deliberately not merged.
+2. **[Climate Impact Assessment](portfolio-project-2-climate-impact-assessment/README.md)** — ERA5 daily precipitation and temperature for Kenya's 47 county centroids, with calendar-complete monthly aggregation, SPI-12 drought indicators, temperature trends, and heat-day indicators.
 
-Both follow the same rules as the capstone: real data, honest limitations, a pipeline that runs top to bottom from the README, and findings computed - not asserted.
+### Capstone (Weeks 14–16)
 
-## Capstone Project (Weeks 14-16)
+Choose a tier in [the capstone guide](capstone/README.md):
 
-The final deliverable of the course, designed to be portfolio-grade, published to **your own** GitHub repository. In v2.0 the capstone is **tiered** - choose one brief from `projects/capstone/`:
+- **Tier A:** rigorous descriptive and inferential EDA using a public dataset.
+- **Tier B:** statistical investigation with assumptions, effect sizes, regression diagnostics, and causal reasoning.
+- **Tier C:** leakage-safe predictive modelling with a baseline, resampling, tuning, a one-time held-out evaluation, and model interpretation.
 
-- **Tier A - Beginner EDA** (`projects/capstone/capstone-a-beginner.md`): a complete, honest exploratory analysis of one public dataset, with inferential statistics (Modules 19-21, 38 skills).
-- **Tier B - Statistical investigation** (`projects/capstone/capstone-b-intermediate.md`): question-driven inference, a regression model with diagnostics, and an explicit causal-reasoning discussion (Modules 38-39 skills).
-- **Tier C - End-to-end predictive modeling** (`projects/capstone/capstone-c-advanced.md`): full tidymodels pipeline with resampling, tuning, honest evaluation and interpretability (Modules 23-28 skills).
+Use the tier-specific briefs and the [common rubric](capstone/RUBRIC.md). Capstone data can come from the verified source catalogue in `data/DATASETS.md`.
 
-The common requirements, rubric weights per tier, grading bands and mandatory items (baseline comparison, limitations section, data-provenance statement, AI-use disclosure) are in `projects/capstone/RUBRIC.md`; the general brief and submission checklist are in `projects/capstone/README.md`. Track choice guidance lives in `docs/LEARNING_PATH.md`.
+## Dataset selection and licensing
+
+| Source | Suitable use | Licence / access rule |
+|---|---|---|
+| [World Bank Open Data](https://data.worldbank.org/) | Country-year development indicators; Kenya and East Africa comparisons | Public API, no key; generally CC BY 4.0, but verify the indicator/source terms |
+| [KNBS](https://www.knbs.or.ke/) | Official Kenya statistics and national context | Publication-specific terms; the 2026 Economic Survey is CC BY-NC 4.0 and must not be used commercially |
+| [Open-Meteo Historical API](https://open-meteo.com/en/docs/historical-weather-api) | Consistent ERA5 daily climate series | CC BY 4.0; attribute Open-Meteo and identify model/resolution |
+| [UCI Bike Sharing](https://archive.ics.uci.edu/dataset/275/bike-sharing-dataset) | Real hourly demand prediction and time-series validation | CC BY 4.0; cite Fanaee-T (2013), DOI 10.24432/C5W894 |
+| [Kaggle Datasets](https://www.kaggle.com/datasets) | Dataset discovery and learning candidates | **Per-dataset licence only.** Do not assume Kaggle access means reuse rights. Exclude unknown, restricted, or incompatible licences. |
+
+### Kaggle acceptance checklist
+
+Before using any Kaggle dataset in a course project, record its canonical dataset URL, owner, version or update date, stated licence, access date, data dictionary, provenance, and redistribution conditions. Prefer an explicit licence that permits the intended use and redistribution (for example, CC0 or CC BY where appropriate). A licence marked "Other" requires inspection of the actual terms; it is not automatically open. Do not commit Kaggle credentials, API tokens, or downloaded files whose terms prohibit redistribution.
+
+The Kaggle road-accident competition dataset considered during this review was **not incorporated** because the available dataset description did not establish a verifiable reuse licence. This is an intentional provenance decision, not a technical limitation.
+
+## Reproducibility requirements
+
+Every project should include:
+
+1. A focused decision question and a defined unit of analysis.
+2. Data provenance: source, exact licence, access date, version, variables and transformations.
+3. A data-quality audit and a documented cleaning log.
+4. Relative paths, explicit dependencies, deterministic seeds where randomness is used, and a fresh-session run path.
+5. A baseline or comparison that suits the question.
+6. Appropriate validation, including time-based splits for temporal prediction.
+7. Findings linked to generated outputs, uncertainty, and limitations.
+8. A clear distinction between observed data, reanalysis/modelled data, and synthetic teaching data.
+
+See [PROJECT_UPDATE_LOG.md](PROJECT_UPDATE_LOG.md) for the detailed project review, enhancements and source decisions.

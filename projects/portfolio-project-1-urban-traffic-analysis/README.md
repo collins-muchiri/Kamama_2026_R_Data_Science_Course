@@ -1,76 +1,69 @@
 # Portfolio Project 1 - Urban Traffic Analysis
 
-**Kenya road-safety intelligence built from open big data, with an OpenStreetMap network case study of Nairobi.**
+**Kenya road-safety intelligence: historical casualty micro-records, a recent official national trend, county context, and an OpenStreetMap Nairobi network case study.**
 
-## Project Overview
+## Decision questions
 
-### The real-world problem
+1. How were casualty records distributed across counties in the 2016–2017 HDX source period?
+2. Which road names, road-user roles and times appear most frequently in those records?
+3. How did the official national counts of reported accidents and people killed or injured change from 2021 to 2025?
+4. What does the mapped Nairobi road network look like by OSM road class?
 
-Road traffic injuries are a persistent public-health and planning problem in Kenya: national highways and dense urban streets produce casualties at rates that differ sharply across the 47 counties, and planners need spatial evidence rather than anecdotes. This project answers four concrete questions:
+## Data inputs
 
-1. Where do crash casualties concentrate, and how does risk rank across counties once population size is accounted for?
-2. Which roads and corridors recur most often in the national casualty record?
-3. When are casualties most likely - by hour of day and by road-user type (pedestrian, passenger, motorcyclist)?
-4. What does the Nairobi road network actually look like, as context for the roads the city planner reads about in the casualty tables?
+| Input | Source | Period / grain | Licence | Role |
+|---|---|---|---|---|
+| Road accident casualty records | [HDX Kenya Road Accidents database](https://data.humdata.org/dataset/kenya-road-accidents-database) | 2016–2017; one row per casualty record | CC BY (verify current source page) | Historical record-level analysis |
+| County boundaries | [HDX COD-AB](https://data.humdata.org/dataset/cod-ab-ken) | 47 county polygons | CC BY-IGO | Geographic context |
+| County population | [HDX COD-PS](https://data.humdata.org/dataset/cod-ps-ken) | 2019 county population | CC BY-IGO | Population denominator |
+| Nairobi road network | [OpenStreetMap](https://www.openstreetmap.org/) via Overpass | OSM road features | ODbL | Network structure case study |
+| National annual road traffic summary | [KNBS Economic Survey 2026](https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf) | 2021–2025; national annual aggregates | CC BY-NC 4.0 | Recent official context, Table 13.6(a), p.304 |
 
-### Data inputs (all openly licensed, all verified live sources)
+The compact KNBS summary is stored in `data/reference/knbs_2026_economic_survey_traffic_summary.csv` with its source, page, attribution and licence recorded in `data/README.md`. The 2025 values are provisional.
 
-| Input | Source | License | Role |
-|---|---|---|---|
-| Road accident casualty records, 2016-2017 (1,118 rows) | Kenya Road Accidents database on HDX | CC BY 4.0 | Outcome data |
-| County boundaries, 47 polygons (COD-AB, admin level 1) | HDX | CC BY-IGO | Spatial framework |
-| County population, 2019 census (COD-PS) | HDX | CC BY-IGO | Risk denominator |
-| Nairobi road network (10^5-scale line features) | OpenStreetMap via `osmdata`/Overpass | ODbL | Network case study |
+## Analytical design and separation of sources
 
-### Headline outputs
+The historical HDX file is a casualty-level dataset: each row represents a person recorded as a casualty, not necessarily one unique crash. It does not provide a reliable crash identifier or coordinates. County rates are casualty-record counts divided by 2019 population, multiplied by 100,000. They are **not** exposure-adjusted road-risk rates and do not account for vehicle-kilometres, traffic volume, reporting differences or population change.
 
-1. County choropleth: casualties per 100,000 residents, 2016-2017.
-2. Top-15 high-casualty roads table and figure.
-3. Hour-of-day x road-user-type casualty exposure profile.
-4. Nairobi network map and length-by-road-class profile, with the county's most casualty-prone places listed.
+The KNBS table is a national annual aggregate for 2021–2025. It is not at the same unit of analysis or period as the HDX casualty micro-records. The two sources are therefore analysed separately: the national trend is not joined to the 2016–2017 file or disaggregated by county.
 
-### Honest limitations (stated up front)
+## Outputs
 
-- The crash database carries no GPS coordinates: casualties are joined to counties by name, not point-in-polygon. That constrains what can be claimed spatially.
-- Each row is one casualty record. Without crash identifiers, row counts approximate casualty volume, not distinct crashes.
-- Coverage is 2016-2017; results describe that period, not current traffic conditions.
-- Cause codes appear as bare integers with no legend in the file, so the crash typology is derived from the free-text accident description.
+- County-level historical casualty record rate per 100,000 residents (2016–2017).
+- Top roads by historical casualty-record count.
+- Hour-of-day profile by recorded road-user category.
+- Nairobi OSM road length by road class.
+- National annual trend in reported accidents, persons killed, seriously injured and slightly injured (2021–2025), with the provisional year identified.
+- A generated `outputs/key_findings.csv` file, computed by scripts.
 
-## Technical Details
+## Reproduction
 
-### Pipeline
-
-```text
-scripts/01_fetch_data.R        download + verify crash XLSX, boundaries, population;
-                               extract the Nairobi road network from OSM (the big-data step)
-scripts/02_clean_analyse.R     clean two differently-shaped sheets, derive crash typology,
-                               join counties + population, build every analysis table
-scripts/03_visualize_report.R  publish-ready figures + computed key findings
-```
-
-Folders: `data/raw/` (verified downloads, never committed), `data/tidy/` (analysis tables), `outputs/` (figures and findings). Every script runs top to bottom in a fresh session, uses relative paths only, and caches downloads so re-runs are cheap. Sanity gates (`stopifnot`) verify row counts and file sizes before any downstream step touches the data.
-
-### Stack
-
-`sf` (geometry, joins, projection to WGS84/UTM 37N), `osmdata` (live Overpass extraction), `readxl` (multi-sheet XLSX), `dplyr`, `stringr`, `lubridate`, `httr2` (HTTP with retries), `ggplot2` (viridis scales throughout).
-
-### Reproduction
+Run from this project directory:
 
 ```r
-install.packages(c("sf", "osmdata", "readxl", "httr2", "dplyr", "stringr", "lubridate", "ggplot2"))
-# from this project folder:
-source("scripts/01_fetch_data.R"); source("scripts/02_clean_analyse.R"); source("scripts/03_visualize_report.R")
+install.packages(c("sf", "osmdata", "readxl", "httr2", "dplyr",
+                   "stringr", "lubridate", "tidyr", "ggplot2"))
+source("scripts/01_fetch_data.R")
+source("scripts/02_clean_analyse.R")
+source("scripts/03_visualize_report.R")
 ```
 
-Downloads take seconds; the Overpass query runs 2-6 minutes depending on network size. No simulated randomness exists anywhere in the pipeline, so results are deterministic given the same download dates.
+Large HDX and OSM inputs are fetched and cached under `data/raw/`; do not commit them. The small KNBS summary is included as a compact, attributed reference extract. The KNBS source is CC BY-NC 4.0 and is not covered by the course's MIT code licence.
 
-### Data policy compliance
+## Limitations and responsible interpretation
 
-Follows the repository-wide policy in `data/README.md`: open licenses only, source + license + column dictionary recorded in this project's `data/README.md`, and the large network extract fetched by script rather than committed.
+- HDX crash records cover 2016–2017; they do not describe present-day traffic conditions.
+- Records count casualties, not distinct crashes. A single crash may produce multiple casualty rows.
+- County joins are based on text names; records that do not match are reported and excluded from population rates.
+- The county denominator is the 2019 census population; the resulting rate is a crude historical population rate, not a road-exposure risk estimate.
+- The source lacks coordinates, so county-level maps are choropleths of aggregated records, not point-density or road-segment crash maps.
+- KNBS national totals are a separate series, and 2025 is provisional. National totals cannot be allocated to counties using this dataset.
+- OSM completeness and feature tagging vary; the downloaded road network is not a validated crash-risk model.
+- Correlation and descriptive patterns do not establish causes. Policy or engineering intervention decisions require current police, health, road-authority and exposure data.
 
-### Interview talking points
+## Interview talking points
 
-- Multi-source integration under real-world messiness: two XLSX sheets with different shapes, trailing unnamed columns, mixed date encodings, non-numeric age values.
-- Normalization thinking: why per-capita rates reorder county rankings relative to raw counts, and which ranking answers which planning question.
-- Big-data handling: streaming a live Overpass query and summarizing 10^5-scale vector features into decision-grade statistics.
-- Spatial honesty: what name-based joins can and cannot claim versus point geocoding, and why the README says so explicitly.
+- Joining historical casualty records to county boundaries and population with transparent unit-of-analysis caveats.
+- Distinguishing casualty counts, population-normalised rates and exposure-adjusted risk.
+- Comparing a historical micro-record source with a recent official aggregate without making an invalid join.
+- Building a cached, reproducible OSM network extraction and reporting its coverage limitations.

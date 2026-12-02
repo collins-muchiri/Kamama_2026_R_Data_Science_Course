@@ -190,3 +190,34 @@ write.csv(nairobi_top_places, "data/tidy/nairobi_top_places.csv", row.names = FA
 
 message("Analysis tables written to data/tidy/.")
 print(county_stats |> arrange(desc(casualties_per_100k)) |> slice_head(n = 10))
+
+
+// ---- recent official national context (separate aggregate series) ----------
+knbs_path <- "data/reference/knbs_2026_economic_survey_traffic_summary.csv"
+if (!file.exists(knbs_path)) {
+  stop("Missing KNBS reference extract. See data/README.md for its source and licence.")
+}
+knbs_traffic <- read.csv(knbs_path, stringsAsFactors = FALSE)
+required_knbs <- c(
+  "year", "reported_accidents", "persons_killed_or_injured",
+  "killed", "seriously_injured", "slightly_injured", "provisional"
+)
+if (!all(required_knbs %in% names(knbs_traffic))) {
+  stop("KNBS reference table is missing one or more documented columns.")
+}
+if (nrow(knbs_traffic) != 5L ||
+    !identical(sort(as.integer(knbs_traffic$year)), 2021:2025)) {
+  stop("Expected exactly one KNBS national aggregate row for each year 2021-2025.")
+}
+casualty_components <- with(
+  knbs_traffic,
+  killed + seriously_injured + slightly_injured
+)
+if (any(casualty_components != knbs_traffic$persons_killed_or_injured)) {
+  stop("KNBS casualty components do not reconcile to persons killed or injured.")
+}
+if (!is.logical(knbs_traffic$provisional)) {
+  knbs_traffic$provisional <- tolower(as.character(knbs_traffic$provisional)) == "true"
+}
+write.csv(knbs_traffic, "data/tidy/national_traffic_2021_2025.csv", row.names = FALSE)
+message("KNBS national aggregate series validated and written separately.")

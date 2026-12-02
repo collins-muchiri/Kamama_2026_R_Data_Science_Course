@@ -1,0 +1,6 @@
+year,reported_accidents,persons_killed_or_injured,killed,seriously_injured,slightly_injured,provisional
+2021,10210,20625,4579,10050,5996,false
+2022,9976,21758,4690,9931,7137,false
+2023,9990,22933,4513,10677,7743,false
+2024,11165,24245,4748,11936,7561,false
+2025,11638,24905,5009,11648,8248,true

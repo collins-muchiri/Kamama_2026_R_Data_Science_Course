@@ -125,3 +125,55 @@ key_findings <- bind_rows(
 write.csv(key_findings, "outputs/key_findings.csv", row.names = FALSE)
 message("Figures written to outputs/; key findings computed from the tidy tables.")
 print(key_findings)
+
+
+// ---- Figure 5: recent official national traffic trend ----------------------
+// The KNBS aggregate series is deliberately not joined to the 2016-2017
+// casualty records above: the unit and period are different.
+knbs_traffic <- read.csv("data/tidy/national_traffic_2021_2025.csv")
+knbs_long <- knbs_traffic |>
+  tidyr::pivot_longer(
+    cols = c(killed, seriously_injured, slightly_injured),
+    names_to = "casualty_class",
+    values_to = "persons"
+  ) |>
+  mutate(
+    casualty_class = factor(
+      casualty_class,
+      levels = c("killed", "seriously_injured", "slightly_injured"),
+      labels = c("Killed", "Seriously injured", "Slightly injured")
+    ),
+    year = as.integer(year)
+  )
+
+p5 <- ggplot(
+  knbs_long,
+  aes(x = year, y = persons, colour = casualty_class, group = casualty_class)
+) +
+  geom_line(linewidth = 0.9) +
+  geom_point(size = 2.4) +
+  geom_point(
+    data = knbs_long |> filter(provisional),
+    shape = 1, size = 4, stroke = 1.2
+  ) +
+  scale_x_continuous(breaks = 2021:2025) +
+  scale_y_continuous(labels = scales::label_comma()) +
+  scale_colour_viridis_d(name = "Casualty class") +
+  labs(
+    title = "Reported road-traffic casualties in Kenya, 2021-2025",
+    subtitle = "National annual aggregates; open circles identify provisional 2025 values",
+    x = "Year", y = "Persons",
+    caption = paste(
+      "Source: KNBS, Economic Survey 2026, Table 13.6(a), p.304;",
+      "underlying source: National Police Service, Traffic Department.",
+      "CC BY-NC 4.0. Separate from the 2016-2017 HDX casualty records."
+    )
+  ) +
+  theme_minimal(base_size = 11)
+
+ggsave(
+  "outputs/fig5_knbs_national_traffic_trend_2021_2025.png",
+  p5, width = 9, height = 5.5, dpi = 300
+)
+write.csv(knbs_traffic, "outputs/knbs_national_traffic_2021_2025.csv", row.names = FALSE)
+message("KNBS national-context figure and source table written to outputs/.")

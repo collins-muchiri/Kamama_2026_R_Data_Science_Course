@@ -2,37 +2,39 @@
 
 ## Task
 
-Write one well-organized R script, `mini_project_phase_1.R`, that takes a small text or data file from raw to a tidy, checked output using multiple single-purpose functions. This is the project companion to the Phase 1 modules: it is where functions, validation, and project organization stop being exercises and become habits.
+Write one well-organized R script, `mini_project_phase_1.R`, that takes a small real dataset from raw import to a tidy, checked output using three to five single-purpose functions. The goal is to practise engineering habits on data with a known source, not simply to produce a file.
 
-Choose your input:
+## Input options
 
-- A small CSV or TSV you author yourself (roughly 20-50 rows), stored under `data/self-authored/` and clearly labeled as your own data; or
-- The course gapminder data, loaded with `source(file.path("data", "gapminder", "load_data.R"))`.
+Choose one:
 
-The script should read the file, validate it, transform it, summarize it, and write one tidy output to `outputs/`.
+- **Recommended real data:** run `Rscript data/fetch_scripts/fetch_worldbank_kenya.R` from the course root. Use one or more cached Kenya indicators (life expectancy, GDP per capita, population, under-five mortality). Record the indicator code, World Bank source, access date and licence. Do not treat the four indicators as interchangeable or assume complete years.
+- **Offline real data:** Gapminder, loaded with `source(file.path("data", "gapminder", "load_data.R"))`.
+- **Software-testing fixture:** a 20–50 row CSV you author yourself. Label it as self-authored; it is not empirical evidence about a population.
 
 ## Requirements checklist
 
 - [ ] Between three and five functions, each doing exactly one job.
 - [ ] Roxygen-style documentation (`#' @param`, `#' @return`) on every function.
-- [ ] `stopifnot()` validation at the start of every data-handling function.
-- [ ] No absolute paths; `here::here()` or `file.path()` only.
-- [ ] Functions are defined above, and the main analysis flow reads top to bottom below them.
-- [ ] One tidy output written to `outputs/`.
-- [ ] Runs top to bottom in a fresh session without errors or warnings you cannot explain.
+- [ ] Input validation at the start of every data-handling function; check required columns, types, ranges, duplicates and missingness.
+- [ ] No absolute paths; use `here::here()` or `file.path()`.
+- [ ] Keep raw input unchanged; write cleaned output to `outputs/`.
+- [ ] Preserve provenance columns or a separate metadata note identifying source, indicator and retrieval date.
+- [ ] Report the number of rows read, rows excluded, missing values and duplicate keys.
+- [ ] Runs top to bottom in a fresh session without unexplained warnings.
 - [ ] R 4.3 or newer, native pipe `|>`, snake_case names, no `sapply()`.
 
 ## Expected deliverables
 
 1. `mini_project_phase_1.R`
-2. The input file, if self-authored.
-3. The output file under `outputs/`.
-4. A two- or three-sentence note in the script header describing what the script does.
+2. A data-source note (or a self-authored fixture note).
+3. A tidy output under `outputs/`.
+4. A short script-header description of the transformation and the unit of observation.
 
 ## Self-check
 
-- Can a classmate run your script without asking you a single question?
-- If the input file were moved or renamed, would the script fail loudly with a helpful message rather than silently?
-- Does every function have one job that fits in one sentence?
-- If you delete one function, does the resulting error make the missing piece obvious?
-- Does the output file contain what the header note promises?
+- Can a classmate reproduce the result from the documented source?
+- Does the script fail loudly if a required field is missing?
+- Are unknown or missing values preserved and reported rather than silently converted?
+- Can every output row be traced to its input and transformation?
+- Is a self-authored fixture kept distinct from a real-world dataset?

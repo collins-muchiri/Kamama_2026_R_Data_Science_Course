@@ -2,39 +2,45 @@
 
 ## Task
 
-Produce a complete exploratory data analysis report, rendered with R Markdown, on one of the two course datasets. The report should read as a document: prose that introduces and interprets, code that reproduces, and figures that earn their place. File name: `mini_project_phase_2.Rmd`.
+Produce a complete exploratory data analysis report, rendered with R Markdown, using one of the documented datasets below. The report should support a real question and be understandable to a programme, policy or business reader. File name: `mini_project_phase_2.Rmd`.
 
 ## Dataset options
 
-- **gapminder**, loaded with `source(file.path("data", "gapminder", "load_data.R"))`: a clean data frame with 1704 rows and 6 columns (`country`, `continent`, `year`, `lifeExp`, `pop`, `gdpPercap`), covering 142 countries and 5 continents across 1952-2007 in five-year steps, with no missing values. Kenya contributes 12 rows; Rwanda's 1992 `lifeExp` is 23.6.
-- **The Binti household survey**, `data/binti-rising/kobo-household-survey_synthetic_2026.csv`: a synthetic Kobo export whose known quirks make it excellent cleaning practice. Expect exactly three duplicated submission IDs (`BR-0100`, `BR-0125`, `BR-0251`), 8 missing values and some `-0.0` entries in `girls_enrolled`, comma-formatted text in `cash_amount_kes`, and blank `lead_time_hours` wherever no early warning was received (skip logic). The data covers five counties: Tana River, Turkana, Kilifi, Samburu, Garissa.
+- **World Bank Kenya indicators (recommended real-data option):** use the course fetcher at `data/fetch_scripts/fetch_worldbank_kenya.R`. Possible question: how have life expectancy and under-five mortality changed over time, and how do the observed trends compare with GDP per capita? This is a descriptive country time-series exercise; it does not establish that GDP changes caused health outcomes.
+- **Gapminder (offline real data):** use a defined comparison of Kenya with selected East African countries, with clear explanation that the series ends in 2007.
+- **Binti Rising household survey (synthetic only):** `data/binti-rising/kobo-household-survey_synthetic_2026.csv`. It is a designed KoboToolbox-style teaching dataset. Its values are simulated and must never be described as observations from real households or used to support programme claims.
 
 ## Required sections
 
-1. Introduction and question.
-2. Import, with explicit column types where relevant.
-3. Cleaning log with documented decisions.
-4. Descriptive statistics, grouped meaningfully.
-5. At least four figures, each with axis labels, a title, and a caption.
-6. One correlation with an honest interpretation.
-7. One regression (`lm()`) with a plain-language reading of the coefficient and its limits.
-8. Limitations.
-9. `sessionInfo()` in a final chunk.
+1. Decision context, research question, target population and unit of analysis.
+2. Source, licence, retrieval date, time coverage and data dictionary.
+3. Import with explicit column types where relevant.
+4. Data audit: row counts, unique keys, duplicates, missingness, impossible values and coverage.
+5. Cleaning log with each decision, affected rows and reason.
+6. Descriptive statistics with denominators and meaningful groupings.
+7. At least four figures, each with axis labels, title, caption and a plain-language interpretation.
+8. One association or correlation, with interpretation and limits.
+9. One regression (`lm()`) with residual diagnostics, coefficient interpretation, and explicit distinction between association and causation.
+10. Limitations, data-quality concerns and a practical next-step recommendation.
+11. `sessionInfo()` in a final chunk.
+
+For time series, plot the observation coverage and identify missing years before interpreting a trend. For small country-year samples, avoid over-fitting and report the number of observations used in each model.
 
 ## Rubric alignment
 
-| Dimension | Weight | Evidence in this project |
-|---|---|---|
-| Correctness | 40% | The report knits from a fresh session; cleaning decisions are correct and traceable; statistics are computed on the intended data. |
-| Code quality | 25% | Chunks are short, named, and readable; prose and code alternate naturally. |
-| Reproducibility | 20% | Relative paths only; no manual steps; `sessionInfo()` recorded. |
-| Interpretation | 15% | Every figure and model result gets a plain-language reading that respects the association-versus-causation line. |
+| Dimension | Weight | Evidence |
+|---|---:|---|
+| Correctness | 40% | Report knits from a fresh session; checks and cleaning decisions are correct and traceable |
+| Code quality | 25% | Short, named chunks and readable transformations |
+| Reproducibility | 20% | Relative paths, source and licence documented, `sessionInfo()` recorded |
+| Interpretation | 15% | Findings are qualified; association is not presented as causation |
 
 ## Submission checklist
 
 - [ ] `mini_project_phase_2.Rmd` knits without errors from a fresh session.
-- [ ] The rendered HTML is saved alongside the `.Rmd`.
-- [ ] All four-plus figures have labels, titles, and captions.
-- [ ] The cleaning log covers every quirk you touched.
-- [ ] The correlation and regression interpretations never claim causation.
-- [ ] The code uses the native pipe `|>`, snake_case names, and no `sapply()`.
+- [ ] Rendered HTML is saved alongside the source report.
+- [ ] Four or more figures have labels, titles, captions and interpretations.
+- [ ] Data audit and cleaning log are included.
+- [ ] Missingness and time coverage are visible.
+- [ ] Regression assumptions are checked; no causal claim is made from observational data alone.
+- [ ] Source, licence, access date, limitations and `sessionInfo()` are recorded.
