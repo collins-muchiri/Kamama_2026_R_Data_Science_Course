@@ -243,3 +243,7 @@ Mirroring the pipeline is a find-and-replace exercise with judgment at exactly f
 - [ ] I ran the exercises and checked my answers against the solutions.
 
 **Next:** Module 37 - Capstone project: portfolio write-up and publishing, where the pipeline becomes a polished, licensed, published repository.
+
+## Free YouTube video and hands-on practice
+
+Open the [free Module 36 video walkthrough and practical task](../../resources/youtube-practice-pathway.md#module-36-capstone-analysis). Recreate the technique yourself, complete the build task, and save your script plus output as a reproducible learning artifact. The video is optional reinforcement; this lesson and its exercises remain the source of truth.
