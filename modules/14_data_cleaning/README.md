@@ -260,3 +260,7 @@ nrow(binti_check) == nrow(survey)
 - [ ] My cleaning pipeline ends with named `stopifnot()` checks and a computed audit table.
 
 **Next:** Module 15 - Data reshaping: tidyr pivots and joins, where tidy tables are widened and lengthened, and lookup tables are combined with joins.
+
+## Free YouTube video and hands-on practice
+
+Open the [free Module 14 video walkthrough and practical task](../../resources/youtube-practice-pathway.md#module-14-data-cleaning). Recreate the technique yourself, complete the build task, and save your script plus output as a reproducible learning artifact. The video is optional reinforcement; this lesson and its exercises remain the source of truth.
