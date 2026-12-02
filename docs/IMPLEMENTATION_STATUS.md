@@ -1,7 +1,7 @@
 # Implementation Status - 2026 Curriculum Upgrade
 
 **Integration:** curriculum upgrade merged to `main` via PR #1 (merge SHA `d974d0c`); offline Gapminder and Module 00 completion merged via PR #2 (merge SHA `476aa1e`).  
-**Last updated:** December 2026, end of Phase 10  
+**Last updated:** 2026-12-02, post-merge learning-resource update  
 **This file is the honest ledger of the upgrade.** Anything not listed as
 committed here is not done, whatever any other document may claim. Final
 QA evidence: `docs/IMPLEMENTATION_REPORT.md`.
@@ -59,9 +59,6 @@ Recorded from GitHub Actions on branch `course-upgrade-2026`:
 4. **Human execution sweep of all 72 R scripts** - a maintainer with R
    runs each script top-to-bottom once and records results; deliberately
    outside CI's network-free design.
-5. **Free video and applied-learning pathway** - implemented in
-   `resources/youtube-practice-pathway.md`, with individual links added to
-   module READMEs 00-40.
 
 ## 4. Verification honesty (read this before trusting any "done")
 
@@ -87,3 +84,13 @@ PR #1 (`course-upgrade-2026` to `main`, merge commit `d974d0c`) and PR #2
 alias branches were fast-forwarded to `main` after those merges. The original
 feature branches remain as historical refs and are behind `main`; they do
 not contain unique changes that still need integrating.
+
+## 6. Post-merge learning enhancement
+
+A free YouTube companion pathway is now available at
+`resources/youtube-practice-pathway.md`. It contains 41 module-specific
+video walkthrough entries (modules 00-40), each paired with a practical
+build task and a suggested learner artifact. Every module README links
+directly to its matching section. Videos are optional supplements and are
+not part of the grading requirements; learners can complete all assessed
+outcomes from the repository's written lessons, scripts and exercises.
