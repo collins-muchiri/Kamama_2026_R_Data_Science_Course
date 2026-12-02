@@ -202,3 +202,6 @@ One caution belongs at the end of every regression report. These are observation
 
 **Next:** Module 22 - Reproducible workflows: R Markdown, projects, here, where everything you have computed this far gets wrapped into documents and project structures that rerun cleanly from top to bottom.
 
+## Free YouTube video and hands-on practice
+
+Open the [free Module 21 video walkthrough and practical task](../../resources/youtube-practice-pathway.md#module-21-linear-regression). Recreate the technique yourself, complete the build task, and save your script plus output as a reproducible learning artifact. The video is optional reinforcement; this lesson and its exercises remain the source of truth.
