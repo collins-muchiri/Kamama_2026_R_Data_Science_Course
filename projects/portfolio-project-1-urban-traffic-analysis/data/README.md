@@ -2,7 +2,7 @@
 
 Sources, licences, file locations and column dictionaries for project inputs. Large downloads are fetched by script and are not committed.
 
-## 1. Road accident casualty records (2016–2017)
+## 1. Road accident casualty records (2016-2017)
 
 - **File:** `raw/kenya-accidents-database.xlsx` (downloaded by `scripts/01_fetch_data.R`).
 - **Source:** [Kenya Road Accidents database, HDX](https://data.humdata.org/dataset/kenya-road-accidents-database).
@@ -24,7 +24,7 @@ Common fields include `TIME 24 HOURS`, `COUNTY`, `ROAD`, `PLACE`, `BRIEF ACCIDEN
 - **Source:** [Kenya COD-PS, HDX](https://data.humdata.org/dataset/cod-ps-ken).
 - **Licence:** CC BY-IGO, as reported by HDX.
 - **Fields used:** `ADM1_NAME`, `ADM1_PCODE`, `T_TL` (total population).
-- **Interpretation:** a 2019 population denominator is used with 2016–2017 casualty counts; this is a crude population-normalised rate, not traffic exposure risk.
+- **Interpretation:** a 2019 population denominator is used with 2016-2017 casualty counts; this is a crude population-normalised rate, not traffic exposure risk.
 
 ## 4. Nairobi road network
 
@@ -33,7 +33,7 @@ Common fields include `TIME 24 HOURS`, `COUNTY`, `ROAD`, `PLACE`, `BRIEF ACCIDEN
 - **Licence:** Open Database Licence (ODbL); provide attribution to OpenStreetMap contributors.
 - **Fields kept:** `highway`, `name`, `maxspeed`, `lanes`, geometry. OSM tagging completeness varies.
 
-## 5. KNBS national annual traffic summary (2021–2025)
+## 5. KNBS national annual traffic summary (2021-2025)
 
 - **File:** `reference/knbs_2026_economic_survey_traffic_summary.csv` (compact table transcription included in the repository).
 - **Source:** Kenya National Bureau of Statistics (KNBS). (2026). *Economic Survey 2026*. Table 13.6(a), printed page 304. [Official PDF](https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf).
@@ -41,5 +41,5 @@ Common fields include `TIME 24 HOURS`, `COUNTY`, `ROAD`, `PLACE`, `BRIEF ACCIDEN
 - **Licence:** Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0), as identified in the KNBS repository record. This is a non-commercial source extract; the course's MIT code licence does not override it. Review the [licence](https://creativecommons.org/licenses/by-nc/4.0/) and KNBS report terms before redistribution or commercial use.
 - **Attribution:** "Source: Kenya National Bureau of Statistics (KNBS), Economic Survey 2026, Table 13.6(a), p.304; underlying source: National Police Service, Traffic Department."
 - **Fields:** `year`, `reported_accidents`, `persons_killed_or_injured`, `killed`, `seriously_injured`, `slightly_injured`, `provisional`.
-- **Coverage:** national annual totals, 2021–2025; 2025 is provisional.
-- **Use:** a separate aggregate context series. Do not join it to the 2016–2017 casualty micro-records or allocate national totals to counties.
+- **Coverage:** national annual totals, 2021-2025; 2025 is provisional.
+- **Use:** a separate aggregate context series. Do not join it to the 2016-2017 casualty micro-records or allocate national totals to counties.

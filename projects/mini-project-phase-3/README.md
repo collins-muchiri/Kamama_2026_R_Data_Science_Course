@@ -6,7 +6,7 @@ Build an automated R pipeline, `mini_project_phase_3.R`, that loads a public dat
 
 ## Recommended real dataset: UCI Bike Sharing
 
-Use the UCI [Bike Sharing Dataset](https://archive.ics.uci.edu/dataset/275/bike-sharing-dataset), citing Fanaee-T, H. (2013), DOI [10.24432/C5W894](https://doi.org/10.24432/C5W894). It contains 17,389 hourly observations from the Capital Bikeshare system in Washington, D.C. (2011–2012), with weather, calendar and rental-count fields. The dataset is CC BY 4.0; attribute the source in every report and repository.
+Use the UCI [Bike Sharing Dataset](https://archive.ics.uci.edu/dataset/275/bike-sharing-dataset), citing Fanaee-T, H. (2013), DOI [10.24432/C5W894](https://doi.org/10.24432/C5W894). It contains 17,389 hourly observations from the Capital Bikeshare system in Washington, D.C. (2011-2012), with weather, calendar and rental-count fields. The dataset is CC BY 4.0; attribute the source in every report and repository.
 
 Download the UCI archive, extract `hour.csv` to `data/raw/`, and document the download date and archive version. Do not commit the downloaded file unless its current source terms and the repository size policy allow it.
 
@@ -22,7 +22,7 @@ Download the UCI archive, extract `hour.csv` to `data/raw/`, and document the do
 
 **Validation:** sort by date and use chronological training, validation and test windows (for example, first 70%, next 15%, final 15%). Do not randomly shuffle time-dependent observations. Compare with a simple seasonal/hour-of-week baseline before evaluating more complex models.
 
-**Scope limitation:** the dataset describes a Washington, D.C. bike-share system in 2011–2012. It is useful for method training, not direct evidence about present-day Nairobi transport demand.
+**Scope limitation:** the dataset describes a Washington, D.C. bike-share system in 2011-2012. It is useful for method training, not direct evidence about present-day Nairobi transport demand.
 
 ## Alternative datasets
 
