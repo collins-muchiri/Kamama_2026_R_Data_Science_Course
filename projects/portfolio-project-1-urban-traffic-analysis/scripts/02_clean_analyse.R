@@ -192,7 +192,7 @@ message("Analysis tables written to data/tidy/.")
 print(county_stats |> arrange(desc(casualties_per_100k)) |> slice_head(n = 10))
 
 
-// ---- recent official national context (separate aggregate series) ----------
+# ---- recent official national context (separate aggregate series) ----------
 knbs_path <- "data/reference/knbs_2026_economic_survey_traffic_summary.csv"
 if (!file.exists(knbs_path)) {
   stop("Missing KNBS reference extract. See data/README.md for its source and licence.")
