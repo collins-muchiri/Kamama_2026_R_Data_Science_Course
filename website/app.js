@@ -129,23 +129,29 @@
     });
   }
   function renderLessonShell(unit,index) {
-    const done=completed.has(unit.path);
-    const prev=units[index-1],next=units[index+1];
+    const isResource = unit.kind === "Reference";
+    const done = !isResource && completed.has(unit.path);
+    const prev = index > 0 ? units[index-1] : null;
+    const next = index >= 0 ? units[index+1] : null;
     header(unit.title);
     renderNav();
-    page.innerHTML='<div class="lesson-head"><div><span class="lesson-tag">'+esc(unit.stage.title)+' · '+esc(unit.kind||"Lesson")+'</span><h1>'+esc(unit.title)+'</h1><p>'+esc(unit.summary||"Read the lesson, work through the practical steps and record the evidence you produce.")+'</p></div><div class="lesson-tools"><button id="completeButton" class="tool-button '+(done?'completed':'')+'">'+(done?'✓ Completed':'Mark complete')+'</button><a class="tool-button" href="'+esc(githubUrl(unit.path))+'" target="_blank" rel="noopener">Source ↗</a></div></div><div class="lesson-layout"><article id="lessonArticle" class="lesson-article"><div class="loading-state"><span class="loader"></span><p>Loading lesson content...</p></div></article><aside class="lesson-aside"><div class="aside-card"><h3>Lesson checklist</h3><p>Read the concepts, run the examples, complete the exercises and record what you learned. Do not mark a lesson complete until you can explain the key ideas.</p></div><div class="aside-card"><h3>In this course</h3><p>'+esc(unit.stage.summary||"Work through this stage before moving to the next.")+'</p></div><div class="aside-card"><h3>Useful links</h3><a href="'+esc(githubUrl(unit.path))+'" target="_blank" rel="noopener">Open source file ↗</a><a href="'+esc(course.repoUrl)+'/issues" target="_blank" rel="noopener">Ask a question ↗</a></div></aside></div><div class="lesson-bottom">'+(prev?'<button class="nav-button" data-path="'+esc(prev.path)+'"><small>← PREVIOUS LESSON</small><strong>'+esc(prev.title)+'</strong></button>':'<span></span>')+(next?'<button class="nav-button next" data-path="'+esc(next.path)+'"><small>NEXT LESSON →</small><strong>'+esc(next.title)+'</strong></button>':'')+'</div>';
-    $("#completeButton").addEventListener("click",()=>{
+    const completionControl = isResource ? "" : '<button id="completeButton" class="tool-button '+(done?'completed':'')+'">'+(done?'✓ Completed':'Mark complete')+'</button>';
+    page.innerHTML='<div class="lesson-head"><div><span class="lesson-tag">'+esc(unit.stage.title)+' · '+esc(unit.kind||"Lesson")+'</span><h1>'+esc(unit.title)+'</h1><p>'+esc(unit.summary||"Read the lesson, work through the practical steps and record the evidence you produce.")+'</p></div><div class="lesson-tools">'+completionControl+'<a class="tool-button" href="'+esc(githubUrl(unit.path))+'" target="_blank" rel="noopener">Source ↗</a></div></div><div class="lesson-layout"><article id="lessonArticle" class="lesson-article"><div class="loading-state"><span class="loader"></span><p>Loading lesson content...</p></div></article><aside class="lesson-aside"><div class="aside-card"><h3>Lesson checklist</h3><p>Read the concepts, run the examples, complete the exercises and record what you learned. Do not mark a lesson complete until you can explain the key ideas.</p></div><div class="aside-card"><h3>In this course</h3><p>'+esc(unit.stage.summary||"Work through this stage before moving to the next.")+'</p></div><div class="aside-card"><h3>Useful links</h3><a href="'+esc(githubUrl(unit.path))+'" target="_blank" rel="noopener">Open source file ↗</a><a href="'+esc(course.repoUrl)+'/issues" target="_blank" rel="noopener">Ask a question ↗</a></div></aside></div><div class="lesson-bottom">'+(prev?'<button class="nav-button" data-path="'+esc(prev.path)+'"><small>← PREVIOUS LESSON</small><strong>'+esc(prev.title)+'</strong></button>':'<span></span>')+(next?'<button class="nav-button next" data-path="'+esc(next.path)+'"><small>NEXT LESSON →</small><strong>'+esc(next.title)+'</strong></button>':'')+'</div>';
+    const completeButton=$("#completeButton");
+    if (completeButton) completeButton.addEventListener("click",()=>{
       if(completed.has(unit.path)) completed.delete(unit.path); else completed.add(unit.path);
       saveProgress(); renderLessonShell(unit,index);
     });
   }
   async function openLesson(path,update=true) {
     const index=units.findIndex(u=>u.path===path);
-    if(index<0){renderHome();return;}
+    const resource=index<0?(course.resources||[]).find(r=>r.path===path):null;
+    if(index<0&&!resource){renderHome();return;}
+    const unit=index>=0?units[index]:{...resource,kind:"Reference",stage:{title:"Course reference",summary:"Use this document as supporting guidance for the course."}};
     currentPath=path;
     if(update) setUrl(path);
     openSidebar(false);
-    renderLessonShell(units[index],index);
+    renderLessonShell(unit,index);
     const article=$("#lessonArticle");
     try {
       const response=await fetch(rawUrl(path),{cache:"no-cache"});
