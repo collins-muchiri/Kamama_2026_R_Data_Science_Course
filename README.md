@@ -223,3 +223,16 @@ Kamama_2026_R_Data_Science_Course/
 ├── scripts/             # parse_check.R hygiene gate
 └── tests/               # testthat suite for the grading harness
 ```
+
+
+---
+
+## Learner pathways, assessment and support
+
+- **[Learning experience standard](docs/LEARNING_EXPERIENCE_STANDARD.md):** required module sequence, assessment evidence and validation levels.
+- **[Module knowledge checks 00-40](assessments/quizzes/module-checks-00-40.md):** formative prompts for every module, with a separate [expected-response guide](assessments/answers/module-checks-00-40-key.md).
+- **[Accessibility](docs/ACCESSIBILITY.md):** inclusive content, offline alternatives and manual review requirements.
+- **[Learner support](SUPPORT.md):** how to ask reproducible questions and contribute peer feedback.
+- **[Contributing](CONTRIBUTING.md):** contribution and evidence standards.
+
+The required CI checks now include static parsing, grading-harness tests and module assessment coverage. They do not execute every lesson or project script and do not constitute a formal accessibility certification.
