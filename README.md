@@ -237,3 +237,6 @@ Kamama_2026_R_Data_Science_Course/
 - **[Contributing](CONTRIBUTING.md):** contribution and evidence standards.
 
 The required CI checks now include static parsing, grading-harness tests and module assessment coverage. They do not execute every lesson or project script and do not constitute a formal accessibility certification.
+
+- **[Choose your Kamama course](docs/COURSE_ECOSYSTEM.md):** compare the three curricula and select an entry pathway.
+- **[Portfolio evidence standard](docs/PORTFOLIO_EVIDENCE_STANDARD.md):** common expectations for provenance, implementation, reproducibility, evaluation and communication.
