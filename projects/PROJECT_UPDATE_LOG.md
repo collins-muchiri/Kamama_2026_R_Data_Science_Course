@@ -21,38 +21,38 @@ The project folder already contained two substantive real-data portfolio project
 - Added requirements for coverage, missingness, regression diagnostics and non-causal interpretation.
 
 ### Mini-project 3 - time-aware predictive modelling
-- Added UCI Bike Sharing (17,389 hourly observations, Capital Bikeshare, Washington, D.C., 2011–2012).
+- Added UCI Bike Sharing (17,389 hourly observations, Capital Bikeshare, Washington, D.C., 2011-2012).
 - Recorded CC BY 4.0 and citation: Fanaee-T (2013), DOI 10.24432/C5W894.
 - Documented leakage: exclude `casual` and `registered` when predicting `cnt`; exclude `instant` as an identifier.
 - Required chronological splits, a simple baseline and a clear same-hour versus ahead-of-time prediction definition.
 
 ### Portfolio project 1 - Urban Traffic Analysis
-- Added a compact KNBS *Economic Survey 2026* Table 13.6(a), p.304 extract for national reported accidents and casualty counts, 2021–2025 (2025 provisional).
+- Added a compact KNBS *Economic Survey 2026* Table 13.6(a), p.304 extract for national reported accidents and casualty counts, 2021-2025 (2025 provisional).
 - Added a reconciliation gate and separate national trend figure.
-- Kept the KNBS aggregate series analytically separate from HDX 2016–2017 casualty-level records.
+- Kept the KNBS aggregate series analytically separate from HDX 2016-2017 casualty-level records.
 - Strengthened the interpretation that casualty records per 100,000 population are not exposure-adjusted road-risk rates.
 - Documented KNBS CC BY-NC 4.0 and attribution separately from the repository MIT code licence.
 
 ### Portfolio project 2 - Climate and Drought Intelligence
-- Extended the fixed snapshot from 1980–2024 to 1980–2025.
+- Extended the fixed snapshot from 1980-2024 to 1980-2025.
 - Added daily 2 m mean, maximum and minimum temperature alongside precipitation, with Open-Meteo model pinned to ERA5.
 - Preserved every county-month on a continuous calendar before calculating rolling 12-month rainfall; gaps are not silently skipped.
 - Changed completeness accounting to use non-missing daily observations, not row counts.
-- Added annual temperature trends and a relative hot-day indicator (county/month 90th percentile in 1981–2010).
-- Changed rainfall comparison periods to 1981–2010 versus 2016–2025 and documented all definitions and limitations.
+- Added annual temperature trends and a relative hot-day indicator (county/month 90th percentile in 1981-2010).
+- Changed rainfall comparison periods to 1981-2010 versus 2016-2025 and documented all definitions and limitations.
 
 ## Source and licence decisions
 
 | Source | Use | Licence / decision |
 |---|---|---|
-| World Bank Open Data | Kenya indicator time series for mini-projects 1–2 | Existing no-key API fetcher; generally CC BY 4.0; verify source terms |
+| World Bank Open Data | Kenya indicator time series for mini-projects 1-2 | Existing no-key API fetcher; generally CC BY 4.0; verify source terms |
 | UCI Bike Sharing | Mini-project 3 | CC BY 4.0; cite Fanaee-T (2013), DOI 10.24432/C5W894 |
 | KNBS Economic Survey 2026 | Five-year national traffic summary extract | CC BY-NC 4.0; 2025 provisional; non-commercial conditions apply |
 | Open-Meteo Historical API (ERA5) | Daily precipitation and temperature | CC BY 4.0; model pinned explicitly |
 | HDX COD-AB | County boundary geometry | CC BY-IGO per dataset metadata |
 | Kaggle US Weather Events | Optional Mini-project 2 large-data EDA | CC BY-NC-SA 4.0; non-commercial academic/research use, attribution and share-alike required |
 
-The Kaggle US Weather Events dataset was added as an optional Mini-project 2 source after its Kaggle page stated CC BY-NC-SA 4.0. It covers 8.6 million weather events in 49 U.S. states from 2016–2022 and is not Kenyan evidence. The separate Kaggle road-accident competition dataset was not imported because the retrieved material did not establish a verifiable reuse licence. Kaggle is a hosting platform, not a blanket licence. The credential-like string supplied with the task was not used; rotate it if it was an active API credential.
+The Kaggle US Weather Events dataset was added as an optional Mini-project 2 source after its Kaggle page stated CC BY-NC-SA 4.0. It covers 8.6 million weather events in 49 U.S. states from 2016-2022 and is not Kenyan evidence. The separate Kaggle road-accident competition dataset was not imported because the retrieved material did not establish a verifiable reuse licence. Kaggle is a hosting platform, not a blanket licence. The credential-like string supplied with the task was not used; rotate it if it was an active API credential.
 
 ## Verification status and next work
 

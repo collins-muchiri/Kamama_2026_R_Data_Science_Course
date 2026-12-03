@@ -10,7 +10,7 @@ Choose one:
 
 - **Recommended real data:** run `Rscript data/fetch_scripts/fetch_worldbank_kenya.R` from the course root. Use one or more cached Kenya indicators (life expectancy, GDP per capita, population, under-five mortality). Record the indicator code, World Bank source, access date and licence. Do not treat the four indicators as interchangeable or assume complete years.
 - **Offline real data:** Gapminder, loaded with `source(file.path("data", "gapminder", "load_data.R"))`.
-- **Software-testing fixture:** a 20–50 row CSV you author yourself. Label it as self-authored; it is not empirical evidence about a population.
+- **Software-testing fixture:** a 20-50 row CSV you author yourself. Label it as self-authored; it is not empirical evidence about a population.
 
 ## Requirements checklist
 
