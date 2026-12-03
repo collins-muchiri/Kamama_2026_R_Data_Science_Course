@@ -16,8 +16,8 @@ These projects are designed to move from course concepts to reproducible analysi
 
 ### Portfolio projects
 
-1. **[Urban Traffic Analysis](portfolio-project-1-urban-traffic-analysis/README.md)** — historical Kenya casualty records (2016–2017), 2019 county population, county boundaries, and an OpenStreetMap Nairobi network case study. A separately sourced KNBS national series (2021–2025; 2025 provisional) adds recent national context. These are different statistical units and periods and are deliberately not merged.
-2. **[Climate Impact Assessment](portfolio-project-2-climate-impact-assessment/README.md)** — ERA5 daily precipitation and temperature for Kenya's 47 county centroids, with calendar-complete monthly aggregation, SPI-12 drought indicators, temperature trends, and heat-day indicators.
+1. **[Urban Traffic Analysis](portfolio-project-1-urban-traffic-analysis/README.md)** - historical Kenya casualty records (2016–2017), 2019 county population, county boundaries, and an OpenStreetMap Nairobi network case study. A separately sourced KNBS national series (2021–2025; 2025 provisional) adds recent national context. These are different statistical units and periods and are deliberately not merged.
+2. **[Climate Impact Assessment](portfolio-project-2-climate-impact-assessment/README.md)** - ERA5 daily precipitation and temperature for Kenya's 47 county centroids, with calendar-complete monthly aggregation, SPI-12 drought indicators, temperature trends, and heat-day indicators.
 
 ### Capstone (Weeks 14–16)
 
