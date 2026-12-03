@@ -1,5 +1,7 @@
 # Kamama_2026_R_Data_Science_Course
 
+**Repository description:** A self-contained, open-source R data science course: from zero R to job-ready in 12–16 weeks, with hands-on labs, quizzes, and a portfolio capstone project.
+
 [![Course checks](https://github.com/collins-muchiri/Kamama_2026_R_Data_Science_Course/actions/workflows/course-checks.yml/badge.svg)](https://github.com/collins-muchiri/Kamama_2026_R_Data_Science_Course/actions/workflows/course-checks.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![R 4.3+](https://img.shields.io/badge/R-%E2%89%A54.3.0-276DC3?logo=r)](docs/INSTALLATION.md)
