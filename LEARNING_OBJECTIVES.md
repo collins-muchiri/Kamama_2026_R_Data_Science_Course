@@ -14,7 +14,7 @@ A completing learner can:
 2. **[Analyze]** Choose and justify appropriate descriptive, inferential, or predictive methods for a given question and dataset, and state their assumptions and limits.
 3. **[Evaluate]** Assess model quality with correct held-out evaluation (cross-validation, baselines, confusion matrices, ROC-AUC) and detect leakage and overfitting.
 4. **[Apply]** Automate multi-file workflows (purrr, parameterized R Markdown) and manage projects with Git and GitHub.
-5. **[Explain and interpret]** Explain the Central Limit Theorem, calculate and interpret confidence intervals, select and conduct appropriate hypothesis tests, interpret regression and classification outputs, and communicate what p-values do and do not establish.
+5. **[Apply]** Calculate and interpret confidence intervals, select and conduct appropriate hypothesis tests, interpret regression and classification outputs, and explain what p-values do and do not establish.
 6. **[Create]** Communicate results to non-technical audiences with layered ggplot2 graphics and plain-language interpretation.
 7. **[Evaluate]** Apply data governance habits: open-license verification, data dictionaries, missingness handling, honest synthetic-data labeling.
 8. **[Create]** Complete a portfolio-grade capstone at one of three tiers (EDA / statistical investigation / predictive modeling) with a rubric-scored self-assessment.
