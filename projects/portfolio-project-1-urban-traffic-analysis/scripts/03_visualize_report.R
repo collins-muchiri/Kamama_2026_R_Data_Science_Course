@@ -127,9 +127,9 @@ message("Figures written to outputs/; key findings computed from the tidy tables
 print(key_findings)
 
 
-// ---- Figure 5: recent official national traffic trend ----------------------
-// The KNBS aggregate series is deliberately not joined to the 2016-2017
-// casualty records above: the unit and period are different.
+# ---- Figure 5: recent official national traffic trend ----------------------
+# The KNBS aggregate series is deliberately not joined to the 2016-2017
+# casualty records above: the unit and period are different.
 knbs_traffic <- read.csv("data/tidy/national_traffic_2021_2025.csv")
 knbs_long <- knbs_traffic |>
   tidyr::pivot_longer(
