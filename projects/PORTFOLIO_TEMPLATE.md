@@ -31,8 +31,7 @@ List the R version, package environment, commands and expected output paths. Inc
 
 ```r
 # Example only: replace with the commands that reproduce this project.
-source("scripts/01_prepare_data.R")
-source("scripts/02_analysis.R")
+source("path/to/your_analysis_script.R")
 ```
 
 ## 6. Results and evidence

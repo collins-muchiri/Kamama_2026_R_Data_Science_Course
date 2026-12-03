@@ -1,0 +1,33 @@
+# Source-control and editor state
+.git/
+.github/
+.devcontainer/
+.Rproj.user/
+.DS_Store
+Thumbs.db
+
+# Local R state and credentials
+.Rhistory
+.Rapp.history
+.RData
+.RDataTmp
+.Ruserdata
+.Renviron
+.httr-oauth
+
+# Local downloads and restricted data - not needed for static course checks
+data/raw/
+data/downloads/
+data/cache/
+data/private/
+data/restricted/
+
+# Local package libraries and generated outputs
+renv/library/
+renv/staging/
+**/.ipynb_checkpoints/
+**/*_cache/
+**/outputs/
+**/output/
+_quarto/
+_freeze/

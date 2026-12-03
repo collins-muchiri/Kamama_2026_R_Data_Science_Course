@@ -21,7 +21,7 @@ flowchart TD
 
 1. [Module 00 — Getting Started](../modules/00_getting_started/README.md) for the course orientation.
 2. [Installation guide](INSTALLATION.md) for R, RStudio and Git.
-3. [Standard 16-week learning plan](LEARNING_PATH.md#3-standard-track---16-weeks-at-8-10-hweek-default) for the week-by-week sequence.
+3. [Standard 16-week learning plan](LEARNING_PATH.md) for the week-by-week sequence.
 4. [Assessment framework](../assessments/ASSESSMENT_FRAMEWORK.md) for the five-level evidence model.
 5. [Applied projects](../projects/README.md) and [capstone guide](../projects/capstone/README.md) for portfolio work.
 

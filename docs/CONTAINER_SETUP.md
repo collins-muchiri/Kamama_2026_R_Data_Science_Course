@@ -42,3 +42,8 @@ The same static gate runs in GitHub Actions. The CI workflow parses R source fil
 4. The container build installs the declared teaching packages and runs `scripts/parse_check.R` after creation.
 
 The dev-container configuration is in `.devcontainer/devcontainer.json`.
+
+
+## Build-context data protection
+
+The repository includes a `.dockerignore` file. It excludes Git history, local raw/download/cache folders, private or restricted extracts, generated outputs, and local R session state from the Docker build context. Keep any credentials and beneficiary-level data outside the repository as well.
