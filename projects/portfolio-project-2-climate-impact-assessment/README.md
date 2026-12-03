@@ -1,12 +1,12 @@
 # Portfolio Project 2 - Climate and Drought Intelligence for Kenya
 
-**County-centroid climate analysis using a consistent ERA5 reanalysis series: 1980–2025 daily precipitation and temperature, SPI-12 drought metrics, temperature trends and reference-period hot-day indicators.**
+**County-centroid climate analysis using a consistent ERA5 reanalysis series: 1980-2025 daily precipitation and temperature, SPI-12 drought metrics, temperature trends and reference-period hot-day indicators.**
 
 ## Decision questions
 
 1. How has annual precipitation varied and trended across Kenya's 47 county centroids?
 2. How frequently did valid 12-month periods meet the SPI-12 moderate drought threshold (<= -1) or severe threshold (<= -2)?
-3. How do complete annual rainfall totals in 2016–2025 compare with the 1981–2010 reference period?
+3. How do complete annual rainfall totals in 2016-2025 compare with the 1981-2010 reference period?
 4. How has daily mean temperature changed, and how frequent were days whose maximum temperature exceeded a county- and calendar-month-specific 90th percentile threshold?
 
 ## Data inputs and provenance
@@ -26,7 +26,7 @@ ERA5 is a reanalysis product at approximately 0.25 degrees (about 25 km), not a 
 
 - Daily precipitation and temperature are checked separately for missing values.
 - A month contributes a precipitation total only when at least 98% of its daily precipitation values are present.
-- The county-month series is completed against the full 1980–2025 calendar before rolling calculations. Missing months remain explicit missing values; the rolling 12-month window cannot skip across a gap.
+- The county-month series is completed against the full 1980-2025 calendar before rolling calculations. Missing months remain explicit missing values; the rolling 12-month window cannot skip across a gap.
 - An annual total or mean is only reported when at least 98% of expected daily observations for that county-year are valid. Completeness counts use non-missing measurements, not merely row counts.
 
 ### Drought: SPI-12
@@ -38,14 +38,14 @@ SPI-12 <= -1 is treated as moderate-or-worse drought, and SPI-12 <= -2 as severe
 ### Temperature and hot-day indicators
 
 - County annual mean temperature is calculated from valid daily 2 m mean temperature.
-- A hot day is defined as daily maximum temperature exceeding the county's 90th percentile for the same calendar month during 1981–2010.
-- Recent hot-day frequency is the average annual percentage of observed days exceeding that fixed threshold during 2016–2025.
+- A hot day is defined as daily maximum temperature exceeding the county's 90th percentile for the same calendar month during 1981-2010.
+- Recent hot-day frequency is the average annual percentage of observed days exceeding that fixed threshold during 2016-2025.
 - The q90 measure is a relative statistical indicator, not a health warning standard or universal physiological heat-stress threshold.
 
 ### Trend and reference comparisons
 
 - Rainfall and temperature monotonic trends use Spearman rank correlation between year and annual values.
-- Rainfall totals are compared between 1981–2010 (30-year reference) and 2016–2025 (recent 10-year period).
+- Rainfall totals are compared between 1981-2010 (30-year reference) and 2016-2025 (recent 10-year period).
 - County-wise p-values are exploratory; multiple-comparison adjustment and causal attribution are outside this project.
 
 ## Generated outputs

@@ -100,7 +100,7 @@ Every entry states: source, access route, license, freshness, limitations, and t
 - **Source:** UCI Machine Learning Repository, [Bike Sharing](https://archive.ics.uci.edu/dataset/275/bike-sharing-dataset).
 - **Citation:** Fanaee-T, H. (2013). *Bike Sharing* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5W894.
 - **Licence:** Creative Commons Attribution 4.0 International (CC BY 4.0), as stated on the dataset's official page.
-- **Contents:** 17,389 hourly and daily rental-count observations from Capital Bikeshare, Washington, D.C., 2011–2012, with calendar and weather features.
+- **Contents:** 17,389 hourly and daily rental-count observations from Capital Bikeshare, Washington, D.C., 2011-2012, with calendar and weather features.
 - **Course fit:** Mini-project 3 regression pipeline; Capstone Tier C.
 - **Limitations:** specific city and period; not a Kenya demand dataset. When predicting `cnt`, exclude `casual` and `registered` because they are direct components of the target. Use chronological splits and cite the dataset.
 
@@ -108,9 +108,9 @@ Every entry states: source, access route, license, freshness, limitations, and t
 
 - **Source:** Kenya National Bureau of Statistics (2026), *Economic Survey 2026*, Table 13.6(a), printed page 304. [Official report](https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf); [KNBS repository record](https://repository.knbs.or.ke/entities/publication/0e833fb6-486a-43ed-987f-7d8051c0f7ee).
 - **Licence:** Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0), as recorded in the KNBS repository. Commercial reuse is not permitted under this licence without separate permission. Review report notes for third-party content exceptions.
-- **Contents:** national annual reported accidents and persons killed, seriously injured and slightly injured, 2021–2025; 2025 is provisional. Underlying table source: National Police Service, Traffic Department.
+- **Contents:** national annual reported accidents and persons killed, seriously injured and slightly injured, 2021-2025; 2025 is provisional. Underlying table source: National Police Service, Traffic Department.
 - **Course fit:** Urban Traffic Analysis portfolio project as a separate official national context series.
-- **Limitations:** national annual aggregates, not county or road-segment data. Do not join these figures to HDX 2016–2017 casualty-level records or use them to create county estimates.
+- **Limitations:** national annual aggregates, not county or road-segment data. Do not join these figures to HDX 2016-2017 casualty-level records or use them to create county estimates.
 
 ### 10. Open-Meteo Historical Weather API - ERA5 climate features
 
@@ -125,19 +125,19 @@ Every entry states: source, access route, license, freshness, limitations, and t
 Kaggle is a dataset-hosting and discovery platform, not a blanket open-data licence. Each dataset publisher supplies a licence. Before using any Kaggle dataset, record its canonical URL, uploader, version, access date, licence text and redistribution permissions. Prefer an explicit permissive licence that fits the intended use. "Other" or missing licence metadata requires assessing the actual terms and is not automatically open. Do not commit credentials or publish downloads whose licence restricts redistribution. A road-accident competition dataset considered during the December 2026 review was not incorporated because its reuse licence could not be verified from the information retrieved.
 
 
-### 12. Kaggle US Weather Events (2016–2022) - large-scale event EDA
+### 12. Kaggle US Weather Events (2016-2022) - large-scale event EDA
 
-- **Source:** [Sobhan Moosavi, US Weather Events (2016–2022), Kaggle](https://www.kaggle.com/datasets/sobhanmoosavi/us-weather-events).
-- **Scale and coverage:** dataset description states approximately 8.6 million events across 49 U.S. states, January 2016–December 2022, drawn from 2,071 airport-based weather stations.
+- **Source:** [Sobhan Moosavi, US Weather Events (2016-2022), Kaggle](https://www.kaggle.com/datasets/sobhanmoosavi/us-weather-events).
+- **Scale and coverage:** dataset description states approximately 8.6 million events across 49 U.S. states, January 2016-December 2022, drawn from 2,071 airport-based weather stations.
 - **Licence:** CC BY-NC-SA 4.0 as stated on the Kaggle dataset page. Non-commercial use only; provide attribution and honour the ShareAlike condition for adapted material. Re-check the live page and current terms before each new use.
 - **Research citation:** Moosavi, S., Samavatian, M. H., Nandi, A., Parthasarathy, S., & Ramnath, R. (2019). "Short and Long-term Pattern Discovery Over Large-Scale Geo-Spatiotemporal Data." Proceedings of the 25th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining.
 - **Course fit:** Mini-project 2 large-data EDA / data engineering; optional weather-event classification and seasonality analysis.
 - **Limitations:** United States only; airport-station reporting and event extraction are not equivalent to a complete meteorological record. This dataset must not be used to infer Kenyan weather patterns. Raw data are large and should be downloaded by the learner, not committed to the repository.
 
-### 12. Kaggle US Weather Events (2016–2022) - large-scale event EDA
+### 12. Kaggle US Weather Events (2016-2022) - large-scale event EDA
 
-- **Source:** [Sobhan Moosavi, US Weather Events (2016–2022), Kaggle](https://www.kaggle.com/datasets/sobhanmoosavi/us-weather-events).
-- **Scale and coverage:** the dataset page describes approximately 8.6 million events across 49 U.S. states, January 2016–December 2022, from 2,071 airport-based weather stations.
+- **Source:** [Sobhan Moosavi, US Weather Events (2016-2022), Kaggle](https://www.kaggle.com/datasets/sobhanmoosavi/us-weather-events).
+- **Scale and coverage:** the dataset page describes approximately 8.6 million events across 49 U.S. states, January 2016-December 2022, from 2,071 airport-based weather stations.
 - **Licence:** CC BY-NC-SA 4.0 as stated on the Kaggle dataset page. Non-commercial use only; provide attribution and honour ShareAlike obligations for adapted material. Re-check current terms before use.
 - **Research citation:** Moosavi, S., Samavatian, M. H., Nandi, A., Parthasarathy, S., & Ramnath, R. (2019). "Short and Long-term Pattern Discovery Over Large-Scale Geo-Spatiotemporal Data." Proceedings of the 25th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining.
 - **Course fit:** Mini-project 2 large-data EDA / data engineering; optional weather-event classification and seasonality analysis.

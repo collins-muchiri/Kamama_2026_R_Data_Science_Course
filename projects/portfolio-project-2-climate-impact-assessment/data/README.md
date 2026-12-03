@@ -2,7 +2,7 @@
 
 This file records source, licence, fields, transformations and limitations. Large climate files are fetched and cached locally; do not commit the full daily extract.
 
-## 1. Daily ERA5 climate data, 1980–2025, county centroids
+## 1. Daily ERA5 climate data, 1980-2025, county centroids
 
 - **Runtime file:** `data/tidy/daily-climate-county-centroids_open-meteo-era5_1980-2025.csv`.
 - **Source:** [Open-Meteo Historical Weather API](https://open-meteo.com/en/docs/historical-weather-api), endpoint `https://archive-api.open-meteo.com/v1/archive`.
@@ -30,10 +30,10 @@ The fetcher checks date coverage and caches the response. A newly downloaded sna
 | `county_annual_climate.csv` | county-year | Annual precipitation/temperature summaries with valid-day counts and 98% completeness gate |
 | `county_rainfall_trends.csv` | county | Spearman trend for complete annual precipitation totals |
 | `county_drought_metrics.csv` | county | Share of valid SPI-12 months <= -1 and count <= -2 |
-| `county_baseline_vs_recent.csv` | county | Annual precipitation mean: 2016–2025 versus 1981–2010 |
+| `county_baseline_vs_recent.csv` | county | Annual precipitation mean: 2016-2025 versus 1981-2010 |
 | `spi12_monthly.csv` | county-month | Monthly total, rolling 12-calendar-month sum and SPI-12; gaps remain NA |
-| `county_temperature_trends.csv` | county | Annual mean temperature trend and 2016–2025 versus 1981–2010 difference |
-| `county_hot_day_trends.csv` | county | Mean 2016–2025 share of days above county/month q90 calculated for 1981–2010 |
+| `county_temperature_trends.csv` | county | Annual mean temperature trend and 2016-2025 versus 1981-2010 difference |
+| `county_hot_day_trends.csv` | county | Mean 2016-2025 share of days above county/month q90 calculated for 1981-2010 |
 
 ## 4. Interpretation and validation
 
