@@ -1,5 +1,8 @@
 # Kamama_2026_R_Data_Science_Course
 
+> **Interactive course website:** [Launch R Data Science Course ↗](https://collins-muchiri.github.io/Kamama_2026_R_Data_Science_Course/)
+
+
 **Version 2.0** - a university-grade, self-contained, open-source R data
 science course: from zero R to a portfolio-grade capstone in 12-16 weeks,
 with hands-on labs, a five-level assessment framework, tiered capstones,
