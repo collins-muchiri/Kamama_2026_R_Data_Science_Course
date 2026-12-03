@@ -197,6 +197,24 @@ exercises and assessment criteria remain authoritative.
 - **Issues:** open a GitHub issue with file path, expected vs actual, and
   your R version.
 
+## About the author
+
+**Muchiri Collins Kamama** - data and monitoring & evaluation professional
+based in Nairobi, Kenya, with a Bachelor of Business Information
+Technology (JKUAT) and a consulting practice, Kamama Consulting Solutions,
+since 2020. This course is an open-source, Kenya-anchored
+curriculum built to teach the same workflow used in applied development
+work.
+
+- **Skills demonstrated in this repository:** R (tidyverse, tidymodels,
+  Shiny, Quarto), statistical modeling, clustering and time-series
+  forecasting, API and database access (DBI/SQL), reproducible research
+  (`renv`, `testthat`), and Git/GitHub workflow.
+- **Scope:** 40 modules, nine labs, a five-level assessment framework, and
+  three tiered capstones using Kenya and East Africa public datasets.
+- **Links:** [GitHub](https://github.com/collins-muchiri) |
+  [Portfolio](https://kamama-digital-canvas.vercel.app/)
+
 ## Repository structure
 
 ```text
