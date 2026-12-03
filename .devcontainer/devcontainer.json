@@ -1,0 +1,16 @@
+{
+  "name": "Kamama R Data Science Course",
+  "build": {
+    "dockerfile": "../Dockerfile",
+    "context": ".."
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "REditorSupport.r",
+        "quarto.quarto"
+      ]
+    }
+  },
+  "postCreateCommand": "Rscript scripts/parse_check.R"
+}

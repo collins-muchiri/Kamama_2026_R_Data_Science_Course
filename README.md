@@ -1,5 +1,11 @@
 # Kamama_2026_R_Data_Science_Course
 
+**Repository description:** A self-contained, open-source R data science course: from zero R to job-ready in 12–16 weeks, with hands-on labs, quizzes, and a portfolio capstone project.
+
+[![Course checks](https://github.com/collins-muchiri/Kamama_2026_R_Data_Science_Course/actions/workflows/course-checks.yml/badge.svg)](https://github.com/collins-muchiri/Kamama_2026_R_Data_Science_Course/actions/workflows/course-checks.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![R 4.3+](https://img.shields.io/badge/R-%E2%89%A54.3.0-276DC3?logo=r)](docs/INSTALLATION.md)
+
 **Version 2.0** - a university-grade, self-contained, open-source R data
 science course: from zero R to a portfolio-grade capstone in 12-16 weeks,
 with hands-on labs, a five-level assessment framework, tiered capstones,
@@ -8,6 +14,12 @@ infrastructure. Everything lives in this repository; no paid platforms or
 external LMS are required - only R, RStudio, and Git.
 
 ---
+
+## Start here
+
+**New learners:** begin with [Module 00 — Getting Started](modules/00_getting_started/README.md), then follow the [installation guide](docs/INSTALLATION.md) and [standard 16-week learning plan](docs/LEARNING_PATH.md). The [course walkthrough](docs/COURSE_WALKTHROUGH.md) shows the learning loop from first lesson to portfolio capstone.
+
+For the complete stage map, assessments and pacing options, continue below or open [SYLLABUS.md](SYLLABUS.md).
 
 ## 1. What this course is
 
@@ -57,6 +69,8 @@ stage order below. Full detail in [`SYLLABUS.md`](SYLLABUS.md).
 | 8 | Capstone | 35-37 + tier brief | 14-16 | capstone repository |
 
 \* Module 40 (Bayesian primer) is an optional deep track.
+
+**Week-by-week plan:** [Open the Standard 16-week schedule](docs/LEARNING_PATH.md) for week-level module assignments and checkpoints. The Fast and Deep alternatives are documented on the same page.
 
 New in v2.0: Module 38 (inferential statistics), Module 39 (experimental
 design and causal reasoning), Module 40 (Bayesian primer) - all written to
@@ -145,7 +159,30 @@ asserted*; the capstone requires a written AI-use disclosure.
   POWER, KNBS, openAfrica, UCI ML Repository - licenses, access routes,
   limitations: **`data/DATASETS.md`**.
 - Data rules (open licenses only, no personal data, naming, size limits):
-  `data/README.md`.
+  [`data/README.md`](data/README.md).
+
+## Learning resources
+
+Use the [syllabus](SYLLABUS.md) and [three-track learning plan](docs/LEARNING_PATH.md) to choose your pace. Then work through each module's written lesson, companion R script, guided and independent exercises, and knowledge check. The following materials provide optional reinforcement and reference support.
+
+| Resource | What it provides |
+|---|---|
+| [Resource guide](resources/README.md) | Core R references, community guidance and the course's recommended way to troubleshoot |
+| [Free YouTube + practical pathway](resources/youtube-practice-pathway.md) | A topic-matched video and a build task for every module 00–40 |
+| [R cheatsheets](resources/cheatsheets/) | Quick references for base R, dplyr, ggplot2 and tidyr |
+| [Dataset catalogue](data/DATASETS.md) | In-repository and external datasets, access routes, licences and limitations |
+| [Assessment framework](assessments/ASSESSMENT_FRAMEWORK.md) | Knowledge checks, practical exercises, project and capstone scoring criteria |
+| [Accessibility and learner support](docs/ACCESSIBILITY.md) | Low-spec hardware, offline use, plain-language guidance and content layers |
+| [Reproducibility guide](docs/REPRODUCIBILITY.md) | Project paths, seeds, dependency management and fresh-session checks |
+| [Glossary](docs/GLOSSARY.md) | Definitions of course terminology |
+
+### Official references
+
+- **R language:** [R manuals](https://cran.r-project.org/manuals.html) and [CRAN](https://cran.r-project.org/).
+- **Data science with R:** [R for Data Science (2e)](https://r4ds.hadley.nz/), [tidyverse](https://www.tidyverse.org/), [dplyr](https://dplyr.tidyverse.org/), [ggplot2](https://ggplot2.tidyverse.org/) and [tidymodels](https://www.tidymodels.org/).
+- **Reporting and reproducibility:** [Quarto documentation](https://quarto.org/docs/) and [renv](https://rstudio.github.io/renv/).
+
+Videos and external tutorials are optional supplements. The written lessons, course scripts, exercises, assessments and stated learning objectives remain the authoritative requirements. Re-run the code yourself, record your results and cite external datasets or material in your project.
 
 ## 11. Projects and capstone tiers
 
@@ -169,6 +206,7 @@ asserted*; the capstone requires a written AI-use disclosure.
 - Tests: `tests/testthat/` cover the grading-harness semantics.
 - CI: `.github/workflows/course-checks.yml` (runs on every push/PR; never
   executes course code; never fetches external data).
+- Container-based setup: [Docker and VS Code Dev Containers](docs/CONTAINER_SETUP.md); runtime image and package install derive from the existing course manifest.
 - Full practices (paths, seeds, renv, fresh-session checklist):
   **`docs/REPRODUCIBILITY.md`**.
 
@@ -183,6 +221,10 @@ honest status of assistive-technology support.
 provides a topic-matched YouTube lesson and an applied build task for every
 module from 00 to 40. Videos are optional supplements; the written lessons,
 exercises and assessment criteria remain authoritative.
+
+## Course demo
+
+See the [short course walkthrough](docs/COURSE_WALKTHROUGH.md) for the learner route, the structure of a module and the evidence expected at each checkpoint.
 
 ## 14. Contributing, license, and support
 

@@ -24,3 +24,17 @@
 # System files
 .DS_Store
 Thumbs.db
+
+
+# Local or restricted data downloads - keep these out of Git
+data/raw/
+data/downloads/
+data/cache/
+data/private/
+data/restricted/
+
+# Generated report and analysis outputs
+outputs/
+output/
+_quarto/
+_freeze/

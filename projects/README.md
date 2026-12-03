@@ -29,6 +29,10 @@ Choose a tier in [the capstone guide](capstone/README.md):
 
 Use the tier-specific briefs and the [common rubric](capstone/RUBRIC.md). Capstone data can come from the verified source catalogue in `data/DATASETS.md`.
 
+## Portfolio presentation format
+
+Use the [portfolio showcase template](PORTFOLIO_TEMPLATE.md) for a consistent project README. It prompts learners to state the decision question, data provenance and licence, methods, reproducibility steps, evidence-backed findings, limitations and AI-use disclosure.
+
 ## Dataset selection and licensing
 
 | Source | Suitable use | Licence / access rule |
