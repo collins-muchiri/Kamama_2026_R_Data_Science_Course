@@ -71,6 +71,17 @@ Rules that accompany it:
   add `renv::restore()` to setup - until then CI installs `testthat` alone
   (it needs nothing else).
 
+## 3a. Container-based course environment
+
+The repository now includes a Docker-based development environment:
+
+- `Dockerfile` pins the R runtime to 4.3.3, within the course's declared R >= 4.3 requirement.
+- The image reads the package names from `DESCRIPTION` rather than maintaining a second hand-written dependency list.
+- `.devcontainer/devcontainer.json` allows VS Code to reopen the repository in that container.
+- Exact R package versions are **not** pinned by this container. For an individually reproducible capstone, use `renv::snapshot()` and commit the resulting project-level `renv.lock`. A root `renv.lock` is still not present.
+
+See [Container setup](CONTAINER_SETUP.md) for build, run and validation commands.
+
 ## 4. The fresh-session checklist (use it on your own projects)
 
 - [ ] `git clone` into an empty folder; open as an RStudio project.

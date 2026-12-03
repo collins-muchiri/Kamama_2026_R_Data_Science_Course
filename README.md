@@ -1,5 +1,10 @@
 # Kamama_2026_R_Data_Science_Course
 
+[![Course checks](https://github.com/collins-muchiri/Kamama_2026_R_Data_Science_Course/actions/workflows/course-checks.yml/badge.svg)](https://github.com/collins-muchiri/Kamama_2026_R_Data_Science_Course/actions/workflows/course-checks.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![R 4.3+](https://img.shields.io/badge/R-%E2%89%A54.3.0-276DC3?logo=r)](docs/INSTALLATION.md)
+
+
 **Version 2.0** - a university-grade, self-contained, open-source R data
 science course: from zero R to a portfolio-grade capstone in 12-16 weeks,
 with hands-on labs, a five-level assessment framework, tiered capstones,
@@ -8,6 +13,12 @@ infrastructure. Everything lives in this repository; no paid platforms or
 external LMS are required - only R, RStudio, and Git.
 
 ---
+
+## Start here
+
+**New learners:** begin with [Module 00 — Getting Started](modules/00_getting_started/README.md), then follow the [installation guide](docs/INSTALLATION.md) and [standard 16-week learning plan](docs/LEARNING_PATH.md#3-standard-track---16-weeks-at-8-10-hweek-default). The [course walkthrough](docs/COURSE_WALKTHROUGH.md) shows the learning loop from first lesson to portfolio capstone.
+
+For the complete stage map, assessments and pacing options, continue below or open [SYLLABUS.md](SYLLABUS.md).
 
 ## 1. What this course is
 
@@ -57,6 +68,8 @@ stage order below. Full detail in [`SYLLABUS.md`](SYLLABUS.md).
 | 8 | Capstone | 35-37 + tier brief | 14-16 | capstone repository |
 
 \* Module 40 (Bayesian primer) is an optional deep track.
+
+**Week-by-week plan:** [Open the Standard 16-week schedule](docs/LEARNING_PATH.md#3-standard-track---16-weeks-at-8-10-hweek-default) for week-level module assignments and checkpoints. The Fast and Deep alternatives are documented on the same page.
 
 New in v2.0: Module 38 (inferential statistics), Module 39 (experimental
 design and causal reasoning), Module 40 (Bayesian primer) - all written to
@@ -169,6 +182,7 @@ asserted*; the capstone requires a written AI-use disclosure.
 - Tests: `tests/testthat/` cover the grading-harness semantics.
 - CI: `.github/workflows/course-checks.yml` (runs on every push/PR; never
   executes course code; never fetches external data).
+- Container-based setup: [Docker and VS Code Dev Containers](docs/CONTAINER_SETUP.md); runtime image and package install derive from the existing course manifest.
 - Full practices (paths, seeds, renv, fresh-session checklist):
   **`docs/REPRODUCIBILITY.md`**.
 
@@ -183,6 +197,10 @@ honest status of assistive-technology support.
 provides a topic-matched YouTube lesson and an applied build task for every
 module from 00 to 40. Videos are optional supplements; the written lessons,
 exercises and assessment criteria remain authoritative.
+
+## Course demo
+
+See the [short course walkthrough](docs/COURSE_WALKTHROUGH.md) for the learner route, the structure of a module and the evidence expected at each checkpoint.
 
 ## 14. Contributing, license, and support
 
