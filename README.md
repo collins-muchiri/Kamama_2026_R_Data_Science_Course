@@ -159,7 +159,30 @@ asserted*; the capstone requires a written AI-use disclosure.
   POWER, KNBS, openAfrica, UCI ML Repository - licenses, access routes,
   limitations: **`data/DATASETS.md`**.
 - Data rules (open licenses only, no personal data, naming, size limits):
-  `data/README.md`.
+  [`data/README.md`](data/README.md).
+
+## Learning resources
+
+Use the [syllabus](SYLLABUS.md) and [three-track learning plan](docs/LEARNING_PATH.md) to choose your pace. Then work through each module's written lesson, companion R script, guided and independent exercises, and knowledge check. The following materials provide optional reinforcement and reference support.
+
+| Resource | What it provides |
+|---|---|
+| [Resource guide](resources/README.md) | Core R references, community guidance and the course's recommended way to troubleshoot |
+| [Free YouTube + practical pathway](resources/youtube-practice-pathway.md) | A topic-matched video and a build task for every module 00–40 |
+| [R cheatsheets](resources/cheatsheets/) | Quick references for base R, dplyr, ggplot2 and tidyr |
+| [Dataset catalogue](data/DATASETS.md) | In-repository and external datasets, access routes, licences and limitations |
+| [Assessment framework](assessments/ASSESSMENT_FRAMEWORK.md) | Knowledge checks, practical exercises, project and capstone scoring criteria |
+| [Accessibility and learner support](docs/ACCESSIBILITY.md) | Low-spec hardware, offline use, plain-language guidance and content layers |
+| [Reproducibility guide](docs/REPRODUCIBILITY.md) | Project paths, seeds, dependency management and fresh-session checks |
+| [Glossary](docs/GLOSSARY.md) | Definitions of course terminology |
+
+### Official references
+
+- **R language:** [R manuals](https://cran.r-project.org/manuals.html) and [CRAN](https://cran.r-project.org/).
+- **Data science with R:** [R for Data Science (2e)](https://r4ds.hadley.nz/), [tidyverse](https://www.tidyverse.org/), [dplyr](https://dplyr.tidyverse.org/), [ggplot2](https://ggplot2.tidyverse.org/) and [tidymodels](https://www.tidymodels.org/).
+- **Reporting and reproducibility:** [Quarto documentation](https://quarto.org/docs/) and [renv](https://rstudio.github.io/renv/).
+
+Videos and external tutorials are optional supplements. The written lessons, course scripts, exercises, assessments and stated learning objectives remain the authoritative requirements. Re-run the code yourself, record your results and cite external datasets or material in your project.
 
 ## 11. Projects and capstone tiers
 
