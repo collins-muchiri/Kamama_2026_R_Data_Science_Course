@@ -232,6 +232,7 @@ Kamama_2026_R_Data_Science_Course/
 - **[Learning experience standard](docs/LEARNING_EXPERIENCE_STANDARD.md):** required module sequence, assessment evidence and validation levels.
 - **[Module knowledge checks 00-40](assessments/quizzes/module-checks-00-40.md):** formative prompts for every module, with a separate [expected-response guide](assessments/answers/module-checks-00-40-key.md).
 - **[Accessibility](docs/ACCESSIBILITY.md):** inclusive content, offline alternatives and manual review requirements.
+- **[Learner pilot protocol](docs/LEARNER_PILOT.md):** proposed learner testing, evidence collection and release criteria.
 - **[Learner support](SUPPORT.md):** how to ask reproducible questions and contribute peer feedback.
 - **[Contributing](CONTRIBUTING.md):** contribution and evidence standards.
 
