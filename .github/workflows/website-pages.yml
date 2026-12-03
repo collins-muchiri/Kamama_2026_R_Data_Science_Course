@@ -40,6 +40,9 @@ jobs:
         with:
           path: website
 
+      - name: Allow Pages artifact metadata to settle
+        run: sleep 8
+
       - name: Deploy course website
         id: deployment
         uses: actions/deploy-pages@v4
