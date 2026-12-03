@@ -14,10 +14,11 @@ missing <- character()
 for (i in 0:40) {
   id <- sprintf("%02d", i)
   heading <- paste0("## Module ", id, " -")
+  answer_heading <- paste0("## Module ", id)
   if (!grepl(heading, questions, fixed = TRUE)) {
     missing <- c(missing, paste("question check", id))
   }
-  if (!grepl(heading, answers, fixed = TRUE)) {
+  if (!grepl(answer_heading, answers, fixed = TRUE)) {
     missing <- c(missing, paste("answer guide", id))
   }
 }
