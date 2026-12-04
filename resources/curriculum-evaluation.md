@@ -1,3 +1,5 @@
+> Historical review of the pre-v2.0 course. It predates Modules 38-40 and the current 32-week Standard pacing. Use `README.md`, `SYLLABUS.md`, and `docs/LEARNING_PATH.md` for current course structure.
+
 # Curriculum Evaluation: Kamama 2026 R Data Science Course
 
 **Evaluation date:** December 2026

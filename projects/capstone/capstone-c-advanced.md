@@ -2,8 +2,7 @@
 
 **Level:** L5, Tier C (weights in `RUBRIC.md`: framework base - correctness
 40 / code quality 25 / reproducibility 20 / interpretation 15)  
-**Load:** ~3 weeks (Weeks 14-16) at standard pace; realistic on the Deep
-track  
+**Load:** plan six weeks (Weeks 27-32 in the current Standard plan); duration is not learner-pilot validated.    
 **Prerequisites:** Stages 0-7 complete (modules 00-34 incl. 38-39; Module
 40 recommended)
 

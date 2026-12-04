@@ -2,7 +2,7 @@
 
 **Level:** L5, Tier A (weights in `RUBRIC.md`: correctness 35 / code 20 /
 reproducibility 20 / interpretation 25)  
-**Load:** ~3 weeks (Weeks 14-16) at standard pace  
+**Load:** plan six weeks (Weeks 27-32 in the current Standard plan); duration is not learner-pilot validated.    
 **Prerequisites:** Stages 0-4 complete (modules 00-20, 38); Stage 5
 regression helpful but not required
 

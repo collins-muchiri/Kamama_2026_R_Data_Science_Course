@@ -1,4 +1,4 @@
-# Capstone Project (Weeks 14-16) - choose your tier
+# Capstone Project (Weeks 27-32 in the Standard plan) - choose your tier
 
 ## Purpose
 

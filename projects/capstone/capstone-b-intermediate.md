@@ -2,7 +2,7 @@
 
 **Level:** L5, Tier B (weights in `RUBRIC.md`: correctness 40 / code 20 /
 reproducibility 15 / interpretation 25)  
-**Load:** ~3 weeks (Weeks 14-16) at standard pace  
+**Load:** plan six weeks (Weeks 27-32 in the current Standard plan); duration is not learner-pilot validated.    
 **Prerequisites:** Stages 0-5 complete (modules 00-21, 38, 39; Module 40
 optional)
 

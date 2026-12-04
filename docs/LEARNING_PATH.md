@@ -1,111 +1,96 @@
-# Learning Path - three pacing tracks
+# Learning path and workload guide
 
-**Version:** 2.0 (2026 curriculum upgrade)  
-**Related:** `SYLLABUS.md` (stage structure and checkpoints), `PROGRESS.md`
-(checklist), `docs/ACCESSIBILITY.md`, `assessments/ASSESSMENT_FRAMEWORK.md`
+**Review date:** 4 December 2026  
+**Related:** [`SYLLABUS.md`](../SYLLABUS.md), [`PROGRESS.md`](../PROGRESS.md), [`docs/ACCESSIBILITY.md`](ACCESSIBILITY.md)
 
-The same Stage 0-8 curriculum supports three tracks. All three finish with
-a capstone and reach the same exit standard for their tier; they differ in
-pace, weekly hours, and how much optional depth they take on.
+The course has 41 numbered modules (00-40). Every module README includes an estimated duration. Adding those estimates gives **146-224 hours**, including Module 40, which is optional. Excluding the optional four-hour Module 40 gives **142-220 hours** for the required module sequence.
 
----
+| Stage | Modules counted | Estimated module hours |
+|---|---|---:|
+| 0: Orientation | 00-01 | 6-8 |
+| 1: Programming foundations | 02-11 | 43-44 |
+| 2: Data acquisition and cleaning | 12-15 | 13-20 |
+| 3: Exploration and visualization | 16-18 | 9-18 |
+| 4: Probability and statistical foundations | 19-20, 38 | 12-18 |
+| 5: Statistical modeling | 21, 39, 40 optional | 12-15 |
+| 6: Machine learning | 23-28 | 18-36 |
+| 7: Automation and reproducible research | 22, 29-34 | 21-41 |
+| 8: Capstone preparation | 35-37 | 12-24 |
+| **All numbered modules** | **00-40** | **146-224** |
 
-## 1. Which track is right for me?
+The published 16-week schedule at 8-10 hours per week provides 128-160 hours. That is below the upper module estimate, before separate time for the nine labs, quizzes, challenges, portfolio projects, and capstone brief. The 16-week schedule is therefore a compressed pathway for experienced learners, not the default expectation for every learner.
 
-| Your situation | Recommended track |
-|---|---|
-| Working full-time, 6-8 h/week available, want maximum depth | **Deep** |
-| Standard study window (semester block, structured self-study), 8-10 h/week | **Standard** (the default) |
-| Strong programmer in another language (Python, SQL), deadline-driven, 12-15 h/week available | **Fast** |
-| Returning to statistics after years away, unsure about pace | Start **Standard**; the catch-up rules below keep it honest |
+The repository does not yet contain time-on-task evidence for the labs, assessments, or capstone briefs. The pacing plans below are planning budgets, not validated guarantees. A learner pilot should record time separately for module lessons, labs, assessments, and capstone work before the course publishes a definitive total duration.
 
-Switching tracks is allowed at any stage boundary - just record the change
-in `PROGRESS.md` and re-check the new track's skipped/added items.
+## Choose a pacing track
 
-A free [YouTube video and hands-on companion pathway](../resources/youtube-practice-pathway.md)
-provides one topic-matched walkthrough and an applied task for every module
-00-40. Use it as optional reinforcement on any track; watching videos does
-not replace running the scripts, completing the exercises, or passing the
-course checkpoints.
+| Track | Weeks | Weekly budget | Intended use |
+|---|---:|---:|---|
+| Fast | 16 | 12-15 hours | Experienced programmers; required material and a bounded Tier A or B capstone. Extend if evidence is incomplete. |
+| Standard | 32 | 8-10 hours | Recommended self-study sequence; all required modules, nine labs, checkpoints, and capstone. |
+| Deep | 40-44 | 6-8 hours | All required material, optional sections, Module 40, both portfolio projects, and Tier C capstone. |
 
-## 2. Fast track - 10 weeks at 12-15 h/week
+Switch tracks at a stage boundary. Record the change in `PROGRESS.md`, check which optional tasks were added or deferred, and retain the same assessment standard. A missed week changes the calendar, not the completion criteria.
 
-Required modules only; the two portfolio projects and optional/advanced
-sections are skipped (recorded as debt, not silently dropped). Modules are
-*never* skimmed: the loop (read, run, exercise, check) is identical - you
-just do fewer modules per stage.
+## Standard track: 32-week plan
 
-| Week | Content | Checkpoint |
-|---|---|---|
-| 1 | Stage 0 (00, 01) + Module 02 | Module 00 checklist |
-| 2 | Modules 03, 04, 05, 06 | |
-| 3 | Modules 07, 08, 09 | |
-| 4 | Modules 10, 11 + quiz-phase-1 + challenge-01 | Milestone 1 |
-| 5 | Stage 2 (12, 13, 14, 15) + lab-04 | |
-| 6 | Stage 3 (16, 17, 18) + lab-06 | |
-| 7 | Stage 4 (19, 20, 38) + quiz-phase-2 | |
-| 8 | Stage 5 (21, 39) + lab-07 | |
-| 9 | Stage 6 (23-28) + lab-08 + challenge-03 | Milestone 3 |
-| 10 | Stage 7 (22, 29-34, selected) + Stage 8 start | |
+This is a pacing guide. If a week exceeds the available study time, split it across two weeks and move the remaining checkpoints forward.
 
-Capstone: **Tier A or Tier B** in weeks 9-10 window if you compress
-Stages 6-7; most Fast-track learners take Tier A immediately after Week 8
-evidence.
+| Week | Modules and practical work | Evidence or checkpoint |
+|---:|---|---|
+| 1 | Module 00; install and verify R, RStudio, and Git | Environment checklist |
+| 2 | Module 01; Lab 01 first look | Quiz-phase-1 questions 1-2 |
+| 3 | Modules 02-03; Lab 02 vector skills | Short script and expected-output check |
+| 4 | Modules 04-05; Lab 03 text and dates | Exercise review |
+| 5 | Modules 06-07 | Date handling and control-flow exercises |
+| 6 | Modules 08-09 | Loop and function exercises |
+| 7 | Modules 10-11; challenge 01 and mini-project 1 | Stage 1 checkpoint |
+| 8 | Review or catch-up for Stage 1 | Complete missing evidence before continuing |
+| 9 | Modules 12-13 | Import/export practice with provenance notes |
+| 10 | Module 14; Lab 04 clean the survey | Data-quality audit |
+| 11 | Module 15; Lab 05 reshape and join | Reshaped data and join validation |
+| 12 | Module 16; Lab 06 begins | Reproducible EDA script |
+| 13 | Modules 17-18; finish Lab 06 | Accessible visualization report |
+| 14 | Modules 19 and 38 | Quiz-phase-2 part 3; inference interpretation |
+| 15 | Module 20 | Correlation analysis and limitations |
+| 16 | Module 21; Lab 07 model life expectancy | Regression diagnostics |
+| 17 | Module 39; Module 22 reproducibility primer; Module 40 optional | Quiz-phase-2 part 4 and causal reasoning note |
+| 18 | Module 23; Lab 08 begins | Leakage-safe workflow plan |
+| 19 | Module 24 | Classification metrics and baseline |
+| 20 | Module 25 | Cluster interpretation and limitations |
+| 21 | Module 26; continue Lab 08 | Forecast split and comparison |
+| 22 | Modules 27-28; finish Lab 08 and challenge 03 | Quiz-phase-3; model evaluation and interpretation |
+| 23 | Module 29 | Automation exercise |
+| 24 | Module 30; Lab 09 county reports begins | Parameterized report draft |
+| 25 | Modules 31-32 | API and SQL exercises; record connectivity limits |
+| 26 | Modules 33-34; finish Lab 09 and mini-project 3 | Reproducible research checkpoint |
+| 27 | Module 35; choose a capstone tier and question | Approved scope and analysis protocol |
+| 28 | Module 36; audit and clean the selected dataset | Provenance and data audit |
+| 29 | Module 36; conduct the main analysis | Scripted, reproducible results |
+| 30 | Module 36; test assumptions and alternatives | Diagnostics and limitations |
+| 31 | Module 37; prepare report and portfolio repository | Draft report and peer review |
+| 32 | Module 37; revise and present the capstone | Final repository and defence evidence |
 
-## 3. Standard track - 16 weeks at 8-10 h/week (default)
+The week plan schedules Module 22 before the main machine-learning sequence so that reproducible reporting is available for later project work. Stage 7 revisits that workflow while learners develop automated and parameterized reports.
 
-| Week | Content | Checkpoint |
-|---|---|---|
-| 0-1 | Stage 0 (00, 01) | Module 00 checklist; quiz-phase-1 Q1-2 |
-| 2 | Modules 02, 03, 04 | |
-| 3 | Modules 05, 06, 07, 08 | quiz-phase-1; challenge-01 |
-| 4 | Modules 09, 10, 11 + mini-project-1 | Milestone 1 |
-| 5 | Modules 12, 13, 14 + lab-04 | |
-| 6 | Module 15 + lab-05; Module 16 + lab-06 | quiz-phase-2 pt 1-2 |
-| 7 | Modules 17, 18 | Milestone 2 (EDA report) |
-| 8 | Modules 19, 20, 38 | quiz-phase-2 pt 3; Module 38 knowledge check |
-| 9 | Modules 21, 39 (+ 40 optional) + lab-07 | quiz-phase-2 pt 4; Module 22 |
-| 10 | Modules 23, 24 + lab-08 start | |
-| 11 | Modules 25, 26, 27 | lab-08 |
-| 12 | Module 28 + challenge-03 + quiz-phase-3 | Milestone 3 |
-| 13 | Modules 29, 30 + lab-09 + mini-project-3 | |
-| 14 | Modules 31-34 + quiz-phase-3 pt 2 | capstone tier chosen |
-| 15-16 | Stage 8: Modules 35, 36, 37 + capstone | Milestone 4 |
+## Fast track: 16 weeks
 
-## 4. Deep track - 20-22 weeks at 6-8 h/week
+The Fast track is for learners who already write code and can explain basic statistical summaries. It uses the required learning outcomes, combines related modules, and limits optional extensions. Learners still complete the core labs and at least a Tier A or B capstone. The weekly budget is 12-15 hours. If that budget is not available, use the Standard plan; do not remove assessment evidence to keep a calendar date.
 
-The Standard schedule stretched to ~1.3x, plus:
+Suggested compression: Weeks 1-4 cover Stages 0-1; Weeks 5-7 cover Stages 2-3; Weeks 8-10 cover Stages 4-5; Weeks 11-13 cover Stage 6; Weeks 14-15 cover Stage 7; Week 16 begins capstone scoping. The capstone will commonly extend beyond the 16-week module plan.
 
-- Module 40 (Bayesian primer) as Required-for-you.
-- Both portfolio projects (urban traffic; climate impact) as full L4
-  artifacts between Stages 6 and 8.
-- Optional sections in every module, not just Required.
-- The per-module further-reading links followed (modules 38-40 ship them;
-  retrofit for 01-37 is tracked in `docs/MODULE_TEMPLATE.md`).
-- **Tier C capstone** (end-to-end predictive modeling).
+## Deep track: 40-44 weeks
 
-## 5. Catch-up and debt rules (all tracks)
+Use the Standard sequence with additional weeks for the optional Module 40 Bayesian primer, both portfolio projects, the advanced sections of each module, and a Tier C capstone. Follow further reading where it supports an outcome. Keep the same provenance, validation, interpretation, and reproducibility evidence required in the Standard track.
 
-1. **Fall behind in weeks, not standards.** Move the schedule; never skip
-   the checkpoint evidence (quizzes, labs, milestones).
-2. **Skipped modules are debt, not absence.** Record them in `PROGRESS.md`
-   with the reason; the mastery rule in `LEARNING_OBJECTIVES.md` section 4
-   applies.
-3. **The knowledge check gates the next stage.** quiz-phase-N pass bar is
-   70% (`assessments/ASSESSMENT_FRAMEWORK.md`); below that, revisit the
-   mapped module sections, then retake a fresh copy.
-4. **Capstone tier may be upgraded mid-course, never downgraded silently.**
-   Dropping from C to B is fine - write one sentence in your capstone README
-   about why, so the record stays honest.
+## Catch-up, skipped work, and readiness
 
-## 6. Instructors adapting the course
+1. Move the schedule when work takes longer; do not skip a checkpoint just to meet a date.
+2. Record skipped optional work and the reason in `PROGRESS.md`.
+3. Complete the module knowledge check and stage assessment before advancing.
+4. If a prerequisite is weak, revisit its lesson and exercise, then record the result.
+5. Use a local or synthetic dataset when an external download is unavailable. Do not treat a connectivity failure as a statistical result.
 
-- Stage tables map 1:1 to teaching blocks; each stage's checkpoint is a
-  natural gradeable.
-- The assessment framework's L1-L5 spine gives a ready grading scheme;
-  the four criteria and weights are stable across versions.
-- The Kenya/East-Africa dataset catalog (`data/DATASETS.md`) provides local
-  replacements without changing any lesson structure.
-- The free YouTube pathway (`resources/youtube-practice-pathway.md`) adds a
-  practical video and a build task to each module; instructors can use the
-  task as a lab extension or optional preparation.
+## How the estimate was checked
+
+The range was calculated from the `Estimated time` field at the top of each of the 41 module README files. For a range such as `4-5 hours`, the lower total uses 4 and the upper total uses 5. For a single value, both totals use that value. The stage subtotals sum to 146-224 hours. The method verifies arithmetic, not whether individual durations match real learner time.
