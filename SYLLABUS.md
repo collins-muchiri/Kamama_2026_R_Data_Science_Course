@@ -1,7 +1,7 @@
 # Kamama 2026 R Data Science Course - Syllabus
 
 **Version:** 2.0 (2026 curriculum upgrade)  
-**Duration:** 16 weeks at 8-10 hours/week (approximately 128-160 guided hours)  
+**Recommended pathway:** 32 weeks at 8-10 hours per week. The Fast pathway is 16 weeks at 12-15 hours per week; the Deep pathway is 40-44 weeks at 6-8 hours per week. These are provisional calendars, not guarantees. See [`docs/LEARNING_PATH.md`](docs/LEARNING_PATH.md) for the module-hour calculation and weekly plan.
 **Audience:** absolute beginners through working professionals; three pacing tracks (see `docs/LEARNING_PATH.md`)  
 **Prerequisites:** none beyond curiosity; no prior programming or statistics assumed  
 **License:** MIT (see `LICENSE`)
@@ -16,23 +16,23 @@ Every module has an optional [free YouTube walkthrough and practical build task]
 
 | Stage | Title | Modules (learning order) | Weeks | Summative checkpoint |
 |---|---|---|---|---|
-| 0 | Onboarding and environment setup | 00, 01 | Week 0-1 | Module 00 checklist + quiz-phase-1 Q1-2 |
-| 1 | R programming foundations | 02, 03, 04, 05, 06, 07, 08, 09, 10, 11 | Weeks 1-3 | quiz-phase-1, challenge-01, mini-project-1 |
-| 2 | Data acquisition and cleaning | 12, 13, 14, 15 | Weeks 4-5 | quiz-phase-2 (part 1), lab-04, lab-05 |
-| 3 | Exploratory analysis and visualization | 16, 17, 18 | Week 6 | quiz-phase-2 (part 2), lab-06 |
-| 4 | Probability and statistical foundations | 19, 20, 38 (new) | Week 7 | quiz-phase-2 (part 3) |
-| 5 | Statistical modeling | 21, 39 (new), 40 (optional) | Week 8 | quiz-phase-2 (part 4), lab-07 |
-| 6 | Machine learning | 23, 24, 25, 26, 27, 28 | Weeks 9-11 | quiz-phase-3, lab-08, challenge-03 |
-| 7 | Automation and reproducible research | 22, 29, 30, 31, 32, 33, 34 | Weeks 12-13 | quiz-phase-3 (part 2), lab-09, mini-project-3 |
-| 8 | Capstone | 35, 36, 37 + tiered brief | Weeks 14-16 | capstone (tier A/B/C) |
+| 0 | Onboarding and environment setup | 00, 01 | Weeks 1-2 | Module 00 checklist + quiz-phase-1 Q1-2 |
+| 1 | R programming foundations | 02-11 | Weeks 3-8 | quiz-phase-1, challenge-01, mini-project-1 |
+| 2 | Data acquisition and cleaning | 12-15 | Weeks 9-11 | quiz-phase-2 (part 1), lab-04, lab-05 |
+| 3 | Exploratory analysis and visualization | 16-18 | Weeks 12-13 | quiz-phase-2 (part 2), lab-06 |
+| 4 | Probability and statistical foundations | 19, 20, 38 (new) | Weeks 14-15 | quiz-phase-2 (part 3) |
+| 5 | Statistical modeling | 21, 39 (new), 40 (optional) | Weeks 16-17 | quiz-phase-2 (part 4), lab-07 |
+| 6 | Machine learning | 23-28 | Weeks 18-22 | quiz-phase-3, lab-08, challenge-03 |
+| 7 | Automation and reproducible research | 22, 29-34 | Weeks 23-26 | quiz-phase-3 (part 2), lab-09, mini-project-3 |
+| 8 | Capstone | 35-37 + tiered brief | Weeks 27-32 | capstone (tier A/B/C) |
 
-**Note on module 22** (reproducible workflows): the directory numbering places it mid-course, but Stage 7 is its natural home. Learners on the standard track may read it at the end of Week 8 (immediately after Stage 5) so that Stage 6 project work already uses R Markdown; Stage 7 then deepens it with parameterized reporting (30) and Git (33).
+**Note on Module 22:** the directory number does not match its learning order. Complete its reproducible-workflow primer in Week 17 before machine-learning project work; revisit it in Stage 7 for deeper reporting practice.
 
 ---
 
 ## Stage details
 
-### Stage 0 - Onboarding and environment setup (Weeks 0-1)
+### Stage 0 - Onboarding and environment setup (Weeks 1-2)
 
 **Modules:** 00 (orientation, 2 h), 01 (R/RStudio ecosystem, 3 h)
 
@@ -43,7 +43,7 @@ Every module has an optional [free YouTube walkthrough and practical build task]
 
 **Evidence of completion:** Module 00 checklist all ticked; `sessionInfo()` captured in the learner's notes; quiz-phase-1 questions 1-2 correct.
 
-### Stage 1 - R programming foundations (Weeks 1-3)
+### Stage 1 - R programming foundations (Weeks 3-8)
 
 **Modules:** 02 syntax and types, 03 vectors and vectorization, 04 strings, 05 factors, 06 dates and times, 07 conditionals, 08 loops and iteration, 09 writing functions, 10 debugging and error handling, 11 files and paths
 
@@ -54,7 +54,7 @@ Every module has an optional [free YouTube walkthrough and practical build task]
 
 **Evidence:** quiz-phase-1; challenge-01 (fix the import); mini-project-1 (multi-function script); Milestone 1.
 
-### Stage 2 - Data acquisition and cleaning (Weeks 4-5)
+### Stage 2 - Data acquisition and cleaning (Weeks 9-11)
 
 **Modules:** 12 importing (CSV/Excel/JSON), 13 exporting, 14 cleaning, 15 reshaping and joins
 
@@ -65,7 +65,7 @@ Every module has an optional [free YouTube walkthrough and practical build task]
 
 **Evidence:** labs 04 and 05 (the Binti Rising survey); quiz-phase-2 part 1; dataset audit habit established.
 
-### Stage 3 - Exploratory analysis and visualization (Week 6)
+### Stage 3 - Exploratory analysis and visualization (Weeks 12-13)
 
 **Modules:** 16 EDA, 17 ggplot2 fundamentals, 18 ggplot2 customization
 
@@ -76,7 +76,7 @@ Every module has an optional [free YouTube walkthrough and practical build task]
 
 **Evidence:** lab-06; quiz-phase-2 part 2; Milestone 2 (end-to-end EDA report).
 
-### Stage 4 - Probability and statistical foundations (Week 7)
+### Stage 4 - Probability and statistical foundations (Weeks 14-15)
 
 **Modules:** 19 descriptive statistics and distributions, 20 correlation, **38 inferential statistics (new)**
 
@@ -87,7 +87,7 @@ Every module has an optional [free YouTube walkthrough and practical build task]
 
 **Evidence:** quiz-phase-2 part 3; Module 38 knowledge check; simulation exercises in `38_inference.R`.
 
-### Stage 5 - Statistical modeling (Week 8)
+### Stage 5 - Statistical modeling (Weeks 16-17)
 
 **Modules:** 21 linear regression, **39 experimental design and causality (new)**, **40 Bayesian inference primer (optional deep track)**
 
@@ -98,7 +98,7 @@ Every module has an optional [free YouTube walkthrough and practical build task]
 
 **Evidence:** lab-07 (model life expectancy); quiz-phase-2 part 4; Module 39 knowledge check.
 
-### Stage 6 - Machine learning (Weeks 9-11)
+### Stage 6 - Machine learning (Weeks 18-22)
 
 **Modules:** 23 tidymodels fundamentals, 24 classification, 25 clustering, 26 prediction and time series, 27 evaluation and validation, 28 interpretability
 
@@ -109,7 +109,7 @@ Every module has an optional [free YouTube walkthrough and practical build task]
 
 **Evidence:** lab-08; quiz-phase-3; challenge-03 (model comparison); Milestone 3.
 
-### Stage 7 - Automation and reproducible research (Weeks 12-13)
+### Stage 7 - Automation and reproducible research (Weeks 23-26)
 
 **Modules:** 22 reproducible workflows, 29 automation and purrr, 30 automated reporting, 31 APIs, 32 databases and SQL, 33 Git and GitHub, 34 Shiny and Quarto deployment
 
@@ -120,7 +120,7 @@ Every module has an optional [free YouTube walkthrough and practical build task]
 
 **Evidence:** lab-09 (automated county reports); mini-project-3 (automated pipeline); quiz-phase-3 part 2.
 
-### Stage 8 - Capstone (Weeks 14-16)
+### Stage 8 - Capstone (Weeks 27-32)
 
 **Modules:** 35 scoping, 36 analysis, 37 portfolio publishing - executed against one of the three tiered briefs in `projects/capstone/`:
 
@@ -136,9 +136,9 @@ Every module has an optional [free YouTube walkthrough and practical build task]
 
 | Track | Weeks | Weekly hours | Modules |
 |---|---|---|---|
-| Fast | 10 | 12-15 | Required modules only, mini-projects every other phase |
-| Standard | 16 | 8-10 | All required + labs |
-| Deep | 20-22 | 6-8 | All modules + optional sections + both portfolio projects + tier C capstone |
+| Fast | 16 | 12-15 | Required modules and bounded Tier A or B capstone |
+| Standard | 32 | 8-10 | All required modules, labs, checkpoints and capstone |
+| Deep | 40-44 | 6-8 | Required and optional work, both projects, Tier C capstone |
 
 See `docs/LEARNING_PATH.md` for the track-by-track schedule.
 

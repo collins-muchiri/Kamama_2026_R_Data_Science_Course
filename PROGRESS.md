@@ -5,20 +5,20 @@ module complete only after you have: read the lesson, run every example,
 completed all required exercises, taken the knowledge check, and compared
 against solutions.
 
-Standard pace: 16 weeks at 8-10 hours per week. If you fall behind,
-prioritize Required content; the Fast and Deep tracks are in
+Standard pace: 32 weeks at 8-10 hours per week. See `docs/LEARNING_PATH.md` for the week-by-week plan and the provisional workload calculation.
+Prioritize required content; the Fast and Deep tracks are in
 `docs/LEARNING_PATH.md`.
 
 Optional reinforcement: use the [free YouTube walkthroughs and practical tasks](resources/youtube-practice-pathway.md) for any module. Video viewing is not required for completion; the learner evidence is the code, analysis and course exercises.
 
-## Stage 0 - Onboarding and environment setup (Weeks 0-1)
+## Stage 0 - Onboarding and environment setup (Weeks 1-2)
 
 - [ ] 00 Course orientation and environment setup
 - [ ] 01 R, RStudio and the R ecosystem
 - [ ] Captured `sessionInfo()` in your notes
 - [ ] quiz-phase-1 questions 1-2 correct
 
-## Stage 1 - R programming foundations (Weeks 1-3)
+## Stage 1 - R programming foundations (Weeks 3-8)
 
 - [ ] 02 R syntax, variables and basic data types
 - [ ] 03 Vectors and vectorized operations
@@ -34,7 +34,7 @@ Optional reinforcement: use the [free YouTube walkthroughs and practical tasks](
 - [ ] challenge-01 (fix the import)
 - [ ] mini-project-1 (multi-function script)
 
-## Stage 2 - Data acquisition and cleaning (Weeks 4-5)
+## Stage 2 - Data acquisition and cleaning (Weeks 9-11)
 
 - [ ] 12 Importing data: CSV, Excel, JSON
 - [ ] 13 Exporting data
@@ -44,7 +44,7 @@ Optional reinforcement: use the [free YouTube walkthroughs and practical tasks](
 - [ ] lab-05 (reshape and join)
 - [ ] quiz-phase-2 part 1
 
-## Stage 3 - Exploratory analysis and visualization (Week 6)
+## Stage 3 - Exploratory analysis and visualization (Weeks 12-13)
 
 - [ ] 16 Exploratory data analysis (EDA)
 - [ ] 17 Data visualization I: ggplot2 fundamentals
@@ -52,7 +52,7 @@ Optional reinforcement: use the [free YouTube walkthroughs and practical tasks](
 - [ ] lab-06 (visualize gapminder)
 - [ ] quiz-phase-2 part 2
 
-## Stage 4 - Probability and statistical foundations (Week 7)
+## Stage 4 - Probability and statistical foundations (Weeks 14-15)
 
 - [ ] 19 Descriptive statistics and distributions
 - [ ] 20 Correlation analysis
@@ -61,7 +61,7 @@ Optional reinforcement: use the [free YouTube walkthroughs and practical tasks](
 - [ ] Module 38 knowledge check
 - [ ] quiz-phase-2 part 3
 
-## Stage 5 - Statistical modeling (Week 8)
+## Stage 5 - Statistical modeling (Weeks 16-17)
 
 - [ ] 21 Linear regression
 - [ ] 39 Experimental design and causal reasoning (NEW)
@@ -70,7 +70,7 @@ Optional reinforcement: use the [free YouTube walkthroughs and practical tasks](
 - [ ] lab-07 (model life expectancy)
 - [ ] quiz-phase-2 part 4
 
-## Stage 6 - Machine learning (Weeks 9-11)
+## Stage 6 - Machine learning (Weeks 18-22)
 
 - [ ] 23 Machine learning fundamentals with tidymodels
 - [ ] 24 Classification models
@@ -82,10 +82,10 @@ Optional reinforcement: use the [free YouTube walkthroughs and practical tasks](
 - [ ] challenge-03 (model comparison)
 - [ ] quiz-phase-3
 
-## Stage 7 - Automation and reproducible research (Weeks 12-13)
+## Stage 7 - Automation and reproducible research (Weeks 23-26)
 
 - [ ] 22 Reproducible workflows: R Markdown, projects, here
-      (standard-track learners: read this at the end of Week 8)
+      (standard-track learners: first pass at the end of Week 17)
 - [ ] 29 Automation: scripts, purrr, scheduling
 - [ ] 30 Automated reporting: parameterized R Markdown
 - [ ] 31 Accessing APIs from R
@@ -96,7 +96,7 @@ Optional reinforcement: use the [free YouTube walkthroughs and practical tasks](
 - [ ] mini-project-3 (automated pipeline)
 - [ ] quiz-phase-3 part 2
 
-## Stage 8 - Capstone (Weeks 14-16)
+## Stage 8 - Capstone (Weeks 27-32)
 
 Choose ONE tier from `projects/capstone/`:
 
@@ -111,10 +111,10 @@ Choose ONE tier from `projects/capstone/`:
 
 ## Milestones
 
-- [ ] Milestone 1 (end of Week 3): can write and debug multi-function R scripts
-- [ ] Milestone 2 (end of Week 8): completed end-to-end EDA report on a real dataset
-- [ ] Milestone 3 (end of Week 13): trained, evaluated and interpreted at least two models
-- [ ] Milestone 4 (end of Week 16): capstone published to your own GitHub portfolio
+- [ ] Milestone 1 (end of Week 8): can write and debug multi-function R scripts
+- [ ] Milestone 2 (end of Week 15): completed end-to-end EDA report on a real dataset
+- [ ] Milestone 3 (end of Week 22): trained, evaluated and interpreted at least two models
+- [ ] Milestone 4 (end of Week 32): capstone published to your own GitHub portfolio
 
 ## Honest self-assessment rules
 

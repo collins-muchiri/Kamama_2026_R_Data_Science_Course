@@ -1,10 +1,8 @@
 # Kamama_2026_R_Data_Science_Course
 
-> **Interactive course website:** [Launch R Data Science Course ↗](https://collins-muchiri.github.io/Kamama_2026_R_Data_Science_Course/)
+> **Interactive course website:** [Launch the R Data Science Course](https://collins-muchiri.github.io/Kamama_2026_R_Data_Science_Course/)
 
-
-**Version 2.0** - a university-grade, self-contained, open-source R data
-science course: from zero R to a portfolio-grade capstone in 12-16 weeks,
+**Version 2.0** - a comprehensive, self-contained, open-source R data science course: from zero R to a portfolio-grade capstone through a staged, self-paced pathway,
 with hands-on labs, a five-level assessment framework, tiered capstones,
 real-world Kenya/East-Africa datasets, and full reproducibility
 infrastructure. Everything lives in this repository; no paid platforms or
@@ -49,17 +47,17 @@ stage order below. Full detail in [`SYLLABUS.md`](SYLLABUS.md).
 
 | Stage | Title | Modules | Weeks | Checkpoint |
 |---|---|---|---|---|
-| 0 | Onboarding and environment setup | 00, 01 | 0-1 | Module 00 checklist |
-| 1 | R programming foundations | 02-11 | 1-3 | quiz-phase-1, challenge-01, mini-project-1 |
-| 2 | Data acquisition and cleaning | 12-15 | 4-5 | lab-04, lab-05, quiz-phase-2 (pt 1) |
-| 3 | Exploratory analysis and visualization | 16-18 | 6 | lab-06, quiz-phase-2 (pt 2) |
-| 4 | Probability and statistical foundations | 19, 20, 38 | 7 | quiz-phase-2 (pt 3) |
-| 5 | Statistical modeling | 21, 39, 40* | 8 | lab-07, quiz-phase-2 (pt 4) |
-| 6 | Machine learning | 23-28 | 9-11 | lab-08, challenge-03, quiz-phase-3 |
-| 7 | Automation and reproducible research | 22, 29-34 | 12-13 | lab-09, mini-project-3 |
-| 8 | Capstone | 35-37 + tier brief | 14-16 | capstone repository |
+| 0 | Onboarding and environment setup | 00, 01 | 1-2 | Module 00 checklist |
+| 1 | R programming foundations | 02-11 | 3-8 | quiz-phase-1, challenge-01, mini-project-1 |
+| 2 | Data acquisition and cleaning | 12-15 | 9-11 | labs 04-05, quiz-phase-2 part 1 |
+| 3 | Exploratory analysis and visualization | 16-18 | 12-13 | lab-06, quiz-phase-2 part 2 |
+| 4 | Probability and statistical foundations | 19, 20, 38 | 14-15 | quiz-phase-2 part 3 |
+| 5 | Statistical modeling | 21, 39, 40* | 16-17 | lab-07, quiz-phase-2 part 4 |
+| 6 | Machine learning | 23-28 | 18-22 | lab-08, challenge-03, quiz-phase-3 |
+| 7 | Automation and reproducible research | 22, 29-34 | 23-26 | lab-09, mini-project-3 |
+| 8 | Capstone | 35-37 + tier brief | 27-32 | capstone repository |
 
-\* Module 40 (Bayesian primer) is an optional deep track.
+\* Module 40 (Bayesian primer) is optional deep-track work.
 
 New in v2.0: Module 38 (inferential statistics), Module 39 (experimental
 design and causal reasoning), Module 40 (Bayesian primer) - all written to
@@ -111,11 +109,14 @@ Every module follows the same sequence:
 
 ## 8. Pacing tracks
 
+
+See the [workload calculation and week-by-week plan](docs/LEARNING_PATH.md). The 41 module estimates sum to 146-224 hours; separate lab, assessment, and capstone time is not fully measured.
+
 | Track | Weeks | Weekly hours | Scope |
 |---|---|---|---|
-| Fast | 10 | 12-15 | Required modules; mini-projects every other phase |
-| Standard | 16 | 8-10 | All required + labs |
-| Deep | 20-22 | 6-8 | Everything incl. Optional/Advanced + both portfolio projects + Tier C capstone |
+| Fast | 16 | 12-15 | Experienced learners; required modules and a bounded capstone |
+| Standard | 32 | 8-10 | Recommended pathway; required modules, labs, checkpoints and capstone |
+| Deep | 40-44 | 6-8 | Required and optional content, both portfolio projects, Tier C capstone |
 
 Week-by-week schedules and a "which track is right for me" guide:
 **`docs/LEARNING_PATH.md`**.
@@ -155,7 +156,7 @@ asserted*; the capstone requires a written AI-use disclosure.
 - **Mini-projects** (one per phase) and **two portfolio projects** (urban
   traffic analysis; climate impact assessment with SPI drought indexing):
   `projects/`.
-- **Capstone (Weeks 14-16)** - choose your tier in `projects/capstone/`:
+- **Capstone (Weeks 27-32 in the Standard plan)** - choose your tier in `projects/capstone/`:
   - **Tier A - beginner EDA:** complete, honest exploratory analysis of one
     public dataset.
   - **Tier B - statistical investigation:** question-driven inference, a
@@ -226,3 +227,20 @@ Kamama_2026_R_Data_Science_Course/
 ├── scripts/             # parse_check.R hygiene gate
 └── tests/               # testthat suite for the grading harness
 ```
+
+
+---
+
+## Learner pathways, assessment and support
+
+- **[Learning experience standard](docs/LEARNING_EXPERIENCE_STANDARD.md):** required module sequence, assessment evidence and validation levels.
+- **[Module knowledge checks 00-40](assessments/quizzes/module-checks-00-40.md):** formative prompts for every module, with a separate [expected-response guide](assessments/answers/module-checks-00-40-key.md).
+- **[Accessibility](docs/ACCESSIBILITY.md):** inclusive content, offline alternatives and manual review requirements.
+- **[Learner pilot protocol](docs/LEARNER_PILOT.md):** proposed learner testing, evidence collection and release criteria.
+- **[Learner support](SUPPORT.md):** how to ask reproducible questions and contribute peer feedback.
+- **[Contributing](CONTRIBUTING.md):** contribution and evidence standards.
+
+The required CI checks now include static parsing, grading-harness tests and module assessment coverage. They do not execute every lesson or project script and do not constitute a formal accessibility certification.
+
+- **[Choose your Kamama course](docs/COURSE_ECOSYSTEM.md):** compare the three curricula and select an entry pathway.
+- **[Portfolio evidence standard](docs/PORTFOLIO_EVIDENCE_STANDARD.md):** common expectations for provenance, implementation, reproducibility, evaluation and communication.

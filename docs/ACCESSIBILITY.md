@@ -125,3 +125,19 @@ Known status, stated honestly:
 3. Materials are English-only; a Swahili-language onboarding summary is the
    highest-value translation target given the Kenya/East-Africa data focus
    (see `CONTRIBUTING.md`).
+
+
+## 9. Release review checklist
+
+The items below are required for a future manual accessibility review. They are not certified by the current static CI checks.
+
+- [ ] Review heading order and link descriptions across the README, syllabus and module guides.
+- [ ] Test all interactive learnr tutorials with keyboard-only navigation.
+- [ ] Test interactive tutorials with at least one screen reader and document results.
+- [ ] Review colour contrast and verify charts remain understandable without colour.
+- [ ] Confirm informative diagrams and plots have useful text descriptions.
+- [ ] Check code blocks, tables and long pages at 200% zoom.
+- [ ] Confirm every required outcome has a text-based offline alternative.
+- [ ] Record findings and remediation issues with affected paths.
+
+The accessibility review should identify the assistive technology, browser, operating system, reviewer and date. A checklist that has not been tested must remain unchecked.

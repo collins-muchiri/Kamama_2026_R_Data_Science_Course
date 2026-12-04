@@ -13,7 +13,7 @@ By the end of this module you will be able to:
 3. Rewrite a vague topic as a SMART data question: specific, measurable, achievable with the data, relevant, time-bounded.
 4. Run a feasibility audit with `audit_dataset()` and interpret `n_rows`, `n_cols`, `n_complete_cols`, `total_missing`, `duplicate_rows`, and the column classes string.
 5. Detect duplicate submission ids in the Binti Rising survey and say what cleaning they will require in Module 36.
-6. Plan Weeks 14-16 as concrete milestones aligned with Milestone 4 in `PROGRESS.md`.
+6. Plan Weeks 27-32 as concrete milestones aligned with Milestone 4 in `PROGRESS.md`.
 7. Draft a one-page proposal covering question, data, method, model, evaluation, milestones, and risks.
 
 ## 1. Phase 4 begins: from guided lessons to your own project
@@ -118,15 +118,15 @@ binti |>
 
 Note the distinction the audit draws: `duplicate_rows` counts full-row duplicates, while id-level duplicates can differ in other columns and still be the same submission twice. Cleaning that distinction is exactly the kind of decision Module 36's pipeline stage will make - and knowing it now, not mid-analysis, is the point of auditing first.
 
-## 7. The Weeks 14-16 milestone plan
+## 7. The Weeks 27-32 milestone plan
 
 Milestone 4 in `PROGRESS.md` is the capstone, and it decomposes into three weekly milestones:
 
-- Week 14 - this module. Question written as SMART, dataset chosen under the data policy, audit run, one-page proposal drafted, data placed in your project's `data/` folder with source and license recorded.
-- Week 15 - Module 36. The reference pipeline - import, clean, EDA, model, evaluate, interpret, export - running top to bottom on your data, with a seeded split and a baseline comparison.
-- Week 16 - Module 37. Hygiene pass passed, README and LICENSE in place, repository published, findings written for non-technical readers, capstone pinned.
+- Week 27 - this module. Question written as SMART, dataset chosen under the data policy, audit run, one-page proposal drafted, data placed in your project's `data/` folder with source and license recorded.
+- Weeks 28-30 - Module 36. The reference pipeline - import, clean, EDA, model, evaluate, interpret, export - running top to bottom on your data, with a seeded split and a baseline comparison.
+- Weeks 31-32 - Module 37. Hygiene pass passed, README and LICENSE in place, repository published, findings written for non-technical readers, capstone pinned.
 
-Each week ends with an artifact, not a feeling. If Week 14 ends without a written proposal and an audited dataset, Week 15 has nothing to analyze - the milestones are sequential on purpose.
+Each week ends with an artifact, not a feeling. If Week 27 ends without a written proposal and an audited dataset, Weeks 28-30 has nothing to analyze - the milestones are sequential on purpose.
 
 ## 8. Common pitfalls
 
@@ -134,7 +134,7 @@ Three pitfalls account for most stalled capstones. First, too broad: "what drive
 
 ## 9. The one-page proposal
 
-The module ends with a one-page proposal, drafted in the exercises with explicit `Answer here:` fields: working title; the SMART question; the data (file, source, license, size, and why it can answer the question); the method (import, clean, EDA steps); the model (response, features, family and engine); the honest evaluation plan (split, seed, baseline); the Week 14-16 milestones; and risks with a fallback. One page is a budget: if it will not fit on one page, the project is too broad - return to Section 4 and scope down.
+The module ends with a one-page proposal, drafted in the exercises with explicit `Answer here:` fields: working title; the SMART question; the data (file, source, license, size, and why it can answer the question); the method (import, clean, EDA steps); the model (response, features, family and engine); the honest evaluation plan (split, seed, baseline); the Week 27-16 milestones; and risks with a fallback. One page is a budget: if it will not fit on one page, the project is too broad - return to Section 4 and scope down.
 
 ## Key Takeaways
 
@@ -143,7 +143,7 @@ The module ends with a one-page proposal, drafted in the exercises with explicit
 - SMART turns topics into questions: specific, measurable, achievable with the data, relevant, time-bounded - and the achievability check is naming the response and features.
 - `audit_dataset()` prices admission in one compact row: sizes, completeness, missingness, duplicates, and column classes, computed live from the file.
 - Full-row duplicates and id-level duplicates are different problems; the Binti survey's three repeated submission ids (BR-0100, BR-0125, BR-0251) are the second kind.
-- Weeks 14-16 map to Milestone 4: proposal, pipeline, publication - each week ends with an artifact.
+- Weeks 27-32 map to Milestone 4: proposal, pipeline, publication - each week ends with an artifact.
 
 ## Checklist before Module 36
 
@@ -152,7 +152,7 @@ The module ends with a one-page proposal, drafted in the exercises with explicit
 - [ ] I wrote my question as one SMART sentence and can name the response variable and features it implies.
 - [ ] I ran `audit_dataset()` on my chosen dataset and can interpret every column of its output.
 - [ ] I know which of my columns will need cleaning, using the Binti duplicates and classes as my example.
-- [ ] My one-page proposal is drafted, and Weeks 14-16 milestones are written down.
+- [ ] My one-page proposal is drafted, and Weeks 27-32 milestones are written down.
 - [ ] I ran the exercises and checked my answers against the solutions.
 
 **Next:** Module 36 - Capstone project: analysis, model and report, where your proposal becomes a pipeline you can run top to bottom.

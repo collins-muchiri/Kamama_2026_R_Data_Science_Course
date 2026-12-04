@@ -1,4 +1,4 @@
-# Assignment - Phase 1 (Weeks 1-3)
+# Assignment - Stage 1: R Programming Foundations (Weeks 3-8)
 
 ## Purpose
 

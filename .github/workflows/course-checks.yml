@@ -46,6 +46,9 @@ jobs:
       - name: Run static hygiene gate
         run: Rscript scripts/parse_check.R
 
+      - name: Verify module knowledge-check coverage
+        run: Rscript scripts/check_assessment_coverage.R
+
   tests:
     name: Harness tests (testthat)
     runs-on: ubuntu-latest
