@@ -1,7 +1,8 @@
 # Kamama_2026_R_Data_Science_Course
 
-**Version 2.0** - a comprehensive, self-contained, open-source R data
-science course: from zero R to a portfolio-grade capstone through a staged, self-paced pathway,
+> **Interactive course website:** [Launch the R Data Science Course](https://collins-muchiri.github.io/Kamama_2026_R_Data_Science_Course/)
+
+**Version 2.0** - a comprehensive, self-contained, open-source R data science course: from zero R to a portfolio-grade capstone through a staged, self-paced pathway,
 with hands-on labs, a five-level assessment framework, tiered capstones,
 real-world Kenya/East-Africa datasets, and full reproducibility
 infrastructure. Everything lives in this repository; no paid platforms or

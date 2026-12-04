@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a2b">
+  <meta name="description" content="A free, project-led course with structured lessons, practical labs and portfolio projects.">
+  <title>Course | Kamama Learning</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/marked@15.0.7/marked.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Course navigation">
+      <a class="brand" href="./" aria-label="Course home">
+        <span class="brand-mark">K</span>
+        <span class="brand-copy"><strong>Kamama Academy</strong><small id="brandCourse">Course portal</small></span>
+      </a>
+      <div class="sidebar-rule"></div>
+      <button class="side-home" data-action="home"><span class="nav-icon">⌂</span> Course overview</button>
+      <div class="nav-label">YOUR LEARNING PATH</div>
+      <nav id="courseNav" class="course-nav"></nav>
+      <div class="sidebar-bottom">
+        <div class="mini-progress">
+          <div class="mini-progress-head"><span>Course progress</span><strong id="sidebarProgress">0%</strong></div>
+          <div class="progress-track"><span id="sidebarProgressBar"></span></div>
+          <small id="sidebarProgressText">0 lessons completed</small>
+        </div>
+        <a class="sidebar-link" id="repoLink" href="#" target="_blank" rel="noopener">View source repository ↗</a>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="mobile-menu" id="menuToggle" aria-label="Open course navigation" aria-expanded="false">☰</button>
+          <div class="breadcrumbs"><span>Academy</span><span class="crumb-sep">/</span><strong id="crumbCurrent">Overview</strong></div>
+        </div>
+        <div class="topbar-right">
+          <label class="search-box">
+            <span aria-hidden="true">⌕</span>
+            <input id="courseSearch" type="search" placeholder="Search lessons, topics..." autocomplete="off" aria-label="Search course lessons">
+            <kbd>/</kbd>
+          </label>
+          <a class="top-repo" id="topRepoLink" href="#" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </header>
+
+      <section id="pageContent" class="page-content" tabindex="-1" aria-live="polite">
+        <div class="loading-state"><span class="loader"></span><p>Loading your course...</p></div>
+      </section>
+      <footer class="site-footer">
+        <span id="footerCourse">Kamama Academy</span>
+        <span>Open learning · Practical work · Reproducible evidence</span>
+      </footer>
+    </main>
+  </div>
+  <div class="sidebar-scrim" id="sidebarScrim"></div>
+  <noscript><div class="noscript">This learning portal requires JavaScript. Enable JavaScript to browse lessons and track progress.</div></noscript>
+</body>
+</html>
