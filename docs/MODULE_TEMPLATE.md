@@ -23,6 +23,12 @@ A learner who finishes Module 02 knows exactly how Module 20 will feel: same fix
 | **H. Further reading** | end of `README.md` | 2-4 external references (free, stable links) + the Next-module bridge | lesson audit |
 | **I. Free video + practical transfer** | module `README.md` link to `resources/youtube-practice-pathway.md` | one topic-matched free YouTube walkthrough and one practical task with a concrete learner artifact; video is optional and the repository lesson remains authoritative | link + task audit |
 
+## Decision-first note companion
+
+Every module is now linked to a one-page note in [`docs/DECISION_FIRST_NOTES.md`](DECISION_FIRST_NOTES.md). That note begins with a practical artefact and the sentence `After this note, you can ...`, explains the decision in plain language, names one common wrong intuition and places optional formalism in a collapsible lane. The module README remains the authoritative full lesson, with runnable code, exercises and solutions.
+
+After each cohort, capture de-identified learner questions. When two or more distinct learners in one cohort ask the same conceptual question, add the clarification and a worked example to the next note revision. Do not invent questions when no feedback record exists.
+
 ## Fixed learner sequence (unchanged from v1)
 
 1. Read the lesson (A, B).  
