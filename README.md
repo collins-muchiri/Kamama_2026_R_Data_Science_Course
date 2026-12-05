@@ -10,6 +10,10 @@ external LMS are required - only R, RStudio, and Git.
 
 ---
 
+## Decision-first module notes
+
+Use the [41 one-page decision-first notes](docs/DECISION_FIRST_NOTES.md) before reading each module lesson. They start with a course artefact, explain the practical decision in plain language, name a common wrong intuition and offer an optional formalism lane. Repeated cohort questions are recorded through the feedback process at the end of the notes.
+
 ## 1. What this course is
 
 A complete, standalone curriculum for learning R and modern data science
